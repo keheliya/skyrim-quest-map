@@ -1,0 +1,7700 @@
+{
+  "quests": {
+    "00083042": {
+      "formId": "00083042",
+      "id": "CWFortSiegeFort",
+      "name": "The Battle for <Alias=Fort>",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Join the men attacking <Alias=Fort>"
+        },
+        {
+          "id": 20,
+          "text": "Join the men defending <Alias=Fort>"
+        },
+        {
+          "id": 100,
+          "text": "Take over <Alias=Fort> by defeating the enemy (<Global=CWPercentPoolRemainingDefender>% Remaining)"
+        },
+        {
+          "id": 110,
+          "text": "Force <Alias=Jarl>'s surrender"
+        },
+        {
+          "id": 200,
+          "text": "Defend <Alias=Fort> by killing the enemy ( <Global=CWPercentPoolRemainingAttacker>% Remaining)"
+        }
+      ]
+    },
+    "000713DC": {
+      "formId": "000713DC",
+      "id": "MQ105Ustengrav",
+      "name": "The Horn of Jurgen Windcaller",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Retrieve the Horn of Jurgen Windcaller"
+        },
+        {
+          "id": 15,
+          "text": "Read the note"
+        },
+        {
+          "id": 20,
+          "text": "Meet with whoever took the horn"
+        },
+        {
+          "id": 30,
+          "text": "Return the horn to Arngeir"
+        },
+        {
+          "id": 40,
+          "text": "Learn the Word of Power from Wulfgar"
+        },
+        {
+          "id": 50,
+          "text": "Receive the Greybeards' greeting"
+        }
+      ]
+    },
+    "000E2D29": {
+      "formId": "000E2D29",
+      "id": "CW01B",
+      "name": "Joining the Stormcloaks",
+      "objectives": [
+        {
+          "id": 1,
+          "text": "Kill the Ice Wraith"
+        },
+        {
+          "id": 100,
+          "text": "Return to Galmar"
+        },
+        {
+          "id": 160,
+          "text": "Take the oath"
+        }
+      ]
+    },
+    "000D7D69": {
+      "formId": "000D7D69",
+      "id": "TGLeadership",
+      "name": "Under New Management",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Brynjolf about becoming the Guild Master"
+        },
+        {
+          "id": 20,
+          "text": "Proceed to center of Cistern"
+        },
+        {
+          "id": 30,
+          "text": "Become Guild Master for the Thieves Guild"
+        },
+        {
+          "id": 40,
+          "text": "Speak to Brynjolf about being Guild Master"
+        },
+        {
+          "id": 50,
+          "text": "Retrieve your Guild Leader Armor from Tonilia"
+        }
+      ]
+    },
+    "000D661C": {
+      "formId": "000D661C",
+      "id": "CW03",
+      "name": "Message to Whiterun",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Deliver message to the Jarl of Whiterun"
+        },
+        {
+          "id": 11,
+          "text": "Deliver axe to the Jarl of Whiterun"
+        },
+        {
+          "id": 16,
+          "text": "Assist Jarl Balgruuf with the dragon threat"
+        },
+        {
+          "id": 20,
+          "text": "Wait for the Jarl's response"
+        },
+        {
+          "id": 50,
+          "text": "Deliver axe to Jarl Ulfric"
+        },
+        {
+          "id": 100,
+          "text": "Return to Whiterun and warn the Jarl"
+        },
+        {
+          "id": 150,
+          "text": "Report to <Alias=ImperialFieldCO>"
+        },
+        {
+          "id": 225,
+          "text": "Wait for orders from Jarl Ulfric"
+        }
+      ]
+    },
+    "000D517A": {
+      "formId": "000D517A",
+      "id": "CW01A",
+      "name": "Joining the Legion",
+      "objectives": [
+        {
+          "id": 1,
+          "text": "Clear out Fort Hraggstad"
+        },
+        {
+          "id": 100,
+          "text": "Report to Legate Rikke"
+        },
+        {
+          "id": 160,
+          "text": "Take the oath"
+        }
+      ]
+    },
+    "000D0800": {
+      "formId": "000D0800",
+      "id": "MQ103",
+      "name": "Bleak Falls Barrow",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Talk to Farengar"
+        },
+        {
+          "id": 50,
+          "text": "Retrieve the Dragonstone"
+        },
+        {
+          "id": 80,
+          "text": "Deliver the Dragonstone to Farengar"
+        }
+      ]
+    },
+    "0008998D": {
+      "formId": "0008998D",
+      "id": "DA13",
+      "name": "The Only Cure",
+      "objectives": [
+        {
+          "id": 11,
+          "text": "Obtain some Vampire Dust"
+        },
+        {
+          "id": 12,
+          "text": "Obtain a Deathbell Flower"
+        },
+        {
+          "id": 13,
+          "text": "Obtain a Silver Ingot"
+        },
+        {
+          "id": 14,
+          "text": "Obtain a Flawless Ruby"
+        },
+        {
+          "id": 15,
+          "text": "Deliver the Ingredients"
+        },
+        {
+          "id": 20,
+          "text": "Inhale the fumes"
+        },
+        {
+          "id": 40,
+          "text": "Kill Orchendor"
+        },
+        {
+          "id": 75,
+          "text": "Report Orchendor's death to Peryite"
+        }
+      ]
+    },
+    "00029940": {
+      "formId": "00029940",
+      "id": "CWObj",
+      "name": "<Alias=QuestNameLocation>",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Report to <Alias=WhiterunCapitalImperialFieldCO>"
+        },
+        {
+          "id": 11,
+          "text": "Report to <Alias=CWFieldCOSonsWhiterunCamp>"
+        },
+        {
+          "id": 101,
+          "text": "xxx"
+        },
+        {
+          "id": 102,
+          "text": "Liberate Haafingar "
+        },
+        {
+          "id": 201,
+          "text": "Regain the Reach"
+        },
+        {
+          "id": 202,
+          "text": "Liberate the Reach"
+        },
+        {
+          "id": 301,
+          "text": "Regain Hjaalmarch"
+        },
+        {
+          "id": 302,
+          "text": "Liberate Hjaalmarch"
+        },
+        {
+          "id": 401,
+          "text": "Regain Whiterun Hold"
+        },
+        {
+          "id": 402,
+          "text": "Liberate Whiterun Hold"
+        },
+        {
+          "id": 501,
+          "text": "Regain Falkreath Hold"
+        },
+        {
+          "id": 502,
+          "text": "Liberate Falkreath Hold"
+        },
+        {
+          "id": 601,
+          "text": "Regain the Pale "
+        },
+        {
+          "id": 602,
+          "text": "Liberate the Pale"
+        },
+        {
+          "id": 701,
+          "text": "Regain Winterhold Hold"
+        },
+        {
+          "id": 702,
+          "text": "Liberate Winterhold Hold"
+        },
+        {
+          "id": 801,
+          "text": "Regain Eastmarch"
+        },
+        {
+          "id": 802,
+          "text": "xxx"
+        },
+        {
+          "id": 901,
+          "text": "Regain the Rift"
+        },
+        {
+          "id": 902,
+          "text": "Liberate the Rift"
+        },
+        {
+          "id": 1001,
+          "text": "Report to General Tullius"
+        },
+        {
+          "id": 1002,
+          "text": "Report to Ulfric Stormcloak"
+        }
+      ]
+    },
+    "00096E71": {
+      "formId": "00096E71",
+      "id": "CWSiegeObj",
+      "name": "Battle for <Alias=City>",
+      "objectives": [
+        {
+          "id": 0,
+          "text": ""
+        },
+        {
+          "id": 1000,
+          "text": "Get your Orders from <Alias=General>"
+        },
+        {
+          "id": 1005,
+          "text": "Break through the Enemy Barricade"
+        },
+        {
+          "id": 1015,
+          "text": "Follow <Alias=General>"
+        },
+        {
+          "id": 1020,
+          "text": "Open the Exterior Gate"
+        },
+        {
+          "id": 1030,
+          "text": "Open the Drawbridge"
+        },
+        {
+          "id": 1050,
+          "text": "Enter <Alias=City>"
+        },
+        {
+          "id": 1060,
+          "text": "Break through the First Barricade"
+        },
+        {
+          "id": 1070,
+          "text": "Break through the Second Barricade"
+        },
+        {
+          "id": 1080,
+          "text": "Break through the Final Barricade"
+        },
+        {
+          "id": 1200,
+          "text": "Force Jarl <Alias=Jarl> to surrender"
+        },
+        {
+          "id": 1210,
+          "text": "Accept Jarl <Alias=Jarl>'s surrender"
+        },
+        {
+          "id": 2000,
+          "text": "Meet with <Alias=General>"
+        },
+        {
+          "id": 2030,
+          "text": "Defend the Barricades"
+        },
+        {
+          "id": 2040,
+          "text": "Defend the Drawbridge"
+        },
+        {
+          "id": 2060,
+          "text": "Defend the Exterior Gate."
+        },
+        {
+          "id": 2065,
+          "text": "Defend the First Barricade"
+        },
+        {
+          "id": 2070,
+          "text": "Defend the Second Barricade"
+        },
+        {
+          "id": 2080,
+          "text": "Defend the Final Barricade"
+        },
+        {
+          "id": 2999,
+          "text": "Destroy Attackers (<Global=CWPercentPoolRemainingAttacker>% Remaining)"
+        },
+        {
+          "id": 3010,
+          "text": "Break through the Enemy Barricades"
+        },
+        {
+          "id": 3020,
+          "text": "Open the First Exterior Gate"
+        },
+        {
+          "id": 3030,
+          "text": "Open the Last Exterior Gate"
+        },
+        {
+          "id": 4001,
+          "text": "Force Ulfric Stormcloak to surrender"
+        },
+        {
+          "id": 4002,
+          "text": "Force General Tullius to surrender"
+        },
+        {
+          "id": 4101,
+          "text": "Execute Ulfric Stormcloak"
+        },
+        {
+          "id": 4102,
+          "text": "Execute General Tullius"
+        }
+      ]
+    },
+    "000934FB": {
+      "formId": "000934FB",
+      "id": "DBDestroy",
+      "name": "Destroy the Dark Brotherhood!",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Report Astrid's death to a guard"
+        },
+        {
+          "id": 20,
+          "text": "Speak with Commander Maro"
+        },
+        {
+          "id": 30,
+          "text": "Kill everyone in the Sanctuary!"
+        },
+        {
+          "id": 40,
+          "text": "Report back to Commander Maro"
+        }
+      ]
+    },
+    "000799E2": {
+      "formId": "000799E2",
+      "id": "TGTQ04",
+      "name": "Summerset Shadows",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Torsten Cruel-Sea"
+        },
+        {
+          "id": 20,
+          "text": "Speak to Niranye"
+        },
+        {
+          "id": 30,
+          "text": "(Optional) Discover leverage to sway Niranye"
+        },
+        {
+          "id": 40,
+          "text": "Travel to Uttering Hills Cave"
+        },
+        {
+          "id": 50,
+          "text": "Recover Fjolti's Silver Locket"
+        },
+        {
+          "id": 60,
+          "text": "(Optional) Destroy the Summerset Shadow's Banner"
+        },
+        {
+          "id": 70,
+          "text": "Return to Torsten Cruel-Sea"
+        }
+      ]
+    },
+    "000799E1": {
+      "formId": "000799E1",
+      "id": "TGTQ03",
+      "name": "Imitation Amnesty",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Olfrid Battle-Born"
+        },
+        {
+          "id": 20,
+          "text": "Steal the letter incriminating Arn"
+        },
+        {
+          "id": 30,
+          "text": "Forge the prison registry"
+        },
+        {
+          "id": 40,
+          "text": "Return to Olfrid Battle-Born"
+        }
+      ]
+    },
+    "000799E0": {
+      "formId": "000799E0",
+      "id": "TGTQ02",
+      "name": "The Dainty Sload",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Erikur"
+        },
+        {
+          "id": 20,
+          "text": "Acquire Balmora Blue"
+        },
+        {
+          "id": 30,
+          "text": "Plant the Balmora Blue"
+        },
+        {
+          "id": 40,
+          "text": "Return to Erikur"
+        }
+      ]
+    },
+    "000799DF": {
+      "formId": "000799DF",
+      "id": "TGTQ01",
+      "name": "Silver Lining",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Endon the Silversmith"
+        },
+        {
+          "id": 20,
+          "text": "Enter Pinewatch"
+        },
+        {
+          "id": 30,
+          "text": "Recover Endon's Silver Mold"
+        },
+        {
+          "id": 40,
+          "text": "Return to Endon"
+        }
+      ]
+    },
+    "0006E805": {
+      "formId": "0006E805",
+      "id": "C05",
+      "name": "Purity of Revenge",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Retrieve the fragments of Wuuthrad"
+        },
+        {
+          "id": 11,
+          "text": "(Optional) Wipe out the Silver Hand"
+        },
+        {
+          "id": 20,
+          "text": "Return to Jorrvaskr"
+        }
+      ]
+    },
+    "0006E803": {
+      "formId": "0006E803",
+      "id": "C01",
+      "name": "Proving Honor",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Skjor"
+        },
+        {
+          "id": 20,
+          "text": "Speak to <Alias=Observer>"
+        },
+        {
+          "id": 30,
+          "text": "Retrieve the fragment"
+        },
+        {
+          "id": 40,
+          "text": "Return to Jorrvaskr"
+        },
+        {
+          "id": 110,
+          "text": "Follow Vilkas"
+        }
+      ]
+    },
+    "00057F99": {
+      "formId": "00057F99",
+      "id": "TG08A",
+      "name": "Trinity Restored",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Listen to Karliah"
+        },
+        {
+          "id": 20,
+          "text": "Meet Karliah at the standing stone"
+        },
+        {
+          "id": 30,
+          "text": "Follow Karliah"
+        },
+        {
+          "id": 40,
+          "text": "Activate the Armor Stone"
+        },
+        {
+          "id": 42,
+          "text": "Equip the Nightingale Armor"
+        },
+        {
+          "id": 45,
+          "text": "Follow Karliah"
+        },
+        {
+          "id": 50,
+          "text": "Stand on vacant floor glyph"
+        },
+        {
+          "id": 60,
+          "text": "Speak to Karliah"
+        },
+        {
+          "id": 70,
+          "text": "Speak to Brynjolf"
+        }
+      ]
+    },
+    "000504F0": {
+      "formId": "000504F0",
+      "id": "CWMission07",
+      "name": "Compelling Tribute",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Find evidence"
+        },
+        {
+          "id": 20,
+          "text": "Blackmail <Alias=Steward>"
+        },
+        {
+          "id": 30,
+          "text": "Report to <Alias=FieldCO>"
+        },
+        {
+          "id": 40,
+          "text": "Meet the men"
+        },
+        {
+          "id": 50,
+          "text": "Follow <Alias=Friend> and ambush enemy scout"
+        },
+        {
+          "id": 60,
+          "text": "Take over the caravan"
+        },
+        {
+          "id": 90,
+          "text": "Report to <Alias=Friend>"
+        },
+        {
+          "id": 100,
+          "text": "Report success to <Alias=FieldCO>"
+        }
+      ]
+    },
+    "0004E50D": {
+      "formId": "0004E50D",
+      "id": "MQ102",
+      "name": "Before the Storm",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Talk to <Alias=RiverwoodFriend> in Riverwood"
+        },
+        {
+          "id": 20,
+          "text": "(Optional) Travel to Riverwood with <Alias=FactionFriend>"
+        },
+        {
+          "id": 30,
+          "text": "Talk to the Jarl of Whiterun"
+        }
+      ]
+    },
+    "0004E4E1": {
+      "formId": "0004E4E1",
+      "id": "DA09",
+      "name": "The Break of Dawn",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Find Meridia's beacon"
+        },
+        {
+          "id": 10,
+          "text": "Bring Meridia's beacon to Mount Kilkreath"
+        },
+        {
+          "id": 15,
+          "text": "Replace the beacon"
+        },
+        {
+          "id": 20,
+          "text": "Guide Meridia's Light through the temple"
+        },
+        {
+          "id": 30,
+          "text": "Destroy Malkoran"
+        },
+        {
+          "id": 40,
+          "text": "Retrieve Dawnbreaker"
+        }
+      ]
+    },
+    "0004D8D6": {
+      "formId": "0004D8D6",
+      "id": "DA02",
+      "name": "Boethiah's Calling",
+      "objectives": [
+        {
+          "id": 1,
+          "text": "Find the shrine of Boethiah"
+        },
+        {
+          "id": 5,
+          "text": "Find the cult of Boethiah"
+        },
+        {
+          "id": 10,
+          "text": "Lead someone to become trapped by the shrine and slay them"
+        },
+        {
+          "id": 15,
+          "text": "Slay the other cultists"
+        },
+        {
+          "id": 20,
+          "text": "Slay everyone at <Alias=Dungeon> stealthily"
+        },
+        {
+          "id": 30,
+          "text": "Retrieve and equip the Ebony Mail"
+        },
+        {
+          "id": 50,
+          "text": "Slay the Jarl of Solitude"
+        },
+        {
+          "id": 100,
+          "text": "Speak to Boethiah's Conduit"
+        },
+        {
+          "id": 101,
+          "text": "Speak to Boethiah's Conduit"
+        }
+      ]
+    },
+    "0004B2D9": {
+      "formId": "0004B2D9",
+      "id": "C00",
+      "name": "Take Up Arms",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Kodlak Whitemane"
+        },
+        {
+          "id": 20,
+          "text": "Train with Vilkas"
+        },
+        {
+          "id": 30,
+          "text": "Give Vilkas's sword to Eorlund"
+        },
+        {
+          "id": 40,
+          "text": "Bring Aela her shield"
+        },
+        {
+          "id": 50,
+          "text": "Follow Farkas to your quarters"
+        }
+      ]
+    },
+    "0004A37B": {
+      "formId": "0004A37B",
+      "id": "DA08",
+      "name": "The Whispering Door",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Find out what's wrong with Nelkir"
+        },
+        {
+          "id": 20,
+          "text": "Listen to the whispering door"
+        },
+        {
+          "id": 25,
+          "text": "Speak to Nelkir"
+        },
+        {
+          "id": 30,
+          "text": "Obtain the key to the whispering door"
+        },
+        {
+          "id": 40,
+          "text": "Open the whispering door"
+        },
+        {
+          "id": 50,
+          "text": "Retrieve the Ebony Blade"
+        }
+      ]
+    },
+    "00046EF2": {
+      "formId": "00046EF2",
+      "id": "MQ305",
+      "name": "Dragonslayer",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Help the heroes of Sovngarde dispel Alduin's mist"
+        },
+        {
+          "id": 20,
+          "text": "Defeat Alduin"
+        }
+      ]
+    },
+    "00046EF1": {
+      "formId": "00046EF1",
+      "id": "MQ304",
+      "name": "Sovngarde",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Find out how to defeat Alduin"
+        },
+        {
+          "id": 20,
+          "text": "Gain admittance to the Hall of Valor"
+        },
+        {
+          "id": 30,
+          "text": "Talk to the heroes of Sovngarde"
+        }
+      ]
+    },
+    "00046EF0": {
+      "formId": "00046EF0",
+      "id": "MQ303",
+      "name": "The World-Eater's Eyrie",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Set Odahviing free"
+        },
+        {
+          "id": 20,
+          "text": "Talk to Odahviing"
+        },
+        {
+          "id": 30,
+          "text": "Reach Alduin's portal to Sovngarde"
+        },
+        {
+          "id": 40,
+          "text": "Enter Sovngarde"
+        }
+      ]
+    },
+    "00045923": {
+      "formId": "00045923",
+      "id": "MQ302",
+      "name": "Season Unending",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Talk to Arngeir"
+        },
+        {
+          "id": 20,
+          "text": "Talk to General Tullius"
+        },
+        {
+          "id": 30,
+          "text": "Talk to Ulfric Stormcloak"
+        },
+        {
+          "id": 40,
+          "text": "Talk to Arngeir"
+        },
+        {
+          "id": 50,
+          "text": "Take your seat"
+        },
+        {
+          "id": 60,
+          "text": "Negotiate a truce"
+        }
+      ]
+    },
+    "00044C56": {
+      "formId": "00044C56",
+      "id": "MQ301",
+      "name": "The Fallen",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Talk to Paarthurnax"
+        },
+        {
+          "id": 11,
+          "text": "Talk to Arngeir"
+        },
+        {
+          "id": 12,
+          "text": "Talk to Esbern"
+        },
+        {
+          "id": 20,
+          "text": "Talk to the Jarl of Whiterun"
+        },
+        {
+          "id": 25,
+          "text": "Get Greybeards' help in negotiating a truce"
+        },
+        {
+          "id": 30,
+          "text": "Learn Shout to call Odahviing"
+        },
+        {
+          "id": 40,
+          "text": "Prepare trap for Odahviing"
+        },
+        {
+          "id": 50,
+          "text": "Call Odahviing to Dragonsreach"
+        },
+        {
+          "id": 60,
+          "text": "Defeat and trap Odahviing"
+        },
+        {
+          "id": 70,
+          "text": "Interrogate Odahviing"
+        }
+      ]
+    },
+    "0003FA16": {
+      "formId": "0003FA16",
+      "id": "MQPaarthurnax",
+      "name": "Paarthurnax",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Kill Paarthurnax"
+        },
+        {
+          "id": 20,
+          "text": "Talk to Delphine"
+        }
+      ]
+    },
+    "0003CEDA": {
+      "formId": "0003CEDA",
+      "id": "DB10",
+      "name": "Death Incarnate",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Enter the Sanctuary"
+        },
+        {
+          "id": 15,
+          "text": "Search for survivors"
+        },
+        {
+          "id": 20,
+          "text": "Kill the Legion soldiers inside the Sanctuary (<Global=DB10LegionAttackerDeadCount>/5)"
+        },
+        {
+          "id": 30,
+          "text": "Kill Nazir's attacker!"
+        },
+        {
+          "id": 35,
+          "text": "Speak with Nazir"
+        },
+        {
+          "id": 40,
+          "text": "Escape the Sanctuary"
+        },
+        {
+          "id": 50,
+          "text": "Embrace the Night Mother"
+        },
+        {
+          "id": 60,
+          "text": "Talk to Astrid"
+        },
+        {
+          "id": 70,
+          "text": "Kill Astrid"
+        },
+        {
+          "id": 80,
+          "text": "Return to the Night Mother"
+        },
+        {
+          "id": 81,
+          "text": "(Optional) Retrieve the Blade of Woe"
+        }
+      ]
+    },
+    "000242AF": {
+      "formId": "000242AF",
+      "id": "DA16",
+      "name": "Waking Nightmare",
+      "objectives": [
+        {
+          "id": 20,
+          "text": "Speak to Erandur"
+        },
+        {
+          "id": 25,
+          "text": "Follow Erandur to Nightcaller Temple"
+        },
+        {
+          "id": 28,
+          "text": "Speak to Erandur"
+        },
+        {
+          "id": 30,
+          "text": "Follow Erandur"
+        },
+        {
+          "id": 40,
+          "text": "Follow Erandur to the Library"
+        },
+        {
+          "id": 50,
+          "text": "Speak to Erandur"
+        },
+        {
+          "id": 55,
+          "text": "Locate \"The Dreamstride\""
+        },
+        {
+          "id": 57,
+          "text": "Speak to Erandur"
+        },
+        {
+          "id": 60,
+          "text": "Follow Erandur to the Laboratory"
+        },
+        {
+          "id": 65,
+          "text": "Speak to Erandur"
+        },
+        {
+          "id": 70,
+          "text": "Locate Vaermina's Torpor"
+        },
+        {
+          "id": 80,
+          "text": "Speak to Erandur"
+        },
+        {
+          "id": 100,
+          "text": "Drink Vaermina's Torpor"
+        },
+        {
+          "id": 110,
+          "text": "Release the Miasma"
+        },
+        {
+          "id": 120,
+          "text": "Disable the Magical Barrier"
+        },
+        {
+          "id": 130,
+          "text": "Speak to Erandur"
+        },
+        {
+          "id": 140,
+          "text": "Follow Erandur to the Skull of Corruption"
+        },
+        {
+          "id": 150,
+          "text": "Defeat Veren and Thorek"
+        },
+        {
+          "id": 160,
+          "text": "Speak to Erandur"
+        },
+        {
+          "id": 165,
+          "text": "Wait for Erandur to dispel the barrier"
+        },
+        {
+          "id": 170,
+          "text": "Murder Erandur"
+        },
+        {
+          "id": 180,
+          "text": "Allow Erandur to complete his ritual"
+        },
+        {
+          "id": 190,
+          "text": "Take the Skull of Corruption"
+        },
+        {
+          "id": 200,
+          "text": "Speak to Erandur"
+        }
+      ]
+    },
+    "0002AD16": {
+      "formId": "0002AD16",
+      "id": "DB04a",
+      "name": "The Silence Has Been Broken",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Speak with Astrid"
+        },
+        {
+          "id": 10,
+          "text": "Speak with Amaund Motierre"
+        },
+        {
+          "id": 15,
+          "text": "Talk to Rexus"
+        },
+        {
+          "id": 20,
+          "text": "Deliver the letter and amulet to Astrid"
+        },
+        {
+          "id": 30,
+          "text": "Show the amulet to Delvin Mallory"
+        },
+        {
+          "id": 40,
+          "text": "Report back to Astrid"
+        }
+      ]
+    },
+    "0003BCC4": {
+      "formId": "0003BCC4",
+      "id": "CWMission03",
+      "name": "A False Front",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Find the <Alias=Courier>"
+        },
+        {
+          "id": 20,
+          "text": "Retrieve the <Alias=Courier>'s package"
+        },
+        {
+          "id": 30,
+          "text": "Bring the documents to <Alias=FieldCO>"
+        },
+        {
+          "id": 40,
+          "text": "Bring the forged documents to <Alias=EnemyFieldCO>"
+        }
+      ]
+    },
+    "0003B681": {
+      "formId": "0003B681",
+      "id": "DA06",
+      "name": "The Cursed Tribe",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Find out what's happening in Largashbur"
+        },
+        {
+          "id": 50,
+          "text": "Bring Troll Fat and a Daedra Heart to Atub"
+        },
+        {
+          "id": 60,
+          "text": "Observe Atub's ritual"
+        },
+        {
+          "id": 70,
+          "text": "Speak with Yamarz"
+        },
+        {
+          "id": 80,
+          "text": "Meet Yamarz at Fallowstone Cave"
+        },
+        {
+          "id": 90,
+          "text": "Protect Yamarz"
+        },
+        {
+          "id": 100,
+          "text": "Defeat the giant"
+        },
+        {
+          "id": 110,
+          "text": "Take Shagrol's Hammer back to Largashbur"
+        },
+        {
+          "id": 120,
+          "text": "Place Shagrol's Hammer on the shrine in Largashbur"
+        }
+      ]
+    },
+    "00036193": {
+      "formId": "00036193",
+      "id": "MQ206",
+      "name": "Alduin's Bane",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Read the Elder Scroll at the Time-Wound"
+        },
+        {
+          "id": 20,
+          "text": "Learn the \"Dragonrend\" Shout from the Nord heroes"
+        },
+        {
+          "id": 30,
+          "text": "Defeat Alduin"
+        }
+      ]
+    },
+    "00036192": {
+      "formId": "00036192",
+      "id": "MQ203",
+      "name": "Alduin's Wall",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Escort Esbern to Riverwood"
+        },
+        {
+          "id": 20,
+          "text": "Talk to Esbern"
+        },
+        {
+          "id": 30,
+          "text": "Gain entrance to Sky Haven Temple"
+        },
+        {
+          "id": 40,
+          "text": "Learn the secret of Alduin's Wall"
+        }
+      ]
+    },
+    "00036191": {
+      "formId": "00036191",
+      "id": "MQ202",
+      "name": "A Cornered Rat",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Talk to Brynjolf"
+        },
+        {
+          "id": 20,
+          "text": "Search the Ratway for Esbern's hideout"
+        },
+        {
+          "id": 30,
+          "text": "Find Esbern in the Ratway Warrens"
+        },
+        {
+          "id": 40,
+          "text": "Talk to Esbern"
+        }
+      ]
+    },
+    "00035D5F": {
+      "formId": "00035D5F",
+      "id": "MQ201",
+      "name": "Diplomatic Immunity",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Meet Delphine in Riverwood"
+        },
+        {
+          "id": 10,
+          "text": "Meet Malborn in Solitude"
+        },
+        {
+          "id": 20,
+          "text": "Give Malborn the equipment"
+        },
+        {
+          "id": 30,
+          "text": "Meet Delphine at the stables"
+        },
+        {
+          "id": 40,
+          "text": "Talk to Malborn"
+        },
+        {
+          "id": 50,
+          "text": "Create a distraction and get away from the party"
+        },
+        {
+          "id": 55,
+          "text": "(Optional) Retrieve your gear"
+        },
+        {
+          "id": 60,
+          "text": "Search for information about the dragons returning"
+        },
+        {
+          "id": 70,
+          "text": "Search the torture chamber"
+        },
+        {
+          "id": 80,
+          "text": "Escape the Thalmor Embassy"
+        },
+        {
+          "id": 90,
+          "text": "Talk to Delphine"
+        }
+      ]
+    },
+    "0003372B": {
+      "formId": "0003372B",
+      "id": "MQ101",
+      "name": "Unbound",
+      "objectives": [
+        {
+          "id": 30,
+          "text": "Make your way to the Keep"
+        },
+        {
+          "id": 50,
+          "text": "Enter the Keep with Hadvar or Ralof"
+        },
+        {
+          "id": 60,
+          "text": "Find some equipment"
+        },
+        {
+          "id": 65,
+          "text": "Loot Gunjar's body"
+        },
+        {
+          "id": 70,
+          "text": "(Optional) Search the barrel for potions"
+        },
+        {
+          "id": 75,
+          "text": "(Optional) Attempt to pick the lock to the cage"
+        },
+        {
+          "id": 100,
+          "text": "Escape Helgen"
+        }
+      ]
+    },
+    "00032926": {
+      "formId": "00032926",
+      "id": "MQ106",
+      "name": "A Blade in the Dark",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Talk to Delphine"
+        },
+        {
+          "id": 20,
+          "text": "Locate the dragon burial site"
+        },
+        {
+          "id": 30,
+          "text": "Kill the dragon Sahloknir"
+        },
+        {
+          "id": 40,
+          "text": "Talk to Delphine"
+        }
+      ]
+    },
+    "0002610C": {
+      "formId": "0002610C",
+      "id": "MQ104",
+      "name": "Dragon Rising",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Talk to Jarl Balgruuf"
+        },
+        {
+          "id": 15,
+          "text": "Meet Irileth near the Western Watchtower"
+        },
+        {
+          "id": 20,
+          "text": "Kill the dragon"
+        },
+        {
+          "id": 30,
+          "text": "Investigate the dragon"
+        },
+        {
+          "id": 40,
+          "text": "Report back to Jarl Balgruuf"
+        },
+        {
+          "id": 50,
+          "text": "(Optional) Use your new Shout power"
+        }
+      ]
+    },
+    "0002610B": {
+      "formId": "0002610B",
+      "id": "CW02B",
+      "name": "The Jagged Crown",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Talk to Galmar"
+        },
+        {
+          "id": 20,
+          "text": "Meet Galmar outside Korvanjund"
+        },
+        {
+          "id": 40,
+          "text": "Retrieve the Jagged Crown"
+        },
+        {
+          "id": 50,
+          "text": "Find a way to open the gate"
+        },
+        {
+          "id": 80,
+          "text": "Deliver the crown to Ulfric Stormcloak"
+        },
+        {
+          "id": 90,
+          "text": "Get new orders"
+        },
+        {
+          "id": 99,
+          "text": "Defeat the enemy soldiers guarding Korvanjund. (<Global=MQ103DefenderDeadCount>/<Global=MQ103DefenderTotal>)"
+        }
+      ]
+    },
+    "000242BA": {
+      "formId": "000242BA",
+      "id": "MQ105",
+      "name": "The Way of the Voice",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to the Greybeards"
+        },
+        {
+          "id": 20,
+          "text": "Demonstrate your \"Unrelenting Force\" Shout"
+        },
+        {
+          "id": 25,
+          "text": "Speak to Arngeir"
+        },
+        {
+          "id": 30,
+          "text": "Learn the Word of Power from Einarth"
+        },
+        {
+          "id": 40,
+          "text": "Demonstrate your \"Unrelenting Force\" Shout (<Global=MQ105TargetsHit>/<Global=MQ105TargetsTotal>)"
+        },
+        {
+          "id": 50,
+          "text": "Learn the Word of Power from Borri"
+        },
+        {
+          "id": 60,
+          "text": "Demonstrate your \"Whirlwind Sprint\" Shout"
+        },
+        {
+          "id": 70,
+          "text": "Speak to Arngeir for further training"
+        }
+      ]
+    },
+    "0001BB9B": {
+      "formId": "0001BB9B",
+      "id": "DA14",
+      "name": "A Night To Remember",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Find Sam Guevenne"
+        },
+        {
+          "id": 12,
+          "text": "Find the Staff"
+        },
+        {
+          "id": 20,
+          "text": "Help clean up the Temple of Dibella"
+        },
+        {
+          "id": 30,
+          "text": "Apologize to the priestesses of Dibella"
+        },
+        {
+          "id": 40,
+          "text": "Ask about Sam and the staff in Rorikstead"
+        },
+        {
+          "id": 50,
+          "text": "Find Gleda the Goat"
+        },
+        {
+          "id": 75,
+          "text": "Bring Gleda the Goat back to Ennis in Rorikstead"
+        },
+        {
+          "id": 85,
+          "text": "Talk to Ysolda in Whiterun about the staff"
+        },
+        {
+          "id": 100,
+          "text": "Find the wedding ring in Witchmist Grove"
+        },
+        {
+          "id": 115,
+          "text": "Take the wedding ring"
+        },
+        {
+          "id": 125,
+          "text": "Return the wedding ring to Ysolda in Whiterun"
+        },
+        {
+          "id": 135,
+          "text": "Head to Morvunskar"
+        },
+        {
+          "id": 150,
+          "text": "Search Morvunskar for Sam and the Staff"
+        }
+      ]
+    },
+    "0002D75C": {
+      "formId": "0002D75C",
+      "id": "CW02A",
+      "name": "The Jagged Crown",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Talk to Legate Rikke"
+        },
+        {
+          "id": 20,
+          "text": "Meet Legate Rikke outside Korvanjund"
+        },
+        {
+          "id": 40,
+          "text": "Retrieve the Jagged Crown"
+        },
+        {
+          "id": 45,
+          "text": "Follow Legate Rikke"
+        },
+        {
+          "id": 50,
+          "text": "Find a way past the ambush"
+        },
+        {
+          "id": 55,
+          "text": "Follow Legate Rikke"
+        },
+        {
+          "id": 60,
+          "text": "Open the Hall of Stories door"
+        },
+        {
+          "id": 65,
+          "text": "Follow Legate Rikke"
+        },
+        {
+          "id": 70,
+          "text": "Find a way to open the gate"
+        },
+        {
+          "id": 72,
+          "text": "Defeat the Draugr (<Global=MQ103DraugrDeadCount>/<Global=MQ103DraugrTotal>)"
+        },
+        {
+          "id": 80,
+          "text": "Deliver the crown to General Tullius"
+        },
+        {
+          "id": 90,
+          "text": "Get new orders"
+        },
+        {
+          "id": 99,
+          "text": "Defeat the enemy soldiers. (<Global=MQ103DefenderDeadCount>/<Global=MQ103DefenderTotal>)"
+        }
+      ]
+    },
+    "0002D516": {
+      "formId": "0002D516",
+      "id": "MQ205",
+      "name": "Elder Knowledge",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Learn the location of the Elder Scroll"
+        },
+        {
+          "id": 20,
+          "text": "(Optional) Talk to Esbern"
+        },
+        {
+          "id": 30,
+          "text": "(Optional) Talk to Arngeir"
+        },
+        {
+          "id": 50,
+          "text": "Recover the Elder Scroll"
+        }
+      ]
+    },
+    "0002D515": {
+      "formId": "0002D515",
+      "id": "MQ204",
+      "name": "The Throat of the World",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Talk to Arngeir"
+        },
+        {
+          "id": 20,
+          "text": "Learn the \"Clear Skies\" Shout"
+        },
+        {
+          "id": 25,
+          "text": "Use the \"Clear Skies\" Shout to open the path"
+        },
+        {
+          "id": 30,
+          "text": "Talk to Paarthurnax"
+        },
+        {
+          "id": 40,
+          "text": "Learn the Word of Power from Paarthurnax"
+        },
+        {
+          "id": 50,
+          "text": "Use your \"Fire Breath\" Shout on Paarthurnax"
+        },
+        {
+          "id": 60,
+          "text": "Talk to Paarthurnax"
+        }
+      ]
+    },
+    "0002D512": {
+      "formId": "0002D512",
+      "id": "DA04",
+      "name": "Discerning the Transmundane",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Ask Urag about the insane book"
+        },
+        {
+          "id": 10,
+          "text": "Find Septimus Signus"
+        },
+        {
+          "id": 20,
+          "text": "Transcribe the Lexicon"
+        },
+        {
+          "id": 30,
+          "text": "Give the Lexicon to Septimus"
+        },
+        {
+          "id": 35,
+          "text": "Return to Septimus"
+        },
+        {
+          "id": 41,
+          "text": "Harvest High Elf blood"
+        },
+        {
+          "id": 42,
+          "text": "Harvest Wood Elf blood"
+        },
+        {
+          "id": 43,
+          "text": "Harvest Dark Elf blood"
+        },
+        {
+          "id": 44,
+          "text": "Harvest Falmer blood"
+        },
+        {
+          "id": 45,
+          "text": "Harvest Orc blood"
+        },
+        {
+          "id": 50,
+          "text": "Bring blood to Septimus"
+        },
+        {
+          "id": 55,
+          "text": "Take the Oghma Infinium"
+        }
+      ]
+    },
+    "0002C358": {
+      "formId": "0002C358",
+      "id": "DA11",
+      "name": "The Taste of Death",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Clear the Draugr from Reachcliff Cave"
+        },
+        {
+          "id": 20,
+          "text": "Speak to Eola"
+        },
+        {
+          "id": 30,
+          "text": "Convince Verulus to follow you"
+        },
+        {
+          "id": 40,
+          "text": "Lead Verulus to the Shrine of Namira"
+        },
+        {
+          "id": 50,
+          "text": "Kill Verulus"
+        },
+        {
+          "id": 60,
+          "text": "Feast on Verulus"
+        }
+      ]
+    },
+    "0002AC68": {
+      "formId": "0002AC68",
+      "id": "DA15",
+      "name": "The Mind of Madness",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Gain access to the Pelagius Wing of the Blue Palace"
+        },
+        {
+          "id": 45,
+          "text": "Use the key to gain access to the Pelagius Wing"
+        },
+        {
+          "id": 50,
+          "text": "Search for Dervenin's master in the Pelagius Wing"
+        },
+        {
+          "id": 100,
+          "text": "Use the Wabbajack to escape from Pelagius's Mind"
+        },
+        {
+          "id": 150,
+          "text": "Escape from the Blue Palace"
+        }
+      ]
+    },
+    "0002A49A": {
+      "formId": "0002A49A",
+      "id": "DA05",
+      "name": "Ill Met By Moonlight",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Sinding"
+        },
+        {
+          "id": 20,
+          "text": "Kill the great beast"
+        },
+        {
+          "id": 50,
+          "text": "Begin the hunt"
+        },
+        {
+          "id": 55,
+          "text": "Join the hunt"
+        },
+        {
+          "id": 60,
+          "text": "Kill Sinding"
+        },
+        {
+          "id": 61,
+          "text": "Skin Sinding"
+        },
+        {
+          "id": 65,
+          "text": "Speak with Hircine"
+        },
+        {
+          "id": 70,
+          "text": "Kill the Hunters"
+        },
+        {
+          "id": 80,
+          "text": "Talk to Sinding"
+        }
+      ]
+    },
+    "00028AD6": {
+      "formId": "00028AD6",
+      "id": "DA01",
+      "name": "The Black Star",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Find the elven mage from Aranea's vision"
+        },
+        {
+          "id": 20,
+          "text": "Speak to Nelacar"
+        },
+        {
+          "id": 30,
+          "text": "Find Azura's Star"
+        },
+        {
+          "id": 40,
+          "text": "Bring the Star to Aranea"
+        },
+        {
+          "id": 45,
+          "text": "Bring the Star to Nelacar"
+        },
+        {
+          "id": 60,
+          "text": "Speak to Azura"
+        },
+        {
+          "id": 62,
+          "text": "Tell Azura you're ready to enter the Star"
+        },
+        {
+          "id": 65,
+          "text": "Tell Nelacar you're ready to enter the Star"
+        },
+        {
+          "id": 80,
+          "text": "Destroy Malyn Varen's soul"
+        }
+      ]
+    },
+    "000240B8": {
+      "formId": "000240B8",
+      "id": "DA07",
+      "name": "Pieces of the Past",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Silus inside his house"
+        },
+        {
+          "id": 11,
+          "text": "Retrieve the pommel of Mehrunes' Razor"
+        },
+        {
+          "id": 12,
+          "text": "Retrieve the blade shards of Mehrunes' Razor"
+        },
+        {
+          "id": 14,
+          "text": "Retrieve the hilt of Mehrunes' Razor"
+        },
+        {
+          "id": 20,
+          "text": "Bring the pommel stone to Silus"
+        },
+        {
+          "id": 22,
+          "text": "Bring the blade shards to Silus"
+        },
+        {
+          "id": 24,
+          "text": "Bring the hilt to Silus"
+        },
+        {
+          "id": 30,
+          "text": "Meet Silus at the Shrine of Mehrunes Dagon"
+        },
+        {
+          "id": 40,
+          "text": "Speak to Mehrunes Dagon"
+        },
+        {
+          "id": 50,
+          "text": "Kill Silus"
+        },
+        {
+          "id": 60,
+          "text": "Speak to Mehrunes Dagon"
+        },
+        {
+          "id": 70,
+          "text": "Reforge Mehrunes' Razor"
+        },
+        {
+          "id": 75,
+          "text": "Claim Mehrunes' Razor"
+        }
+      ]
+    },
+    "00022F47": {
+      "formId": "00022F47",
+      "id": "DB02a",
+      "name": "Sanctuary",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak with Nazir"
+        },
+        {
+          "id": 20,
+          "text": "Receive the first set of contracts from Nazir"
+        }
+      ]
+    },
+    "00022F08": {
+      "formId": "00022F08",
+      "id": "DA10",
+      "name": "The House of Horrors",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Search the abandoned house"
+        },
+        {
+          "id": 20,
+          "text": "Find your reward"
+        },
+        {
+          "id": 30,
+          "text": "Find the priest of Boethiah"
+        },
+        {
+          "id": 35,
+          "text": "Free Logrolf"
+        },
+        {
+          "id": 40,
+          "text": "Go to the abandoned house"
+        },
+        {
+          "id": 50,
+          "text": "Beat Logrolf into submission"
+        },
+        {
+          "id": 60,
+          "text": "Kill Logrolf"
+        },
+        {
+          "id": 70,
+          "text": "Speak to Molag Bal"
+        }
+      ]
+    },
+    "00021556": {
+      "formId": "00021556",
+      "id": "TG00",
+      "name": "A Chance Arrangement",
+      "objectives": [
+        {
+          "id": 8,
+          "text": "Meet Brynjolf during daytime"
+        },
+        {
+          "id": 10,
+          "text": "Steal Madesi's Ring"
+        },
+        {
+          "id": 20,
+          "text": "Plant Madesi's Ring"
+        },
+        {
+          "id": 30,
+          "text": "Speak to Brynjolf"
+        }
+      ]
+    },
+    "00021555": {
+      "formId": "00021555",
+      "id": "TG09",
+      "name": "Darkness Returns",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Enter the Twilight Sepulcher"
+        },
+        {
+          "id": 20,
+          "text": "Speak to the Nightingale Sentinel"
+        },
+        {
+          "id": 25,
+          "text": "(Optional) Retrieve Nystrom's Journal"
+        },
+        {
+          "id": 30,
+          "text": "Follow the Pilgrim's Path"
+        },
+        {
+          "id": 40,
+          "text": "Return the Skeleton Key to the Ebonmere"
+        },
+        {
+          "id": 50,
+          "text": "Listen to Nocturnal"
+        },
+        {
+          "id": 60,
+          "text": "Speak to Karliah"
+        },
+        {
+          "id": 70,
+          "text": "Choose Nightingale Role"
+        }
+      ]
+    },
+    "00021554": {
+      "formId": "00021554",
+      "id": "TG08B",
+      "name": "Blindsighted",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Travel to Irkngthand"
+        },
+        {
+          "id": 20,
+          "text": "Speak to Karliah"
+        },
+        {
+          "id": 30,
+          "text": "Locate Mercer Frey"
+        },
+        {
+          "id": 40,
+          "text": "Slay Mercer Frey"
+        },
+        {
+          "id": 45,
+          "text": "Retrieve the Skeleton Key"
+        },
+        {
+          "id": 50,
+          "text": "Escape from Irkngthand"
+        },
+        {
+          "id": 60,
+          "text": "Speak to Karliah"
+        }
+      ]
+    },
+    "00021553": {
+      "formId": "00021553",
+      "id": "TG07",
+      "name": "The Pursuit",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Meet Karliah at the Ragged Flagon"
+        },
+        {
+          "id": 20,
+          "text": "Follow Karliah"
+        },
+        {
+          "id": 30,
+          "text": "Speak to Brynjolf"
+        },
+        {
+          "id": 40,
+          "text": "Infiltrate Mercer's House"
+        },
+        {
+          "id": 41,
+          "text": "(Optional) Shoot the mechanism to lower the ramp"
+        },
+        {
+          "id": 42,
+          "text": "(Optional) Speak to Vex about Vald"
+        },
+        {
+          "id": 50,
+          "text": "Discover evidence of Mercer's location"
+        },
+        {
+          "id": 60,
+          "text": "Speak to Brynjolf"
+        }
+      ]
+    },
+    "00021552": {
+      "formId": "00021552",
+      "id": "TG06",
+      "name": "Hard Answers",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak with Enthir"
+        },
+        {
+          "id": 20,
+          "text": "Speak with Calcelmo"
+        },
+        {
+          "id": 25,
+          "text": "Gain entry to Calcelmo's Museum"
+        },
+        {
+          "id": 27,
+          "text": "(Optional) Obtain the key to Calcelmo's Museum"
+        },
+        {
+          "id": 30,
+          "text": "Obtain Calcelmo's Falmer Translating Guide"
+        },
+        {
+          "id": 40,
+          "text": "Duplicate the writing on Calcelmo's Stone"
+        },
+        {
+          "id": 50,
+          "text": "Return to Enthir"
+        },
+        {
+          "id": 60,
+          "text": "Speak to Enthir"
+        },
+        {
+          "id": 70,
+          "text": "Speak to Karliah"
+        }
+      ]
+    },
+    "00021551": {
+      "formId": "00021551",
+      "id": "TG05",
+      "name": "Speaking With Silence",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Meet Mercer Frey outside Snow Veil Sanctum"
+        },
+        {
+          "id": 20,
+          "text": "Enter Snow Veil Sanctum"
+        },
+        {
+          "id": 35,
+          "text": "Find Karliah"
+        },
+        {
+          "id": 50,
+          "text": "Speak to Karliah"
+        }
+      ]
+    },
+    "00021550": {
+      "formId": "00021550",
+      "id": "TG04",
+      "name": "Scoundrel's Folly",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Mercer Frey"
+        },
+        {
+          "id": 20,
+          "text": "(Optional) Speak to Brynjolf"
+        },
+        {
+          "id": 30,
+          "text": "Speak to Gulum-Ei"
+        },
+        {
+          "id": 35,
+          "text": "Steal case of Firebrand Wine"
+        },
+        {
+          "id": 37,
+          "text": "Get information from Gulum-Ei"
+        },
+        {
+          "id": 40,
+          "text": "Shadow Gulum-Ei"
+        },
+        {
+          "id": 50,
+          "text": "Confront Gulum-Ei"
+        },
+        {
+          "id": 55,
+          "text": "Find alternative source of information"
+        },
+        {
+          "id": 60,
+          "text": "Return to Mercer Frey"
+        }
+      ]
+    },
+    "0002154F": {
+      "formId": "0002154F",
+      "id": "TG03",
+      "name": "Dampened Spirits",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Maven Black-Briar"
+        },
+        {
+          "id": 20,
+          "text": "Speak to Mallus Maccius"
+        },
+        {
+          "id": 30,
+          "text": "Speak to Sabjorn"
+        },
+        {
+          "id": 45,
+          "text": "Poison the Nest"
+        },
+        {
+          "id": 50,
+          "text": "Poison the Honningbrew Vat"
+        },
+        {
+          "id": 60,
+          "text": "Return to Sabjorn"
+        },
+        {
+          "id": 70,
+          "text": "Attend the tasting ceremony"
+        },
+        {
+          "id": 80,
+          "text": "Speak to Mallus Maccius"
+        },
+        {
+          "id": 90,
+          "text": "Identify Sabjorn's silent partner"
+        },
+        {
+          "id": 100,
+          "text": "Return to Maven Black-Briar"
+        },
+        {
+          "id": 110,
+          "text": "Return to Brynjolf"
+        }
+      ]
+    },
+    "0002154E": {
+      "formId": "0002154E",
+      "id": "TG02",
+      "name": "Loud and Clear",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Follow Brynjolf"
+        },
+        {
+          "id": 20,
+          "text": "Listen to Mercer Frey"
+        },
+        {
+          "id": 30,
+          "text": "Talk to Brynjolf"
+        },
+        {
+          "id": 40,
+          "text": "Burn three bee hives (<Global=TG02HiveCount>/3)"
+        },
+        {
+          "id": 45,
+          "text": "(Optional) Speak to Vex about Goldenglow Estate"
+        },
+        {
+          "id": 47,
+          "text": "(Optional) Enter Goldenglow using sewer"
+        },
+        {
+          "id": 48,
+          "text": "(Optional) Obtain the key to Aringoth's safe"
+        },
+        {
+          "id": 50,
+          "text": "Clear out Aringoth's safe"
+        },
+        {
+          "id": 60,
+          "text": "Return to Brynjolf"
+        }
+      ]
+    },
+    "0001F326": {
+      "formId": "0001F326",
+      "id": "TG01",
+      "name": "Taking Care of Business",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Locate Brynjolf at the Ragged Flagon"
+        },
+        {
+          "id": 20,
+          "text": "Collect Keerava's debt"
+        },
+        {
+          "id": 21,
+          "text": "(Optional) Use Talen-Jei to get to Keerava"
+        },
+        {
+          "id": 30,
+          "text": "Collect Bersi Honey-Hand's debt"
+        },
+        {
+          "id": 31,
+          "text": "(Optional) Smash Bersi's prized Dwarven Urn"
+        },
+        {
+          "id": 40,
+          "text": "Collect Haelga's debt"
+        },
+        {
+          "id": 41,
+          "text": "(Optional) Steal Haelga's Statue of Dibella"
+        },
+        {
+          "id": 50,
+          "text": "Return to Brynjolf"
+        }
+      ]
+    },
+    "0001F258": {
+      "formId": "0001F258",
+      "id": "MG08",
+      "name": "The Eye of Magnus",
+      "objectives": [
+        {
+          "id": 0,
+          "text": ""
+        },
+        {
+          "id": 10,
+          "text": "Use the Staff of Magnus to enter the College of Winterhold"
+        },
+        {
+          "id": 20,
+          "text": "Reach the Hall of the Elements"
+        },
+        {
+          "id": 30,
+          "text": "Defeat Ancano"
+        },
+        {
+          "id": 40,
+          "text": "Talk to Tolfdir"
+        },
+        {
+          "id": 50,
+          "text": "Speak with Quaranir"
+        }
+      ]
+    },
+    "0001F257": {
+      "formId": "0001F257",
+      "id": "MG07",
+      "name": "The Staff of Magnus",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Enter Labyrinthian"
+        },
+        {
+          "id": 20,
+          "text": "Find the Staff of Magnus"
+        },
+        {
+          "id": 30,
+          "text": "Defeat the Dragon Priest"
+        },
+        {
+          "id": 40,
+          "text": "Retrieve the Staff of Magnus"
+        },
+        {
+          "id": 50,
+          "text": "Exit Labrynthian"
+        },
+        {
+          "id": 60,
+          "text": "Escape the Thalmor"
+        },
+        {
+          "id": 70,
+          "text": "Find a way out of Labrynthian"
+        },
+        {
+          "id": 80,
+          "text": "Return to Tolfdir"
+        }
+      ]
+    },
+    "0001F256": {
+      "formId": "0001F256",
+      "id": "mg06",
+      "name": "Revealing the Unseen",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak with Mirabelle Ervine"
+        },
+        {
+          "id": 20,
+          "text": "Find the ruins of Mzulft"
+        },
+        {
+          "id": 25,
+          "text": "Search for Synod researchers"
+        },
+        {
+          "id": 30,
+          "text": "Reach the Oculory"
+        },
+        {
+          "id": 32,
+          "text": "Find the Focusing Crystal"
+        },
+        {
+          "id": 35,
+          "text": "Return the Crystal to Paratus"
+        },
+        {
+          "id": 37,
+          "text": "Follow Paratus"
+        },
+        {
+          "id": 40,
+          "text": "Place the Crystal into the Oculory"
+        },
+        {
+          "id": 50,
+          "text": "Focus the Oculory"
+        },
+        {
+          "id": 55,
+          "text": "Talk to Paratus"
+        },
+        {
+          "id": 60,
+          "text": "Report to Savos Aren"
+        },
+        {
+          "id": 70,
+          "text": "Reach Ancano"
+        }
+      ]
+    },
+    "0001F255": {
+      "formId": "0001F255",
+      "id": "MG05",
+      "name": "Containment",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Assess the damage to the Great Hall"
+        },
+        {
+          "id": 20,
+          "text": "Find the Arch-Mage"
+        },
+        {
+          "id": 30,
+          "text": "Protect the town of Winterhold"
+        },
+        {
+          "id": 40,
+          "text": "Defeat the creatures infesting Winterhold (<Global=MG05CreaturesKilled>/<Global=MG05CreaturesTotal>)"
+        },
+        {
+          "id": 50,
+          "text": "Report to Mirabelle Ervine"
+        }
+      ]
+    },
+    "0001F254": {
+      "formId": "0001F254",
+      "id": "MG04",
+      "name": "Good Intentions",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak with Tolfdir"
+        },
+        {
+          "id": 15,
+          "text": "Listen to Tolfdir"
+        },
+        {
+          "id": 20,
+          "text": "Follow Ancano"
+        },
+        {
+          "id": 30,
+          "text": "Speak with Quaranir"
+        },
+        {
+          "id": 40,
+          "text": "Find the Augur of Dunlain"
+        },
+        {
+          "id": 50,
+          "text": "Report to Savos Aren"
+        }
+      ]
+    },
+    "0001F253": {
+      "formId": "0001F253",
+      "id": "MG03",
+      "name": "Hitting the Books",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak with Mirabelle Ervine"
+        },
+        {
+          "id": 20,
+          "text": "Speak with Urag gro-Shub"
+        },
+        {
+          "id": 30,
+          "text": "Find the stolen books (<Global=MG03BooksFound>/<Global=MG03BooksTotal>)"
+        },
+        {
+          "id": 50,
+          "text": "(Optional) Free Orthorn"
+        },
+        {
+          "id": 60,
+          "text": "Return the books"
+        }
+      ]
+    },
+    "0001F252": {
+      "formId": "0001F252",
+      "id": "MG02",
+      "name": "Under Saarthal",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Meet Tolfdir outside Saarthal"
+        },
+        {
+          "id": 20,
+          "text": "Follow Tolfdir"
+        },
+        {
+          "id": 25,
+          "text": "Find Arniel Gane"
+        },
+        {
+          "id": 30,
+          "text": "Search for magical artifacts (<Global=MG02ItemsFound>/<Global=MG02ItemsTotal>)"
+        },
+        {
+          "id": 35,
+          "text": "Use the Saarthal Amulet to escape the trap"
+        },
+        {
+          "id": 40,
+          "text": "Follow Tolfdir"
+        },
+        {
+          "id": 50,
+          "text": "Tell Tolfdir about the vision"
+        },
+        {
+          "id": 60,
+          "text": "Follow Tolfdir"
+        },
+        {
+          "id": 65,
+          "text": "Find the danger within Saarthal"
+        },
+        {
+          "id": 70,
+          "text": "Talk to the Arch-Mage"
+        }
+      ]
+    },
+    "0001F251": {
+      "formId": "0001F251",
+      "id": "MG01",
+      "name": "First Lessons",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Join the College of Winterhold"
+        },
+        {
+          "id": 20,
+          "text": "Cast a Mage Light spell"
+        },
+        {
+          "id": 21,
+          "text": "Summon a Flame Atronach"
+        },
+        {
+          "id": 22,
+          "text": "Cast a Firebolt spell"
+        },
+        {
+          "id": 23,
+          "text": "Cast a Fear Spell"
+        },
+        {
+          "id": 24,
+          "text": "Cast a Healing Hands spell"
+        },
+        {
+          "id": 30,
+          "text": "Report to Mirabelle Ervine"
+        },
+        {
+          "id": 40,
+          "text": "Tour the College of Winterhold"
+        },
+        {
+          "id": 50,
+          "text": "Listen to Tolfdir"
+        }
+      ]
+    },
+    "0001EA59": {
+      "formId": "0001EA59",
+      "id": "DB11",
+      "name": "Hail Sithis!",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Talk to Nazir"
+        },
+        {
+          "id": 10,
+          "text": "Talk to Amaund Motierre"
+        },
+        {
+          "id": 15,
+          "text": "Board the Katariah"
+        },
+        {
+          "id": 20,
+          "text": "Kill the Emperor!"
+        },
+        {
+          "id": 40,
+          "text": "(Optional) Kill Commander Maro"
+        },
+        {
+          "id": 50,
+          "text": "Report to Amaund Motierre"
+        },
+        {
+          "id": 60,
+          "text": "Retrieve the payment"
+        },
+        {
+          "id": 70,
+          "text": "(Optional) Kill Amaund Motierre"
+        },
+        {
+          "id": 80,
+          "text": "Report to Nazir"
+        }
+      ]
+    },
+    "0001EA58": {
+      "formId": "0001EA58",
+      "id": "DB09",
+      "name": "To Kill an Empire",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Report to Astrid"
+        },
+        {
+          "id": 10,
+          "text": "Report to Commander Maro"
+        },
+        {
+          "id": 20,
+          "text": "Report to Gianna"
+        },
+        {
+          "id": 25,
+          "text": "Report to Gianna while wearing a chef's hat"
+        },
+        {
+          "id": 30,
+          "text": "Make the Potage le Magnifique"
+        },
+        {
+          "id": 40,
+          "text": "Follow Gianna to the dining room"
+        },
+        {
+          "id": 50,
+          "text": "Kill the Emperor"
+        },
+        {
+          "id": 60,
+          "text": "Escape the Tower!"
+        },
+        {
+          "id": 70,
+          "text": "Return to the Sanctuary"
+        }
+      ]
+    },
+    "0001EA57": {
+      "formId": "0001EA57",
+      "id": "DB08",
+      "name": "Recipe for Disaster",
+      "objectives": [
+        {
+          "id": 2,
+          "text": "Report to Festus Krex"
+        },
+        {
+          "id": 4,
+          "text": "Question Anton Virane"
+        },
+        {
+          "id": 6,
+          "text": "Kill Anton Virane"
+        },
+        {
+          "id": 10,
+          "text": "Kill Balagog gro-Nolob"
+        },
+        {
+          "id": 15,
+          "text": "(Optional) Drag Balagog's body to a hiding place"
+        },
+        {
+          "id": 20,
+          "text": "Take the Writ of Passage"
+        },
+        {
+          "id": 30,
+          "text": "Report back to Festus Krex"
+        }
+      ]
+    },
+    "0001EA56": {
+      "formId": "0001EA56",
+      "id": "DB07",
+      "name": "The Cure for Madness",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Talk to Astrid"
+        },
+        {
+          "id": 15,
+          "text": "Search Cicero's room"
+        },
+        {
+          "id": 17,
+          "text": "Read Cicero's diary"
+        },
+        {
+          "id": 19,
+          "text": "Talk to Astrid"
+        },
+        {
+          "id": 20,
+          "text": "Locate Arnbjorn"
+        },
+        {
+          "id": 25,
+          "text": "Talk to Arnbjorn"
+        },
+        {
+          "id": 30,
+          "text": "Enter the Dawnstar Sanctuary"
+        },
+        {
+          "id": 40,
+          "text": "Kill Cicero"
+        },
+        {
+          "id": 50,
+          "text": "Kill Cicero, or leave the Sanctuary"
+        },
+        {
+          "id": 60,
+          "text": "Report back to Astrid"
+        },
+        {
+          "id": 666,
+          "text": "Behold Shadowmere"
+        }
+      ]
+    },
+    "0001EA55": {
+      "formId": "0001EA55",
+      "id": "DB06",
+      "name": "Breaching Security",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Speak with Gabriella"
+        },
+        {
+          "id": 8,
+          "text": "(Optional) Steal Gaius Maro's travel schedule"
+        },
+        {
+          "id": 10,
+          "text": "Kill Gaius Maro"
+        },
+        {
+          "id": 20,
+          "text": "Plant the Incriminating Letter on Gaius Maro's body"
+        },
+        {
+          "id": 30,
+          "text": "Report back to Gabriella"
+        }
+      ]
+    },
+    "0001EA54": {
+      "formId": "0001EA54",
+      "id": "DB05",
+      "name": "Bound Until Death",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Kill Vittoria Vici"
+        },
+        {
+          "id": 20,
+          "text": "Report back to Astrid"
+        }
+      ]
+    },
+    "0001EA53": {
+      "formId": "0001EA53",
+      "id": "DB04",
+      "name": "Whispers in the Dark",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Hide in the Night Mother's coffin"
+        },
+        {
+          "id": 20,
+          "text": "Eavesdrop on Cicero"
+        },
+        {
+          "id": 30,
+          "text": "Talk to Cicero"
+        },
+        {
+          "id": 40,
+          "text": "Talk to Astrid"
+        },
+        {
+          "id": 50,
+          "text": "Receive a side contract from Nazir"
+        }
+      ]
+    },
+    "0001EA52": {
+      "formId": "0001EA52",
+      "id": "DB03",
+      "name": "Mourning Never Comes",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Speak with Astrid"
+        },
+        {
+          "id": 10,
+          "text": "Talk to Muiri"
+        },
+        {
+          "id": 20,
+          "text": "Kill Alain Dufont"
+        },
+        {
+          "id": 30,
+          "text": "(Optional) Kill Nilsine Shatter-Shield"
+        },
+        {
+          "id": 40,
+          "text": "Talk to Muiri"
+        },
+        {
+          "id": 50,
+          "text": "Report back to Astrid"
+        }
+      ]
+    },
+    "0001EA51": {
+      "formId": "0001EA51",
+      "id": "DB02",
+      "name": "With Friends Like These...",
+      "objectives": [
+        {
+          "id": 0,
+          "text": ""
+        },
+        {
+          "id": 10,
+          "text": "Kill one of the captives"
+        },
+        {
+          "id": 30,
+          "text": "Speak with Astrid"
+        },
+        {
+          "id": 40,
+          "text": "Enter the Dark Brotherhood Sanctuary"
+        },
+        {
+          "id": 50,
+          "text": "Speak with Astrid"
+        }
+      ]
+    },
+    "0001EA50": {
+      "formId": "0001EA50",
+      "id": "DB01",
+      "name": "Innocence Lost",
+      "objectives": [
+        {
+          "id": 5,
+          "text": " Talk to Aventus Aretino"
+        },
+        {
+          "id": 20,
+          "text": "Kill Grelod the Kind"
+        },
+        {
+          "id": 30,
+          "text": "Tell Aventus Aretino that Grelod is dead"
+        }
+      ]
+    },
+    "0001CEF6": {
+      "formId": "0001CEF6",
+      "id": "C06",
+      "name": "Glory of the Dead",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Attend Kodlak's funeral"
+        },
+        {
+          "id": 15,
+          "text": "Give the fragments of Wuuthrad to Eorlund"
+        },
+        {
+          "id": 17,
+          "text": "Retrieve Kodlak's fragment"
+        },
+        {
+          "id": 18,
+          "text": "Give the final fragment to Eorlund"
+        },
+        {
+          "id": 20,
+          "text": "Meet the Circle"
+        },
+        {
+          "id": 30,
+          "text": "Go to Ysgramor's Tomb with the Circle"
+        },
+        {
+          "id": 35,
+          "text": "Return Wuuthrad to Ysgramor"
+        },
+        {
+          "id": 40,
+          "text": "Get to the burial chamber"
+        },
+        {
+          "id": 50,
+          "text": "Speak to Kodlak"
+        },
+        {
+          "id": 60,
+          "text": "Put witch head into fire"
+        },
+        {
+          "id": 65,
+          "text": "Defeat the wolf spirit"
+        },
+        {
+          "id": 70,
+          "text": "Speak to Kodlak"
+        }
+      ]
+    },
+    "0001CEF5": {
+      "formId": "0001CEF5",
+      "id": "C04",
+      "name": "Blood's Honor",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Kodlak Whitemane"
+        },
+        {
+          "id": 20,
+          "text": "Collect a Glenmoril Witch's head"
+        },
+        {
+          "id": 25,
+          "text": "(Optional) Wipe out the Glenmoril Witches"
+        },
+        {
+          "id": 30,
+          "text": "Return to Kodlak"
+        }
+      ]
+    },
+    "0001CEF4": {
+      "formId": "0001CEF4",
+      "id": "C03",
+      "name": "The Silver Hand",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Talk to Skjor"
+        },
+        {
+          "id": 10,
+          "text": "Meet with Skjor at night"
+        },
+        {
+          "id": 15,
+          "text": "Enter the Underforge"
+        },
+        {
+          "id": 20,
+          "text": "Participate in the blood ritual"
+        },
+        {
+          "id": 25,
+          "text": "Talk to Aela"
+        },
+        {
+          "id": 30,
+          "text": "Kill the werewolf hunters"
+        },
+        {
+          "id": 31,
+          "text": "Talk to Aela"
+        }
+      ]
+    },
+    "0001BFC4": {
+      "formId": "0001BFC4",
+      "id": "DA03",
+      "name": "A Daedra's Best Friend",
+      "objectives": [
+        {
+          "id": 20,
+          "text": "Talk with Barbas"
+        },
+        {
+          "id": 25,
+          "text": "Join Barbas outside Haemar's Shame"
+        },
+        {
+          "id": 50,
+          "text": "Travel with Barbas to the shrine of Clavicus Vile"
+        },
+        {
+          "id": 75,
+          "text": "Join Barbas outside Rimerock Burrow"
+        },
+        {
+          "id": 100,
+          "text": "Retrieve the Rueful Axe with Barbas"
+        },
+        {
+          "id": 105,
+          "text": "Join Barbas outside Haemar's Shame"
+        },
+        {
+          "id": 110,
+          "text": "Return to the shrine of Clavicus Vile with Barbas and the Rueful Axe"
+        },
+        {
+          "id": 150,
+          "text": "Give the Rueful Axe to Clavicus Vile OR kill Barbas with the Rueful Axe"
+        },
+        {
+          "id": 155,
+          "text": "Speak to Clavicus Vile"
+        }
+      ]
+    },
+    "020098CB": {
+      "formId": "020098CB",
+      "id": "DLC1VQ03Hunter",
+      "name": "Prophet",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Follow Isran"
+        },
+        {
+          "id": 10,
+          "text": "Speak to Serana"
+        },
+        {
+          "id": 15,
+          "text": "Speak to Isran"
+        },
+        {
+          "id": 20,
+          "text": "Locate a Moth Priest"
+        },
+        {
+          "id": 24,
+          "text": "(Optional) Ask carriage drivers about the Moth Priest"
+        },
+        {
+          "id": 25,
+          "text": "(Optional) Visit the College of Winterhold to ask about the Moth Priest"
+        },
+        {
+          "id": 26,
+          "text": "(Optional) Ask innkeepers in cities about the Moth Priest"
+        },
+        {
+          "id": 27,
+          "text": "Speak to the innkeeper in Solitude"
+        },
+        {
+          "id": 30,
+          "text": "Ask people in Dragon Bridge if they saw the Moth Priest"
+        },
+        {
+          "id": 32,
+          "text": "Search along the road south of Dragon Bridge"
+        },
+        {
+          "id": 35,
+          "text": "Investigate the scene of the attack"
+        },
+        {
+          "id": 37,
+          "text": "Read the Vampire's Note"
+        },
+        {
+          "id": 40,
+          "text": "Rescue the Moth Priest"
+        },
+        {
+          "id": 41,
+          "text": "Deactivate the magic barrier"
+        },
+        {
+          "id": 42,
+          "text": "Defeat the enthralled Moth Priest"
+        },
+        {
+          "id": 45,
+          "text": "Speak to the Moth Priest"
+        },
+        {
+          "id": 50,
+          "text": "Report your success to Isran"
+        },
+        {
+          "id": 60,
+          "text": "Speak to the Moth Priest"
+        }
+      ]
+    },
+    "02007C25": {
+      "formId": "02007C25",
+      "id": "DLC1VQ08",
+      "name": "Kindred Judgment",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Serana"
+        },
+        {
+          "id": 20,
+          "text": "Speak to Isran"
+        },
+        {
+          "id": 30,
+          "text": "Confront Harkon with Auriel's Bow"
+        },
+        {
+          "id": 40,
+          "text": "Slay Harkon"
+        }
+      ]
+    },
+    "02005DA9": {
+      "formId": "02005DA9",
+      "id": "DLC1VQElder",
+      "name": "Seeking Disclosure",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Find The Elder Scroll (Dragon)"
+        },
+        {
+          "id": 20,
+          "text": "Find The Elder Scroll (Blood)"
+        },
+        {
+          "id": 30,
+          "text": "Bring both Elder Scrolls to Dexion"
+        }
+      ]
+    },
+    "0200594C": {
+      "formId": "0200594C",
+      "id": "DLC1VampireBaseIntro",
+      "name": "The Bloodstone Chalice",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak with Garan Marethi"
+        },
+        {
+          "id": 15,
+          "text": "Follow Garan"
+        },
+        {
+          "id": 20,
+          "text": "Take the Bloodstone Chalice to Redwater Spring"
+        },
+        {
+          "id": 30,
+          "text": "Fill the Chalice from the spring"
+        },
+        {
+          "id": 35,
+          "text": "Return to Garan Marethi"
+        },
+        {
+          "id": 40,
+          "text": "Defeat Stalf and Salonia"
+        },
+        {
+          "id": 50,
+          "text": "Fill the Chalice with vampire blood"
+        },
+        {
+          "id": 60,
+          "text": "Return to Garan Marethi"
+        }
+      ]
+    },
+    "02004E24": {
+      "formId": "02004E24",
+      "id": "DLC1HunterBaseIntro",
+      "name": "A New Order",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Meet Tolan at Stendarr's Beacon"
+        },
+        {
+          "id": 20,
+          "text": "Speak with Isran"
+        },
+        {
+          "id": 30,
+          "text": "Recruit Sorine Jurard"
+        },
+        {
+          "id": 40,
+          "text": "Recruit Gunmar"
+        },
+        {
+          "id": 45,
+          "text": "Help Gunmar defeat the bear"
+        },
+        {
+          "id": 47,
+          "text": "Speak to Gunmar"
+        },
+        {
+          "id": 50,
+          "text": "Recruit Florentius Baenius"
+        },
+        {
+          "id": 60,
+          "text": "Return to Isran"
+        }
+      ]
+    },
+    "02004C3D": {
+      "formId": "02004C3D",
+      "id": "DLC1VQ03Vampire",
+      "name": "Prophet",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Harkon"
+        },
+        {
+          "id": 20,
+          "text": "Listen to Harkon's speech"
+        },
+        {
+          "id": 23,
+          "text": "Locate a Moth Priest"
+        },
+        {
+          "id": 24,
+          "text": "(Optional) Ask carriage drivers about the Moth Priest"
+        },
+        {
+          "id": 25,
+          "text": "(Optional) Visit the College of Winterhold to ask about the Moth Priest"
+        },
+        {
+          "id": 26,
+          "text": "(Optional) Ask innkeepers in cities about the Moth Priest"
+        },
+        {
+          "id": 27,
+          "text": "Speak to the innkeeper in Solitude"
+        },
+        {
+          "id": 28,
+          "text": "Ask people in Dragon Bridge if they saw the Moth Priest"
+        },
+        {
+          "id": 30,
+          "text": "Search along the road that leads south from Dragon Bridge"
+        },
+        {
+          "id": 35,
+          "text": "Investigate the scene of the attack"
+        },
+        {
+          "id": 37,
+          "text": "Read the Vampire's Note"
+        },
+        {
+          "id": 38,
+          "text": "Capture the Moth Priest"
+        },
+        {
+          "id": 39,
+          "text": "Defeat the enthralled Moth Priest"
+        },
+        {
+          "id": 40,
+          "text": "Use your Vampire's Seduction power on the Moth Priest"
+        },
+        {
+          "id": 41,
+          "text": "Deactivate the magic barrier"
+        },
+        {
+          "id": 45,
+          "text": "Feed on the Moth Priest to make him your thrall"
+        },
+        {
+          "id": 47,
+          "text": "Command the Moth Priest to go to Volkihar Castle"
+        },
+        {
+          "id": 50,
+          "text": "Report your success to Harkon"
+        },
+        {
+          "id": 60,
+          "text": "Command the Moth Priest to read the Elder Scroll"
+        },
+        {
+          "id": 70,
+          "text": "Command the Moth Priest to read the scroll"
+        },
+        {
+          "id": 80,
+          "text": "Speak to Harkon"
+        }
+      ]
+    },
+    "02002F65": {
+      "formId": "02002F65",
+      "id": "DLC1VQ02",
+      "name": "Bloodline",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Lead Serana to her home"
+        },
+        {
+          "id": 20,
+          "text": "Speak to Harkon"
+        },
+        {
+          "id": 30,
+          "text": "Return to Isran"
+        }
+      ]
+    },
+    "0200352A": {
+      "formId": "0200352A",
+      "id": "DLC1VQ01",
+      "name": "Awakening",
+      "objectives": [
+        {
+          "id": 30,
+          "text": "Find out what the vampires are seeking"
+        },
+        {
+          "id": 40,
+          "text": "Speak to the mysterious woman"
+        }
+      ]
+    },
+    "02002853": {
+      "formId": "02002853",
+      "id": "DLC1VQ07",
+      "name": "Touching the Sky",
+      "objectives": [
+        {
+          "id": 20,
+          "text": "Locate Auriel's Bow"
+        },
+        {
+          "id": 30,
+          "text": "Speak to Gelebor"
+        },
+        {
+          "id": 50,
+          "text": "Survive Darkfall Passage"
+        },
+        {
+          "id": 70,
+          "text": "Fill the Initiate's Ewer (<Global=DLC1VQ07EwerFills>/<Global=DLC1VQ07EwerTotal>)"
+        },
+        {
+          "id": 80,
+          "text": "Gain entry to the Inner Sanctum"
+        },
+        {
+          "id": 90,
+          "text": "Locate Arch-Curate Vyrthur"
+        },
+        {
+          "id": 100,
+          "text": "Confront Arch-Curate Vyrthur"
+        },
+        {
+          "id": 110,
+          "text": "Slay Arch-Curate Vyrthur"
+        },
+        {
+          "id": 120,
+          "text": "Speak to Gelebor"
+        },
+        {
+          "id": 130,
+          "text": "Retrieve Auriel's Bow"
+        }
+      ]
+    },
+    "02002852": {
+      "formId": "02002852",
+      "id": "DLC1VQ06",
+      "name": "Unseen Visions",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Find a Moth Priest's knife"
+        },
+        {
+          "id": 20,
+          "text": "Gather bark from a Canticle Tree"
+        },
+        {
+          "id": 30,
+          "text": "Attract Ancestor Moth Swarms  (<Global=DLC1VQ06MothsFound>/<Global=DLC1VQ06MothsTotal>)"
+        },
+        {
+          "id": 40,
+          "text": "Enter the column of light and read the Elder Scroll (Blood)"
+        },
+        {
+          "id": 50,
+          "text": "Read the Elder Scroll (Blood)"
+        },
+        {
+          "id": 60,
+          "text": "Speak to Serana"
+        }
+      ]
+    },
+    "02002850": {
+      "formId": "02002850",
+      "id": "DLC1VQ05",
+      "name": "Beyond Death",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Locate Valerica"
+        },
+        {
+          "id": 20,
+          "text": "Speak to Valerica"
+        },
+        {
+          "id": 30,
+          "text": "Kill the Boneyard Keepers (<Global=DLC1VQ05KeepersKilled>/<Global=DLC1VQ05KeepersTotal>)"
+        },
+        {
+          "id": 40,
+          "text": "Speak to Valerica"
+        },
+        {
+          "id": 50,
+          "text": "Follow Valerica"
+        },
+        {
+          "id": 60,
+          "text": "Retrieve the Elder Scroll"
+        },
+        {
+          "id": 70,
+          "text": "Slay Durnehviir"
+        },
+        {
+          "id": 90,
+          "text": "Speak to Valerica"
+        },
+        {
+          "id": 95,
+          "text": "Follow Valerica"
+        },
+        {
+          "id": 100,
+          "text": "Retrieve the Elder Scroll"
+        },
+        {
+          "id": 110,
+          "text": "Speak to Valerica"
+        },
+        {
+          "id": 120,
+          "text": "Return to Tamriel"
+        }
+      ]
+    },
+    "0200284F": {
+      "formId": "0200284F",
+      "id": "DLC1VQ04",
+      "name": "Chasing Echoes",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Speak to Serana"
+        },
+        {
+          "id": 20,
+          "text": "Explore Castle Volkihar's Courtyard"
+        },
+        {
+          "id": 30,
+          "text": "Investigate the moondial"
+        },
+        {
+          "id": 40,
+          "text": "Explore Castle Volkihar's Ruined Tower"
+        },
+        {
+          "id": 45,
+          "text": "Locate Valerica's Journal"
+        },
+        {
+          "id": 50,
+          "text": "Speak to Serana"
+        },
+        {
+          "id": 52,
+          "text": "Gather Soul Gem Shards"
+        },
+        {
+          "id": 54,
+          "text": "Gather Finely Ground Bone Meal"
+        },
+        {
+          "id": 56,
+          "text": "Gather Purified Void Salts"
+        },
+        {
+          "id": 60,
+          "text": "Place the ingredients in the vessel"
+        },
+        {
+          "id": 70,
+          "text": "Speak to Serana"
+        },
+        {
+          "id": 80,
+          "text": "Enter the Soul Cairn"
+        },
+        {
+          "id": 90,
+          "text": "Speak to Serana"
+        },
+        {
+          "id": 100,
+          "text": "Become a vampire"
+        },
+        {
+          "id": 110,
+          "text": "Become partially soul trapped"
+        },
+        {
+          "id": 120,
+          "text": "Enter the Soul Cairn"
+        }
+      ]
+    },
+    "03010BEE": {
+      "formId": "03010BEE",
+      "id": "BYOHHousePale",
+      "name": "",
+      "objectives": [
+        {
+          "id": 30,
+          "text": "Speak to the Jarl of Dawnstar about the land for sale"
+        },
+        {
+          "id": 100,
+          "text": "Visit your new property in <Alias=Hold> hold"
+        },
+        {
+          "id": 110,
+          "text": "Use the Drafting Table to begin building your house"
+        },
+        {
+          "id": 120,
+          "text": "Use the Carpenter's Workbench to build the foundation of your house"
+        }
+      ]
+    },
+    "0300BE09": {
+      "formId": "0300BE09",
+      "id": "BYOHHouseHjaalmarch",
+      "name": "",
+      "objectives": [
+        {
+          "id": 30,
+          "text": "Speak to the Steward of Morthal about the land for sale"
+        },
+        {
+          "id": 100,
+          "text": "Visit your new property in <Alias=Hold> hold"
+        },
+        {
+          "id": 110,
+          "text": "Use the Drafting Table to begin building your house"
+        },
+        {
+          "id": 120,
+          "text": "Use the Carpenter's Workbench to build the foundation of your house"
+        }
+      ]
+    },
+    "0300305E": {
+      "formId": "0300305E",
+      "id": "BYOHHouseFalkreath",
+      "name": "",
+      "objectives": [
+        {
+          "id": 15,
+          "text": "Speak to the Jarl of Falkreath"
+        },
+        {
+          "id": 30,
+          "text": "Speak to the Steward of Falkreath about the land for sale"
+        },
+        {
+          "id": 100,
+          "text": "Visit your new property in <Alias=Hold> hold"
+        },
+        {
+          "id": 110,
+          "text": "Use the Drafting Table to begin building your house"
+        },
+        {
+          "id": 120,
+          "text": "Use the Carpenter's Workbench to build the foundation of your house"
+        }
+      ]
+    },
+    "0401CAF1": {
+      "formId": "0401CAF1",
+      "id": "DLC2SV02",
+      "name": "A New Source of Stalhrim",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Search for Baldor Iron-Shaper"
+        },
+        {
+          "id": 20,
+          "text": "Talk to Baldor Iron-Shaper"
+        },
+        {
+          "id": 30,
+          "text": "Retrieve the Stalhrim Source Map"
+        },
+        {
+          "id": 40,
+          "text": "Talk to Baldor Iron-Shaper"
+        }
+      ]
+    },
+    "04017F90": {
+      "formId": "04017F90",
+      "id": "DLC2MQ03",
+      "name": "The Fate of the Skaal",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Accompany Frea to Skaal Village"
+        },
+        {
+          "id": 20,
+          "text": "Talk to Storn Crag-Strider"
+        },
+        {
+          "id": 30,
+          "text": "Learn Word of Power"
+        },
+        {
+          "id": 40,
+          "text": "Talk to Storn"
+        },
+        {
+          "id": 50,
+          "text": "Use the \"Bend Will\" Shout on the Wind Stone"
+        },
+        {
+          "id": 60,
+          "text": "Defeat the Lurker"
+        },
+        {
+          "id": 70,
+          "text": "Talk to Storn"
+        }
+      ]
+    },
+    "04017F8F": {
+      "formId": "04017F8F",
+      "id": "DLC2MQ02",
+      "name": "The Temple of Miraak",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Find Frea"
+        },
+        {
+          "id": 10,
+          "text": "Talk to Frea"
+        },
+        {
+          "id": 20,
+          "text": "Defeat Miraak"
+        },
+        {
+          "id": 25,
+          "text": "Explore the Temple"
+        },
+        {
+          "id": 30,
+          "text": "Find the source of Miraak's power"
+        },
+        {
+          "id": 40,
+          "text": "Read the Black Book"
+        },
+        {
+          "id": 50,
+          "text": "Approach Miraak"
+        },
+        {
+          "id": 60,
+          "text": "Talk to Frea"
+        }
+      ]
+    },
+    "04017F8E": {
+      "formId": "04017F8E",
+      "id": "DLC2MQ01",
+      "name": "Dragonborn",
+      "objectives": [
+        {
+          "id": 5,
+          "text": "Find out who sent the Cultists"
+        },
+        {
+          "id": 7,
+          "text": "Read Cultists' Orders"
+        },
+        {
+          "id": 10,
+          "text": "Travel to Solstheim"
+        },
+        {
+          "id": 20,
+          "text": "Search for information about Miraak"
+        },
+        {
+          "id": 25,
+          "text": "Investigate the shrine"
+        },
+        {
+          "id": 30,
+          "text": "Reach the Temple of Miraak"
+        }
+      ]
+    },
+    "040179DE": {
+      "formId": "040179DE",
+      "id": "DLC2MQ05",
+      "name": "The Gardener of Men",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Read the Black Book"
+        },
+        {
+          "id": 20,
+          "text": "Learn the hidden knowledge of \"Epistolary Acumen\""
+        },
+        {
+          "id": 30,
+          "text": "Talk to Storn"
+        },
+        {
+          "id": 40,
+          "text": "Wait for Storn to read the book"
+        }
+      ]
+    },
+    "040179D7": {
+      "formId": "040179D7",
+      "id": "DLC2MQ06",
+      "name": "At the Summit of Apocrypha",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Unlock your \"Bend Will\" Shout"
+        },
+        {
+          "id": 20,
+          "text": "Read \"Waking Dreams\""
+        },
+        {
+          "id": 25,
+          "text": "Reach Miraak's Temple"
+        },
+        {
+          "id": 30,
+          "text": "Use the \"Bend Will\" Shout to tame Sahrotaar"
+        },
+        {
+          "id": 40,
+          "text": "Defeat Miraak"
+        }
+      ]
+    },
+    "04016E1F": {
+      "formId": "04016E1F",
+      "id": "DLC2MQ04",
+      "name": "The Path of Knowledge",
+      "objectives": [
+        {
+          "id": 10,
+          "text": "Talk to Neloth"
+        },
+        {
+          "id": 20,
+          "text": "Travel to Nchardak with Neloth"
+        },
+        {
+          "id": 40,
+          "text": "Restore the steam supply to the Dwemer reading room"
+        },
+        {
+          "id": 50,
+          "text": "Release the book from the Dwemer contraption"
+        }
+      ]
+    }
+  },
+  "globals": {
+    "00000ECA": {
+      "id": "DecapitationChance",
+      "origin": "Skyrim.esm"
+    },
+    "00017424": {
+      "id": "DA16ErandurCheckpoint",
+      "origin": "Skyrim.esm"
+    },
+    "0010FE9C": {
+      "id": "FFRiften02LynlyFriend",
+      "origin": "Skyrim.esm"
+    },
+    "0010FDEA": {
+      "id": "CompanionsGearChanceNone",
+      "origin": "Skyrim.esm"
+    },
+    "0010FD91": {
+      "id": "CompanionsThievingThreshold",
+      "origin": "Skyrim.esm"
+    },
+    "0010FC40": {
+      "id": "MiningSkillIncrement",
+      "origin": "Skyrim.esm"
+    },
+    "0010DE1E": {
+      "id": "CWDistantCatapultsAMB",
+      "origin": "Skyrim.esm"
+    },
+    "0010F980": {
+      "id": "TGDialogueOff",
+      "origin": "Skyrim.esm"
+    },
+    "0010F8BA": {
+      "id": "AtrFrgRecipeChestChance",
+      "origin": "Skyrim.esm"
+    },
+    "0010F8B9": {
+      "id": "AtrFrgDaedricRecipeChestChance",
+      "origin": "Skyrim.esm"
+    },
+    "0010F8B3": {
+      "id": "AtrFrgDaedricRecipeChance",
+      "origin": "Skyrim.esm"
+    },
+    "0010F8B2": {
+      "id": "AtrFrgRecipeChance",
+      "origin": "Skyrim.esm"
+    },
+    "0010F850": {
+      "id": "WE100ReadLetter",
+      "origin": "Skyrim.esm"
+    },
+    "0010EBA8": {
+      "id": "MaiqDialogue",
+      "origin": "Skyrim.esm"
+    },
+    "0010EA4A": {
+      "id": "MS11FollowUpStartDay",
+      "origin": "Skyrim.esm"
+    },
+    "0010E0BF": {
+      "id": "WIKill03Tax",
+      "origin": "Skyrim.esm"
+    },
+    "0010E0BE": {
+      "id": "WIKill03Inheritance",
+      "origin": "Skyrim.esm"
+    },
+    "0010C1CB": {
+      "id": "PerkMasterTrader",
+      "origin": "Skyrim.esm"
+    },
+    "0010B0E1": {
+      "id": "TGNToggle",
+      "origin": "Skyrim.esm"
+    },
+    "0010AB37": {
+      "id": "CanRehireErik",
+      "origin": "Skyrim.esm"
+    },
+    "0010AB36": {
+      "id": "CanRehireVorstag",
+      "origin": "Skyrim.esm"
+    },
+    "0010AB35": {
+      "id": "CanRehireStenvar",
+      "origin": "Skyrim.esm"
+    },
+    "0010AB34": {
+      "id": "CanRehireBelrand",
+      "origin": "Skyrim.esm"
+    },
+    "0010AB33": {
+      "id": "CanRehireMarcurio",
+      "origin": "Skyrim.esm"
+    },
+    "0010AB32": {
+      "id": "CanRehireJenassa",
+      "origin": "Skyrim.esm"
+    },
+    "0010AB31": {
+      "id": "HirelingRecognizeJenassaCOPY0000",
+      "origin": "Skyrim.esm"
+    },
+    "0010825C": {
+      "id": "TG07ValdTriggered",
+      "origin": "Skyrim.esm"
+    },
+    "001075F5": {
+      "id": "AcolyteHealingFarmer",
+      "origin": "Skyrim.esm"
+    },
+    "00107070": {
+      "id": "ShorsStoneMineOpen",
+      "origin": "Skyrim.esm"
+    },
+    "0010643E": {
+      "id": "doomTowerCountGlobal",
+      "origin": "Skyrim.esm"
+    },
+    "00106382": {
+      "id": "MQClearSkyFogGlobal",
+      "origin": "Skyrim.esm"
+    },
+    "00105CE2": {
+      "id": "DA16StoneDoorDown",
+      "origin": "Skyrim.esm"
+    },
+    "001052ED": {
+      "id": "DA16SkullDestroyed",
+      "origin": "Skyrim.esm"
+    },
+    "001052EC": {
+      "id": "DA16ErandurDead",
+      "origin": "Skyrim.esm"
+    },
+    "00105176": {
+      "id": "TGHonningbrewPackages",
+      "origin": "Skyrim.esm"
+    },
+    "00104F3D": {
+      "id": "HirelingRecognizeVorstag",
+      "origin": "Skyrim.esm"
+    },
+    "00104F3C": {
+      "id": "HirelingRecognizeStenvar",
+      "origin": "Skyrim.esm"
+    },
+    "00104F3B": {
+      "id": "HirelingRecognizeMarcurio",
+      "origin": "Skyrim.esm"
+    },
+    "00104F3A": {
+      "id": "HirelingRecognizeErik",
+      "origin": "Skyrim.esm"
+    },
+    "00104F39": {
+      "id": "HirelingRecognizeBelrand",
+      "origin": "Skyrim.esm"
+    },
+    "00104F38": {
+      "id": "HirelingRecognizeJenassa",
+      "origin": "Skyrim.esm"
+    },
+    "00104F35": {
+      "id": "CanReHire",
+      "origin": "Skyrim.esm"
+    },
+    "00104817": {
+      "id": "HirelingCommentNextAllowed",
+      "origin": "Skyrim.esm"
+    },
+    "00103649": {
+      "id": "TG00BrandSheiJail",
+      "origin": "Skyrim.esm"
+    },
+    "00103396": {
+      "id": "TGRMasterTotal",
+      "origin": "Skyrim.esm"
+    },
+    "001032BA": {
+      "id": "TGBrynUnlocked",
+      "origin": "Skyrim.esm"
+    },
+    "0010319F": {
+      "id": "SpecialLootChance",
+      "origin": "Skyrim.esm"
+    },
+    "00101DAB": {
+      "id": "MAGProjectileStormVar",
+      "origin": "Skyrim.esm"
+    },
+    "00101D7E": {
+      "id": "TGHonningbrewActive",
+      "origin": "Skyrim.esm"
+    },
+    "001007FF": {
+      "id": "TG04EECCheck",
+      "origin": "Skyrim.esm"
+    },
+    "000FFF51": {
+      "id": "TGProwlersProfit",
+      "origin": "Skyrim.esm"
+    },
+    "000FE6A3": {
+      "id": "FFR18OreCount",
+      "origin": "Skyrim.esm"
+    },
+    "000FE6A2": {
+      "id": "FFR18TuskCount",
+      "origin": "Skyrim.esm"
+    },
+    "000FE69F": {
+      "id": "FFR18GemCount",
+      "origin": "Skyrim.esm"
+    },
+    "000FE69D": {
+      "id": "FFR10SaltCount",
+      "origin": "Skyrim.esm"
+    },
+    "000FE69B": {
+      "id": "FFR07TeethCount",
+      "origin": "Skyrim.esm"
+    },
+    "000FE699": {
+      "id": "FFR04NightshadeCount",
+      "origin": "Skyrim.esm"
+    },
+    "000FE697": {
+      "id": "FFR04DeathbellCount",
+      "origin": "Skyrim.esm"
+    },
+    "000FE695": {
+      "id": "FFR04NirnCount",
+      "origin": "Skyrim.esm"
+    },
+    "000FE1DC": {
+      "id": "FFRiften06Found",
+      "origin": "Skyrim.esm"
+    },
+    "000FE1DA": {
+      "id": "FFRThaneQLDone",
+      "origin": "Skyrim.esm"
+    },
+    "000FDE76": {
+      "id": "MGRitualRestBook",
+      "origin": "Skyrim.esm"
+    },
+    "000FDE75": {
+      "id": "MGRitualIllBook",
+      "origin": "Skyrim.esm"
+    },
+    "000FDE74": {
+      "id": "MGRitualConjBook",
+      "origin": "Skyrim.esm"
+    },
+    "000FDE73": {
+      "id": "MGRitualAltBook",
+      "origin": "Skyrim.esm"
+    },
+    "000FDE72": {
+      "id": "MGRitualDestBook",
+      "origin": "Skyrim.esm"
+    },
+    "000FD5CE": {
+      "id": "MQ201PartyGuestHelloMax",
+      "origin": "Skyrim.esm"
+    },
+    "000FC85C": {
+      "id": "AchievementSideQuestCount",
+      "origin": "Skyrim.esm"
+    },
+    "000FC4E2": {
+      "id": "LevelGateIceWraith",
+      "origin": "Skyrim.esm"
+    },
+    "000F8A86": {
+      "id": "WEbountyCollectorCrimeGoldRequirement",
+      "origin": "Skyrim.esm"
+    },
+    "000F8A7F": {
+      "id": "WEbountyCollectorCrimeGold",
+      "origin": "Skyrim.esm"
+    },
+    "000F7CB2": {
+      "id": "InvestAmount",
+      "origin": "Skyrim.esm"
+    },
+    "000F728E": {
+      "id": "HPMarkarth",
+      "origin": "Skyrim.esm"
+    },
+    "000F728D": {
+      "id": "HPRiften",
+      "origin": "Skyrim.esm"
+    },
+    "000F728C": {
+      "id": "HPSolitude",
+      "origin": "Skyrim.esm"
+    },
+    "000F728B": {
+      "id": "HPWhiterun",
+      "origin": "Skyrim.esm"
+    },
+    "000F728A": {
+      "id": "HPWindhelm",
+      "origin": "Skyrim.esm"
+    },
+    "000F7289": {
+      "id": "HDMarkarthHall",
+      "origin": "Skyrim.esm"
+    },
+    "000F7288": {
+      "id": "HDMarkarthBedroom",
+      "origin": "Skyrim.esm"
+    },
+    "000F7287": {
+      "id": "HDMarkarthAlchemy",
+      "origin": "Skyrim.esm"
+    },
+    "000F7286": {
+      "id": "HDMarkarthEnchanting",
+      "origin": "Skyrim.esm"
+    },
+    "000F7285": {
+      "id": "HDSolitudeBedroom",
+      "origin": "Skyrim.esm"
+    },
+    "000F7284": {
+      "id": "HDSolitudeLiving",
+      "origin": "Skyrim.esm"
+    },
+    "000F7283": {
+      "id": "HDSolitudeKitchen",
+      "origin": "Skyrim.esm"
+    },
+    "000F7282": {
+      "id": "HDSolitudeAlchemy",
+      "origin": "Skyrim.esm"
+    },
+    "000F7281": {
+      "id": "HDSolitudeEnchanting",
+      "origin": "Skyrim.esm"
+    },
+    "000F7280": {
+      "id": "HDSolitudePatio",
+      "origin": "Skyrim.esm"
+    },
+    "000F727F": {
+      "id": "HDRiftenKitchen",
+      "origin": "Skyrim.esm"
+    },
+    "000F727E": {
+      "id": "HDRiftenPorch",
+      "origin": "Skyrim.esm"
+    },
+    "000F727D": {
+      "id": "HDRiftenAlchemy",
+      "origin": "Skyrim.esm"
+    },
+    "000F727C": {
+      "id": "HDRiftenBedroom",
+      "origin": "Skyrim.esm"
+    },
+    "000F727B": {
+      "id": "HDRiftenGarden",
+      "origin": "Skyrim.esm"
+    },
+    "000F727A": {
+      "id": "HDRiftenEnchanting",
+      "origin": "Skyrim.esm"
+    },
+    "000F7279": {
+      "id": "HDWhiterunLoft",
+      "origin": "Skyrim.esm"
+    },
+    "000F7278": {
+      "id": "HDWhiterunDining",
+      "origin": "Skyrim.esm"
+    },
+    "000F7277": {
+      "id": "HDWhiterunKitchen",
+      "origin": "Skyrim.esm"
+    },
+    "000F7276": {
+      "id": "HDWhiterunAlchemy",
+      "origin": "Skyrim.esm"
+    },
+    "000F7275": {
+      "id": "HDWhiterunBedroom",
+      "origin": "Skyrim.esm"
+    },
+    "000F7274": {
+      "id": "HDWhiterunLiving",
+      "origin": "Skyrim.esm"
+    },
+    "000F7273": {
+      "id": "HDWindhelmKitchen",
+      "origin": "Skyrim.esm"
+    },
+    "000F7272": {
+      "id": "HDWindhelmLiving",
+      "origin": "Skyrim.esm"
+    },
+    "000F7271": {
+      "id": "HDWindhelmBedroom",
+      "origin": "Skyrim.esm"
+    },
+    "000F7270": {
+      "id": "HDWindhelmArmory",
+      "origin": "Skyrim.esm"
+    },
+    "000F726F": {
+      "id": "HDWindhelmEnchanting",
+      "origin": "Skyrim.esm"
+    },
+    "000F726E": {
+      "id": "HDWindhelmAlchemy",
+      "origin": "Skyrim.esm"
+    },
+    "000F726D": {
+      "id": "HDWindhelmKiller",
+      "origin": "Skyrim.esm"
+    },
+    "000F69CF": {
+      "id": "VampireFeedReady",
+      "origin": "Skyrim.esm"
+    },
+    "000F5BC7": {
+      "id": "TGRQuitDelvin",
+      "origin": "Skyrim.esm"
+    },
+    "000F5BC6": {
+      "id": "TGRQuitVex",
+      "origin": "Skyrim.esm"
+    },
+    "000F57C7": {
+      "id": "TG04SceneEndDetected",
+      "origin": "Skyrim.esm"
+    },
+    "000F57C6": {
+      "id": "TG04SceneEndNormal",
+      "origin": "Skyrim.esm"
+    },
+    "000F4A38": {
+      "id": "LevelGateWispMother",
+      "origin": "Skyrim.esm"
+    },
+    "000F4A37": {
+      "id": "LevelGateWisp",
+      "origin": "Skyrim.esm"
+    },
+    "000F4A36": {
+      "id": "LevelGateBear",
+      "origin": "Skyrim.esm"
+    },
+    "000F4A35": {
+      "id": "LevelGateBearCave",
+      "origin": "Skyrim.esm"
+    },
+    "000F4A34": {
+      "id": "LevelGateBearSnow",
+      "origin": "Skyrim.esm"
+    },
+    "000F4A33": {
+      "id": "LevelGateFalmer",
+      "origin": "Skyrim.esm"
+    },
+    "000F49BD": {
+      "id": "HorseCost",
+      "origin": "Skyrim.esm"
+    },
+    "000F46D1": {
+      "id": "SkyforgeSmithing",
+      "origin": "Skyrim.esm"
+    },
+    "000F3926": {
+      "id": "HDMarkarthLiving",
+      "origin": "Skyrim.esm"
+    },
+    "000F3665": {
+      "id": "BlackreachElevatorAlftandGlobal",
+      "origin": "Skyrim.esm"
+    },
+    "000F3664": {
+      "id": "BlackreachElevatorRaldbtharGlobal",
+      "origin": "Skyrim.esm"
+    },
+    "000F3663": {
+      "id": "BlackreachElevatorMzinchaleftGlobal",
+      "origin": "Skyrim.esm"
+    },
+    "000F25D9": {
+      "id": "CartQuickExit",
+      "origin": "Skyrim.esm"
+    },
+    "000F2592": {
+      "id": "PCRestorationMaster",
+      "origin": "Skyrim.esm"
+    },
+    "000F2591": {
+      "id": "PCRestorationExpert",
+      "origin": "Skyrim.esm"
+    },
+    "000F2590": {
+      "id": "PCRestorationAdept",
+      "origin": "Skyrim.esm"
+    },
+    "000F258F": {
+      "id": "PCIllusionMaster",
+      "origin": "Skyrim.esm"
+    },
+    "000F258E": {
+      "id": "PCIllusionExpert",
+      "origin": "Skyrim.esm"
+    },
+    "000F258D": {
+      "id": "PCIllusionAdept",
+      "origin": "Skyrim.esm"
+    },
+    "000F258C": {
+      "id": "PCDestructionMaster",
+      "origin": "Skyrim.esm"
+    },
+    "000F258B": {
+      "id": "PCDestructionExpert",
+      "origin": "Skyrim.esm"
+    },
+    "000F258A": {
+      "id": "PCDestructionAdept",
+      "origin": "Skyrim.esm"
+    },
+    "000F2589": {
+      "id": "PCConjurationMaster",
+      "origin": "Skyrim.esm"
+    },
+    "000F2588": {
+      "id": "PCConjurationExpert",
+      "origin": "Skyrim.esm"
+    },
+    "000F2587": {
+      "id": "PCConjurationAdept",
+      "origin": "Skyrim.esm"
+    },
+    "000F2586": {
+      "id": "PCAlterationMaster",
+      "origin": "Skyrim.esm"
+    },
+    "000F2585": {
+      "id": "PCAlterationExpert",
+      "origin": "Skyrim.esm"
+    },
+    "000F2584": {
+      "id": "PCAlterationAdept",
+      "origin": "Skyrim.esm"
+    },
+    "000EC42E": {
+      "id": "LevelGateGiant",
+      "origin": "Skyrim.esm"
+    },
+    "000EC42D": {
+      "id": "LevelGateHagraven",
+      "origin": "Skyrim.esm"
+    },
+    "000EC42C": {
+      "id": "LevelGateTrollCave",
+      "origin": "Skyrim.esm"
+    },
+    "000EC42B": {
+      "id": "LevelGateTrollFrost",
+      "origin": "Skyrim.esm"
+    },
+    "000EC42A": {
+      "id": "LevelGateSpriggan",
+      "origin": "Skyrim.esm"
+    },
+    "000D4D17": {
+      "id": "PotionRackGlobal",
+      "origin": "Skyrim.esm"
+    },
+    "000F20BF": {
+      "id": "GuildCost",
+      "origin": "Skyrim.esm"
+    },
+    "000F1AB0": {
+      "id": "CWMission07Test",
+      "origin": "Skyrim.esm"
+    },
+    "000F1A4E": {
+      "id": "DA16OnTheWay",
+      "origin": "Skyrim.esm"
+    },
+    "000EFC75": {
+      "id": "NightEyeTransitionGlobal",
+      "origin": "Skyrim.esm"
+    },
+    "000EF57A": {
+      "id": "TGBadInfo",
+      "origin": "Skyrim.esm"
+    },
+    "000ED06D": {
+      "id": "PlayerIsVampire",
+      "origin": "Skyrim.esm"
+    },
+    "000ED06C": {
+      "id": "PlayerIsWerewolf",
+      "origin": "Skyrim.esm"
+    },
+    "000EA5FF": {
+      "id": "TGRFailArrestVex",
+      "origin": "Skyrim.esm"
+    },
+    "000EA5FE": {
+      "id": "TGRFailArrestDelvin",
+      "origin": "Skyrim.esm"
+    },
+    "000EA588": {
+      "id": "CarriageAllowCWDisable",
+      "origin": "Skyrim.esm"
+    },
+    "000E595A": {
+      "id": "TGTalkGate",
+      "origin": "Skyrim.esm"
+    },
+    "000E4D71": {
+      "id": "NN01Count",
+      "origin": "Skyrim.esm"
+    },
+    "000E49F6": {
+      "id": "FFSS01Cleared",
+      "origin": "Skyrim.esm"
+    },
+    "000E3EAA": {
+      "id": "FFHM01Found",
+      "origin": "Skyrim.esm"
+    },
+    "000E332F": {
+      "id": "FFSarethi01JazCount",
+      "origin": "Skyrim.esm"
+    },
+    "000E316C": {
+      "id": "DA04MinLevel",
+      "origin": "Skyrim.esm"
+    },
+    "000E16C8": {
+      "id": "DA16Walk",
+      "origin": "Skyrim.esm"
+    },
+    "000E0CDC": {
+      "id": "WICastNonHostileTimer",
+      "origin": "Skyrim.esm"
+    },
+    "000E0C32": {
+      "id": "CWPlayerInGuardOffLimitsArea",
+      "origin": "Skyrim.esm"
+    },
+    "000DD5FC": {
+      "id": "IvarsteadScene",
+      "origin": "Skyrim.esm"
+    },
+    "000DBB0A": {
+      "id": "IvarsteadLynly",
+      "origin": "Skyrim.esm"
+    },
+    "000DBB07": {
+      "id": "FFI02Sad",
+      "origin": "Skyrim.esm"
+    },
+    "000DBB06": {
+      "id": "FFI02Happy",
+      "origin": "Skyrim.esm"
+    },
+    "000DAB0A": {
+      "id": "FFI04Planted",
+      "origin": "Skyrim.esm"
+    },
+    "000D9D02": {
+      "id": "FFI03BearCount",
+      "origin": "Skyrim.esm"
+    },
+    "000D91F9": {
+      "id": "MS06MinLevel",
+      "origin": "Skyrim.esm"
+    },
+    "000D4FD3": {
+      "id": "FFRiften22End",
+      "origin": "Skyrim.esm"
+    },
+    "000D06B2": {
+      "id": "TGRFailDelvin",
+      "origin": "Skyrim.esm"
+    },
+    "000D06B1": {
+      "id": "TGRFailVex",
+      "origin": "Skyrim.esm"
+    },
+    "000D065B": {
+      "id": "MarriageGoldEarned",
+      "origin": "Skyrim.esm"
+    },
+    "000D0568": {
+      "id": "BookShelfGlobal",
+      "origin": "Skyrim.esm"
+    },
+    "000CDE3E": {
+      "id": "RealCartOn",
+      "origin": "Skyrim.esm"
+    },
+    "000CDA4A": {
+      "id": "MarriagePerkTimer",
+      "origin": "Skyrim.esm"
+    },
+    "000CD6CF": {
+      "id": "CWCountMissionsDone",
+      "origin": "Skyrim.esm"
+    },
+    "000CAF93": {
+      "id": "MQAlduinIgnoreDragonrend",
+      "origin": "Skyrim.esm"
+    },
+    "000BD722": {
+      "id": "MS04MinLevel",
+      "origin": "Skyrim.esm"
+    },
+    "000BCD0F": {
+      "id": "QuestReward03Large",
+      "origin": "Skyrim.esm"
+    },
+    "000BCD0D": {
+      "id": "QuestReward02Medium",
+      "origin": "Skyrim.esm"
+    },
+    "000BCD0C": {
+      "id": "QuestReward04Wow",
+      "origin": "Skyrim.esm"
+    },
+    "000BCD0B": {
+      "id": "QuestReward01Small",
+      "origin": "Skyrim.esm"
+    },
+    "000BBCB0": {
+      "id": "TG06KeyOwn",
+      "origin": "Skyrim.esm"
+    },
+    "000BA1E6": {
+      "id": "WEMadmanKilled",
+      "origin": "Skyrim.esm"
+    },
+    "000B91A8": {
+      "id": "WECarvansKilled",
+      "origin": "Skyrim.esm"
+    },
+    "000B85FC": {
+      "id": "TG03Breadcrumb",
+      "origin": "Skyrim.esm"
+    },
+    "000B8142": {
+      "id": "WETalsgarIsDead",
+      "origin": "Skyrim.esm"
+    },
+    "000B5E15": {
+      "id": "WEThalmorAskAboutTalos",
+      "origin": "Skyrim.esm"
+    },
+    "000AF273": {
+      "id": "TGLTick",
+      "origin": "Skyrim.esm"
+    },
+    "000AF271": {
+      "id": "TGLDayStored",
+      "origin": "Skyrim.esm"
+    },
+    "000AF080": {
+      "id": "TGLTon",
+      "origin": "Skyrim.esm"
+    },
+    "000AF07F": {
+      "id": "TGLBryn",
+      "origin": "Skyrim.esm"
+    },
+    "000AF07B": {
+      "id": "TGLVex",
+      "origin": "Skyrim.esm"
+    },
+    "000AF07A": {
+      "id": "TGLDelvin",
+      "origin": "Skyrim.esm"
+    },
+    "000AEFFA": {
+      "id": "PerkConnectedAmount",
+      "origin": "Skyrim.esm"
+    },
+    "000AD7AE": {
+      "id": "WICommentChanceDiseased",
+      "origin": "Skyrim.esm"
+    },
+    "000A3128": {
+      "id": "FFRiften21JFound",
+      "origin": "Skyrim.esm"
+    },
+    "000A0F4E": {
+      "id": "WIAddItem07PayB",
+      "origin": "Skyrim.esm"
+    },
+    "000A0F4C": {
+      "id": "WIAddItem07PayA",
+      "origin": "Skyrim.esm"
+    },
+    "0009BB26": {
+      "id": "WICraftItemAlchemySkillMedium",
+      "origin": "Skyrim.esm"
+    },
+    "0009BB23": {
+      "id": "WICraftItemEnchantingSkillMedium",
+      "origin": "Skyrim.esm"
+    },
+    "0005451C": {
+      "id": "WICraftItemSmithingSkillMedium",
+      "origin": "Skyrim.esm"
+    },
+    "0003C7A1": {
+      "id": "WINextCraftItem",
+      "origin": "Skyrim.esm"
+    },
+    "0001B724": {
+      "id": "MGR11Reward05",
+      "origin": "Skyrim.esm"
+    },
+    "0001B723": {
+      "id": "MGR11Reward04",
+      "origin": "Skyrim.esm"
+    },
+    "0001B567": {
+      "id": "MGR11Reward03",
+      "origin": "Skyrim.esm"
+    },
+    "0001AD77": {
+      "id": "MGR11Reward02",
+      "origin": "Skyrim.esm"
+    },
+    "0001A4A8": {
+      "id": "MGR11Reward01",
+      "origin": "Skyrim.esm"
+    },
+    "00085FBE": {
+      "id": "FFRiften02Solved",
+      "origin": "Skyrim.esm"
+    },
+    "00085DFA": {
+      "id": "FFRiften01Counter",
+      "origin": "Skyrim.esm"
+    },
+    "0007F8F0": {
+      "id": "SittingAngleLimit",
+      "origin": "Skyrim.esm"
+    },
+    "0007EA26": {
+      "id": "DA16Boss",
+      "origin": "Skyrim.esm"
+    },
+    "00078660": {
+      "id": "DA16Lab",
+      "origin": "Skyrim.esm"
+    },
+    "0007865F": {
+      "id": "DA16Library",
+      "origin": "Skyrim.esm"
+    },
+    "000727B3": {
+      "id": "TGRNStoredWhiterun",
+      "origin": "Skyrim.esm"
+    },
+    "000727B2": {
+      "id": "TGRNStoredWindhelm",
+      "origin": "Skyrim.esm"
+    },
+    "000727B1": {
+      "id": "TGRNStoredSolitude",
+      "origin": "Skyrim.esm"
+    },
+    "000727B0": {
+      "id": "TGRNStoredMarkarth",
+      "origin": "Skyrim.esm"
+    },
+    "000727AF": {
+      "id": "TGRNStoredRiften",
+      "origin": "Skyrim.esm"
+    },
+    "000727AE": {
+      "id": "TGRNWin",
+      "origin": "Skyrim.esm"
+    },
+    "000727AD": {
+      "id": "TGRNTotal",
+      "origin": "Skyrim.esm"
+    },
+    "000727AC": {
+      "id": "TGRNStored",
+      "origin": "Skyrim.esm"
+    },
+    "0006F3D0": {
+      "id": "TGRNGold",
+      "origin": "Skyrim.esm"
+    },
+    "0006D541": {
+      "id": "TGCrownGemsFoundQuest",
+      "origin": "Skyrim.esm"
+    },
+    "0006D540": {
+      "id": "TGCrownGemsTotal",
+      "origin": "Skyrim.esm"
+    },
+    "0006D53F": {
+      "id": "TGCrownGemsFound",
+      "origin": "Skyrim.esm"
+    },
+    "00065C56": {
+      "id": "FFRiftenJailPass",
+      "origin": "Skyrim.esm"
+    },
+    "00065C34": {
+      "id": "FFRiften19Brawl",
+      "origin": "Skyrim.esm"
+    },
+    "00065BE0": {
+      "id": "FFRiftenThaneCount",
+      "origin": "Skyrim.esm"
+    },
+    "00065AFF": {
+      "id": "FFRiften12Done",
+      "origin": "Skyrim.esm"
+    },
+    "0005B3B5": {
+      "id": "FFRiften18Count",
+      "origin": "Skyrim.esm"
+    },
+    "00043E56": {
+      "id": "FFRiften14Count",
+      "origin": "Skyrim.esm"
+    },
+    "00041FDF": {
+      "id": "FFRiften03Arrest",
+      "origin": "Skyrim.esm"
+    },
+    "00041F96": {
+      "id": "FFRiften11MarkCount",
+      "origin": "Skyrim.esm"
+    },
+    "0003C50C": {
+      "id": "FFRiften02LynlyDead",
+      "origin": "Skyrim.esm"
+    },
+    "0002BA19": {
+      "id": "PlayerWerewolfShiftBackTime",
+      "origin": "Skyrim.esm"
+    },
+    "00021CDB": {
+      "id": "VampireDiseaseApply",
+      "origin": "Skyrim.esm"
+    },
+    "000E6806": {
+      "id": "BladesBlessingTimer",
+      "origin": "Skyrim.esm"
+    },
+    "000E518F": {
+      "id": "WIWaitDragon",
+      "origin": "Skyrim.esm"
+    },
+    "000E518E": {
+      "id": "WINextDragon",
+      "origin": "Skyrim.esm"
+    },
+    "000E2216": {
+      "id": "dunValthumeVesselCollectedCount",
+      "origin": "Skyrim.esm"
+    },
+    "000E167A": {
+      "id": "TGRadiantGoDelvin",
+      "origin": "Skyrim.esm"
+    },
+    "000E1679": {
+      "id": "TGRadiantGoVex",
+      "origin": "Skyrim.esm"
+    },
+    "000DC9E2": {
+      "id": "DA08MinLevel",
+      "origin": "Skyrim.esm"
+    },
+    "000DC9DA": {
+      "id": "ArenaLargeWager",
+      "origin": "Skyrim.esm"
+    },
+    "000DC9D9": {
+      "id": "ArenaMediumWager",
+      "origin": "Skyrim.esm"
+    },
+    "000DC9D8": {
+      "id": "ArenaSmallWager",
+      "origin": "Skyrim.esm"
+    },
+    "000DB2A5": {
+      "id": "WRackPlaqueGlobal",
+      "origin": "Skyrim.esm"
+    },
+    "000D54BD": {
+      "id": "TGFenceStage04",
+      "origin": "Skyrim.esm"
+    },
+    "000D54BC": {
+      "id": "TGFenceStage03",
+      "origin": "Skyrim.esm"
+    },
+    "000D54BB": {
+      "id": "TGFenceStage02",
+      "origin": "Skyrim.esm"
+    },
+    "000D54BA": {
+      "id": "TGFenceStage00",
+      "origin": "Skyrim.esm"
+    },
+    "000D54B9": {
+      "id": "TGFenceStage01",
+      "origin": "Skyrim.esm"
+    },
+    "000D3E91": {
+      "id": "TGCrimeSolitudeTaken",
+      "origin": "Skyrim.esm"
+    },
+    "000D3E90": {
+      "id": "TGCrimeWindhelmTaken",
+      "origin": "Skyrim.esm"
+    },
+    "000D3E8F": {
+      "id": "TGCrimeWhiterunTaken",
+      "origin": "Skyrim.esm"
+    },
+    "000D3E8E": {
+      "id": "TGCrimeMarkarthTaken",
+      "origin": "Skyrim.esm"
+    },
+    "000D3E8D": {
+      "id": "TGCrimeRiftenTaken",
+      "origin": "Skyrim.esm"
+    },
+    "000D1954": {
+      "id": "SpeechVeryHard",
+      "origin": "Skyrim.esm"
+    },
+    "000D1953": {
+      "id": "SpeechHard",
+      "origin": "Skyrim.esm"
+    },
+    "000D16A5": {
+      "id": "SpeechAverage",
+      "origin": "Skyrim.esm"
+    },
+    "000D16A4": {
+      "id": "SpeechEasy",
+      "origin": "Skyrim.esm"
+    },
+    "000D16A3": {
+      "id": "SpeechVeryEasy",
+      "origin": "Skyrim.esm"
+    },
+    "000CEFCB": {
+      "id": "TGBribeTemp",
+      "origin": "Skyrim.esm"
+    },
+    "000CD122": {
+      "id": "ShowFriend",
+      "origin": "Skyrim.esm"
+    },
+    "000CD121": {
+      "id": "ShowSpeechChallenge",
+      "origin": "Skyrim.esm"
+    },
+    "000CA64A": {
+      "id": "MQ106PlayerVisitsDragonMound",
+      "origin": "Skyrim.esm"
+    },
+    "000C6B9F": {
+      "id": "MS12FollowUpStartDay",
+      "origin": "Skyrim.esm"
+    },
+    "000C65BB": {
+      "id": "MQ106TurnOffRandomDragons",
+      "origin": "Skyrim.esm"
+    },
+    "000C4CC4": {
+      "id": "DA13MinLevel",
+      "origin": "Skyrim.esm"
+    },
+    "000C438C": {
+      "id": "MQ105OutroPlayerReady",
+      "origin": "Skyrim.esm"
+    },
+    "000B70E6": {
+      "id": "WICommentChanceMagicFlames",
+      "origin": "Skyrim.esm"
+    },
+    "00087E23": {
+      "id": "FriendsCountFalkreath",
+      "origin": "Skyrim.esm"
+    },
+    "00087E22": {
+      "id": "FriendsCountWinterhold",
+      "origin": "Skyrim.esm"
+    },
+    "00087E21": {
+      "id": "FriendsCountPale",
+      "origin": "Skyrim.esm"
+    },
+    "00087E20": {
+      "id": "FriendsCountHjaalmarch",
+      "origin": "Skyrim.esm"
+    },
+    "00087E1F": {
+      "id": "FriendsCountEastmarch",
+      "origin": "Skyrim.esm"
+    },
+    "00087E1E": {
+      "id": "FriendsCountWhiterun",
+      "origin": "Skyrim.esm"
+    },
+    "00087E1D": {
+      "id": "FriendsCountHaafingar",
+      "origin": "Skyrim.esm"
+    },
+    "00087E1C": {
+      "id": "FriendsCountRift",
+      "origin": "Skyrim.esm"
+    },
+    "00087E1B": {
+      "id": "FriendsCountReach",
+      "origin": "Skyrim.esm"
+    },
+    "0004B6ED": {
+      "id": "PerkAvoidDeathTimer",
+      "origin": "Skyrim.esm"
+    },
+    "0002D19A": {
+      "id": "AnimalGold",
+      "origin": "Skyrim.esm"
+    },
+    "00073CAE": {
+      "id": "CaravanLocationC",
+      "origin": "Skyrim.esm"
+    },
+    "00073C98": {
+      "id": "CaravanLocationB",
+      "origin": "Skyrim.esm"
+    },
+    "00073C97": {
+      "id": "CaravanIsCampedC",
+      "origin": "Skyrim.esm"
+    },
+    "00073C96": {
+      "id": "CaravanIsCampedB",
+      "origin": "Skyrim.esm"
+    },
+    "00073006": {
+      "id": "CaravanIsCampedA",
+      "origin": "Skyrim.esm"
+    },
+    "00072FFB": {
+      "id": "CaravanLocationA",
+      "origin": "Skyrim.esm"
+    },
+    "0005CE26": {
+      "id": "DialogueRiftenScene05",
+      "origin": "Skyrim.esm"
+    },
+    "0005CDC8": {
+      "id": "FavorTimer",
+      "origin": "Skyrim.esm"
+    },
+    "0005C84A": {
+      "id": "PlayerAnimalCount",
+      "origin": "Skyrim.esm"
+    },
+    "0002994B": {
+      "id": "CWObjRift",
+      "origin": "Skyrim.esm"
+    },
+    "0002994A": {
+      "id": "CWObjEastmarch",
+      "origin": "Skyrim.esm"
+    },
+    "00029949": {
+      "id": "CWObjWinterhold",
+      "origin": "Skyrim.esm"
+    },
+    "00029947": {
+      "id": "CWObjPale",
+      "origin": "Skyrim.esm"
+    },
+    "00029945": {
+      "id": "CWObjFalkreath",
+      "origin": "Skyrim.esm"
+    },
+    "00029944": {
+      "id": "CWObjWhiterun",
+      "origin": "Skyrim.esm"
+    },
+    "00029943": {
+      "id": "CWObjHjaalmarch",
+      "origin": "Skyrim.esm"
+    },
+    "00029942": {
+      "id": "CWObjReach",
+      "origin": "Skyrim.esm"
+    },
+    "00029941": {
+      "id": "CWObjHaafingar",
+      "origin": "Skyrim.esm"
+    },
+    "000BCD32": {
+      "id": "IdleDragonPriestChance",
+      "origin": "Skyrim.esm"
+    },
+    "000BCC98": {
+      "id": "PlayerFollowerCount",
+      "origin": "Skyrim.esm"
+    },
+    "000BCC97": {
+      "id": "HasHireling",
+      "origin": "Skyrim.esm"
+    },
+    "000BCC96": {
+      "id": "HirelingGold",
+      "origin": "Skyrim.esm"
+    },
+    "000BAC25": {
+      "id": "MS11EnteringWindhelmCount",
+      "origin": "Skyrim.esm"
+    },
+    "000BA53E": {
+      "id": "DialogueOrcHuntersConversationNum",
+      "origin": "Skyrim.esm"
+    },
+    "000B8EC1": {
+      "id": "WEEnabled",
+      "origin": "Skyrim.esm"
+    },
+    "000B8C75": {
+      "id": "CombatIdleChance",
+      "origin": "Skyrim.esm"
+    },
+    "000B407D": {
+      "id": "CWDebugAllowCampaignsInFinalHolds",
+      "origin": "Skyrim.esm"
+    },
+    "000B1FF3": {
+      "id": "PerkInvestorRiftenMagic",
+      "origin": "Skyrim.esm"
+    },
+    "000B1FF2": {
+      "id": "PerkInvestorSolitudeMagic",
+      "origin": "Skyrim.esm"
+    },
+    "000B1FF0": {
+      "id": "PerkInvestorWhiterunMagic",
+      "origin": "Skyrim.esm"
+    },
+    "000B1FEE": {
+      "id": "PerkInvestorFalkreathGeneral",
+      "origin": "Skyrim.esm"
+    },
+    "000B1FEC": {
+      "id": "PerkInvestorMorthalApothecary",
+      "origin": "Skyrim.esm"
+    },
+    "000B1FEA": {
+      "id": "PerkInvestorWinterholdGeneral",
+      "origin": "Skyrim.esm"
+    },
+    "000B03A9": {
+      "id": "TGBanToggle",
+      "origin": "Skyrim.esm"
+    },
+    "000B03A5": {
+      "id": "TGBanGoldCount",
+      "origin": "Skyrim.esm"
+    },
+    "000AFB80": {
+      "id": "AllowPlayerShout",
+      "origin": "Skyrim.esm"
+    },
+    "000AF64D": {
+      "id": "PerkInvestorDawnstarApothecary",
+      "origin": "Skyrim.esm"
+    },
+    "000AF64C": {
+      "id": "PerkInvestorDawnstarBlacksmith",
+      "origin": "Skyrim.esm"
+    },
+    "000AF197": {
+      "id": "PerkInvestorWindhelmMagic",
+      "origin": "Skyrim.esm"
+    },
+    "000AF196": {
+      "id": "PerkInvestorWindhelmBlacksmith",
+      "origin": "Skyrim.esm"
+    },
+    "000AF195": {
+      "id": "PerkInvestorWindhelmApothecary",
+      "origin": "Skyrim.esm"
+    },
+    "000AF194": {
+      "id": "PerkInvestorWindhelmGeneral",
+      "origin": "Skyrim.esm"
+    },
+    "000AE693": {
+      "id": "PerkInvestorMarkarthMagic",
+      "origin": "Skyrim.esm"
+    },
+    "000AE692": {
+      "id": "PerkInvestorMarkarthBlacksmith",
+      "origin": "Skyrim.esm"
+    },
+    "000AE691": {
+      "id": "PerkInvestorMarkarthGeneral",
+      "origin": "Skyrim.esm"
+    },
+    "000AE690": {
+      "id": "PerkInvestorMarkarthApothecary",
+      "origin": "Skyrim.esm"
+    },
+    "000AE001": {
+      "id": "WINextFlatter",
+      "origin": "Skyrim.esm"
+    },
+    "000AD3D6": {
+      "id": "PerkInvestorRiftenApothecary",
+      "origin": "Skyrim.esm"
+    },
+    "000AD3D5": {
+      "id": "PerkInvestorRiftenBlacksmith",
+      "origin": "Skyrim.esm"
+    },
+    "000AD3D4": {
+      "id": "PerkInvestorRiftenPawn",
+      "origin": "Skyrim.esm"
+    },
+    "000AC9D2": {
+      "id": "TGStatusCount",
+      "origin": "Skyrim.esm"
+    },
+    "000AC96D": {
+      "id": "PerkInvestorSolitudeBlacksmith",
+      "origin": "Skyrim.esm"
+    },
+    "000AC96C": {
+      "id": "PerkInvestorSolitudeFletcher",
+      "origin": "Skyrim.esm"
+    },
+    "000AC96B": {
+      "id": "PerkInvestorSolitudeTailor",
+      "origin": "Skyrim.esm"
+    },
+    "000AC96A": {
+      "id": "PerkInvestorSolitudePawn",
+      "origin": "Skyrim.esm"
+    },
+    "000AC968": {
+      "id": "PerkInvestorWhiterunBlacksmith",
+      "origin": "Skyrim.esm"
+    },
+    "000AC966": {
+      "id": "PerkInvestorSolitudeApothecary",
+      "origin": "Skyrim.esm"
+    },
+    "000AC964": {
+      "id": "PerkInvestorWhiterunGeneral",
+      "origin": "Skyrim.esm"
+    },
+    "000AC963": {
+      "id": "PerkInvestorWhiterunApotheecary",
+      "origin": "Skyrim.esm"
+    },
+    "000AC960": {
+      "id": "PerkInvestorRiverwoodGeneral",
+      "origin": "Skyrim.esm"
+    },
+    "000ABEDB": {
+      "id": "WIGuardReactionON",
+      "origin": "Skyrim.esm"
+    },
+    "000ABD98": {
+      "id": "PerkInvestorRiverwoodBlacksmith",
+      "origin": "Skyrim.esm"
+    },
+    "000AB3F8": {
+      "id": "WICommentChanceMagicDangerous",
+      "origin": "Skyrim.esm"
+    },
+    "000AA0B7": {
+      "id": "DialogueRiftenScene04",
+      "origin": "Skyrim.esm"
+    },
+    "000AA0B6": {
+      "id": "DialogueRiftenScene03",
+      "origin": "Skyrim.esm"
+    },
+    "000AA0B5": {
+      "id": "DialogueRiftenScene02",
+      "origin": "Skyrim.esm"
+    },
+    "000AA0B4": {
+      "id": "DialogueRiftenScene01",
+      "origin": "Skyrim.esm"
+    },
+    "000AA02B": {
+      "id": "ImperialLuck",
+      "origin": "Skyrim.esm"
+    },
+    "000A9B21": {
+      "id": "WICommentChanceMagicColorful",
+      "origin": "Skyrim.esm"
+    },
+    "000A8670": {
+      "id": "WICommentChanceWeaponRare",
+      "origin": "Skyrim.esm"
+    },
+    "000A866D": {
+      "id": "WICommentChanceArmorRare",
+      "origin": "Skyrim.esm"
+    },
+    "000A866A": {
+      "id": "WICommentChanceDaedricArtifact",
+      "origin": "Skyrim.esm"
+    },
+    "000A8666": {
+      "id": "WICommentChanceJewelryExpensive",
+      "origin": "Skyrim.esm"
+    },
+    "000A8662": {
+      "id": "WICommentChanceClothingRich",
+      "origin": "Skyrim.esm"
+    },
+    "000A865F": {
+      "id": "WICommentChanceClothingPoor",
+      "origin": "Skyrim.esm"
+    },
+    "000A8659": {
+      "id": "WICommentChanceSneaking",
+      "origin": "Skyrim.esm"
+    },
+    "000A8656": {
+      "id": "WICommentChanceNaked",
+      "origin": "Skyrim.esm"
+    },
+    "000A8653": {
+      "id": "WICommentNextAllowed",
+      "origin": "Skyrim.esm"
+    },
+    "000A8652": {
+      "id": "WICommentChanceCollegeRobes",
+      "origin": "Skyrim.esm"
+    },
+    "000A0E71": {
+      "id": "DA06MinLevel",
+      "origin": "Skyrim.esm"
+    },
+    "000A0D98": {
+      "id": "DA16SkullDreamCount",
+      "origin": "Skyrim.esm"
+    },
+    "0009F24F": {
+      "id": "DragonsEnabled",
+      "origin": "Skyrim.esm"
+    },
+    "0009DFEE": {
+      "id": "TGCrownFound",
+      "origin": "Skyrim.esm"
+    },
+    "0009BC83": {
+      "id": "IdleGiantChance",
+      "origin": "Skyrim.esm"
+    },
+    "0009B156": {
+      "id": "CR03PeltsGotten",
+      "origin": "Skyrim.esm"
+    },
+    "0009B155": {
+      "id": "CR03TotalPeltsNeeded",
+      "origin": "Skyrim.esm"
+    },
+    "0009A543": {
+      "id": "WEDebug",
+      "origin": "Skyrim.esm"
+    },
+    "00097EE6": {
+      "id": "MGRJ1Total",
+      "origin": "Skyrim.esm"
+    },
+    "00097EE5": {
+      "id": "MGRJ1Test",
+      "origin": "Skyrim.esm"
+    },
+    "0009194B": {
+      "id": "TGRDone",
+      "origin": "Skyrim.esm"
+    },
+    "00090939": {
+      "id": "CWPathClear3",
+      "origin": "Skyrim.esm"
+    },
+    "0008D5D9": {
+      "id": "WRackGlobal",
+      "origin": "Skyrim.esm"
+    },
+    "0008C40E": {
+      "id": "CWPercentPoolRemainingDefender",
+      "origin": "Skyrim.esm"
+    },
+    "0008C40D": {
+      "id": "CWPercentPoolRemainingAttacker",
+      "origin": "Skyrim.esm"
+    },
+    "000819E3": {
+      "id": "DA11DraugrDeadCount",
+      "origin": "Skyrim.esm"
+    },
+    "00060D8E": {
+      "id": "CWDebugForceAttacker",
+      "origin": "Skyrim.esm"
+    },
+    "00060D8D": {
+      "id": "CWDebugForceHold",
+      "origin": "Skyrim.esm"
+    },
+    "000424EA": {
+      "id": "PerkGoldenTouch",
+      "origin": "Skyrim.esm"
+    },
+    "000424E1": {
+      "id": "PerkDaedricMind",
+      "origin": "Skyrim.esm"
+    },
+    "0008715E": {
+      "id": "dunAngarvundeDraugrKilledCount",
+      "origin": "Skyrim.esm"
+    },
+    "00081C58": {
+      "id": "DA09ChangeLocChance",
+      "origin": "Skyrim.esm"
+    },
+    "0007B922": {
+      "id": "CWPathClear2",
+      "origin": "Skyrim.esm"
+    },
+    "000799BD": {
+      "id": "MG05CreaturesTotal",
+      "origin": "Skyrim.esm"
+    },
+    "000799BC": {
+      "id": "MG05CreaturesKilled",
+      "origin": "Skyrim.esm"
+    },
+    "00076EDE": {
+      "id": "CWPathClear1",
+      "origin": "Skyrim.esm"
+    },
+    "00074A84": {
+      "id": "FreeformRiverwood01Timer",
+      "origin": "Skyrim.esm"
+    },
+    "0007283E": {
+      "id": "MG03BooksFound",
+      "origin": "Skyrim.esm"
+    },
+    "000727D4": {
+      "id": "MQHideTulliusObjective",
+      "origin": "Skyrim.esm"
+    },
+    "00068232": {
+      "id": "CWBattlePhase",
+      "origin": "Skyrim.esm"
+    },
+    "00053348": {
+      "id": "FFRiften05Served",
+      "origin": "Skyrim.esm"
+    },
+    "0004C471": {
+      "id": "WIErikMeetingCount",
+      "origin": "Skyrim.esm"
+    },
+    "00025883": {
+      "id": "MG02ItemsFound",
+      "origin": "Skyrim.esm"
+    },
+    "00073F0E": {
+      "id": "CWStateDefenderOutOfReinforcements",
+      "origin": "Skyrim.esm"
+    },
+    "00073F0D": {
+      "id": "CWStateDefenderLowReinforcements",
+      "origin": "Skyrim.esm"
+    },
+    "00073F0C": {
+      "id": "CWStateAttackerOutOfReinforcements",
+      "origin": "Skyrim.esm"
+    },
+    "00073F0B": {
+      "id": "CWStateAttackerLowReinforcements",
+      "origin": "Skyrim.esm"
+    },
+    "00073F0A": {
+      "id": "CWStateDefenderLastStand",
+      "origin": "Skyrim.esm"
+    },
+    "00073F09": {
+      "id": "CWStateDefenderFallingBack",
+      "origin": "Skyrim.esm"
+    },
+    "00073F08": {
+      "id": "CWStateAttackerBrokeThrough",
+      "origin": "Skyrim.esm"
+    },
+    "00073F07": {
+      "id": "CWStateAttackerAtGate",
+      "origin": "Skyrim.esm"
+    },
+    "00073F06": {
+      "id": "CWStateAttackStarted",
+      "origin": "Skyrim.esm"
+    },
+    "00073F05": {
+      "id": "CWThreatWindowSonsMage",
+      "origin": "Skyrim.esm"
+    },
+    "00073F04": {
+      "id": "CWThreatWindowImperialMage",
+      "origin": "Skyrim.esm"
+    },
+    "00073F03": {
+      "id": "CWThreatWallSonsMage",
+      "origin": "Skyrim.esm"
+    },
+    "00073F02": {
+      "id": "CWThreatWallImperialMage",
+      "origin": "Skyrim.esm"
+    },
+    "00073F01": {
+      "id": "CWThreatTowerSonsMage",
+      "origin": "Skyrim.esm"
+    },
+    "00073F00": {
+      "id": "CWThreatTowerImperialMage",
+      "origin": "Skyrim.esm"
+    },
+    "00073EFF": {
+      "id": "CWThreatFenceSonsMage",
+      "origin": "Skyrim.esm"
+    },
+    "00073EFE": {
+      "id": "CWThreatFenceImperialMage",
+      "origin": "Skyrim.esm"
+    },
+    "00073EFD": {
+      "id": "CWThreatWindowSonsArcher",
+      "origin": "Skyrim.esm"
+    },
+    "00073EFC": {
+      "id": "CWThreatWindowImperialArcher",
+      "origin": "Skyrim.esm"
+    },
+    "00073EFB": {
+      "id": "CWThreatWallSonsArcher",
+      "origin": "Skyrim.esm"
+    },
+    "00073EFA": {
+      "id": "CWThreatWallImperialArcher",
+      "origin": "Skyrim.esm"
+    },
+    "00073EF9": {
+      "id": "CWThreatTowerSonsArcher",
+      "origin": "Skyrim.esm"
+    },
+    "00073EF8": {
+      "id": "CWThreatTowerImperialArcher",
+      "origin": "Skyrim.esm"
+    },
+    "00073EF7": {
+      "id": "CWThreatFenceSonsArcher",
+      "origin": "Skyrim.esm"
+    },
+    "00073EF6": {
+      "id": "CWThreatFenceImperialArcher",
+      "origin": "Skyrim.esm"
+    },
+    "00073EF5": {
+      "id": "CWThreatWindowSons",
+      "origin": "Skyrim.esm"
+    },
+    "00073EF4": {
+      "id": "CWThreatTreeSons",
+      "origin": "Skyrim.esm"
+    },
+    "00073EF3": {
+      "id": "CWThreatRockSons",
+      "origin": "Skyrim.esm"
+    },
+    "00073EF2": {
+      "id": "CWThreatTowerSons",
+      "origin": "Skyrim.esm"
+    },
+    "00073EF1": {
+      "id": "CWThreatStablesSons",
+      "origin": "Skyrim.esm"
+    },
+    "00073EF0": {
+      "id": "CWThreatHouseSons",
+      "origin": "Skyrim.esm"
+    },
+    "00073EEF": {
+      "id": "CWThreatFenceSons",
+      "origin": "Skyrim.esm"
+    },
+    "00073EEE": {
+      "id": "CWThreatBridgeSons",
+      "origin": "Skyrim.esm"
+    },
+    "00073EED": {
+      "id": "CWThreatRockImperial",
+      "origin": "Skyrim.esm"
+    },
+    "00073EEC": {
+      "id": "CWThreatTreeImperial",
+      "origin": "Skyrim.esm"
+    },
+    "00073EEB": {
+      "id": "CWThreatStablesImperial",
+      "origin": "Skyrim.esm"
+    },
+    "00073EEA": {
+      "id": "CWThreatHouseImperial",
+      "origin": "Skyrim.esm"
+    },
+    "00073EE9": {
+      "id": "CWThreatWindowImperial",
+      "origin": "Skyrim.esm"
+    },
+    "00073EE8": {
+      "id": "CWThreatBridgeImperial",
+      "origin": "Skyrim.esm"
+    },
+    "00073EE7": {
+      "id": "CWThreatTowerImperial",
+      "origin": "Skyrim.esm"
+    },
+    "00073EE6": {
+      "id": "CWThreatFenceImperial",
+      "origin": "Skyrim.esm"
+    },
+    "00073EE5": {
+      "id": "CWThreatWallSons",
+      "origin": "Skyrim.esm"
+    },
+    "00073EE4": {
+      "id": "CWThreatWallImperial",
+      "origin": "Skyrim.esm"
+    },
+    "0007097A": {
+      "id": "WWDisarm",
+      "origin": "Skyrim.esm"
+    },
+    "00070979": {
+      "id": "WWIceForm",
+      "origin": "Skyrim.esm"
+    },
+    "00070978": {
+      "id": "WWThrowVoice",
+      "origin": "Skyrim.esm"
+    },
+    "00070977": {
+      "id": "WWKynesPeace",
+      "origin": "Skyrim.esm"
+    },
+    "00070976": {
+      "id": "WWStormCall",
+      "origin": "Skyrim.esm"
+    },
+    "00070975": {
+      "id": "WWFrostBreath",
+      "origin": "Skyrim.esm"
+    },
+    "00070974": {
+      "id": "WWPhantomForm",
+      "origin": "Skyrim.esm"
+    },
+    "00070973": {
+      "id": "WWMarkedforDeath",
+      "origin": "Skyrim.esm"
+    },
+    "00070972": {
+      "id": "WWElementalFury",
+      "origin": "Skyrim.esm"
+    },
+    "00070971": {
+      "id": "WWDragonrend",
+      "origin": "Skyrim.esm"
+    },
+    "00070970": {
+      "id": "WWAuraWhisper",
+      "origin": "Skyrim.esm"
+    },
+    "0007096F": {
+      "id": "WWFireBreath",
+      "origin": "Skyrim.esm"
+    },
+    "0007096E": {
+      "id": "WWWhirlwind",
+      "origin": "Skyrim.esm"
+    },
+    "0007096D": {
+      "id": "WWUnrelentingForce",
+      "origin": "Skyrim.esm"
+    },
+    "0007096C": {
+      "id": "WWDismaying",
+      "origin": "Skyrim.esm"
+    },
+    "0007096B": {
+      "id": "WWClearSkies",
+      "origin": "Skyrim.esm"
+    },
+    "0007096A": {
+      "id": "WWCallofValor",
+      "origin": "Skyrim.esm"
+    },
+    "00070969": {
+      "id": "WWCallDragon",
+      "origin": "Skyrim.esm"
+    },
+    "00070968": {
+      "id": "WWBecomeEthereal",
+      "origin": "Skyrim.esm"
+    },
+    "00070967": {
+      "id": "WWAnimalAllegiance",
+      "origin": "Skyrim.esm"
+    },
+    "00070786": {
+      "id": "WWSlowTime",
+      "origin": "Skyrim.esm"
+    },
+    "00070218": {
+      "id": "WINextUseMagic",
+      "origin": "Skyrim.esm"
+    },
+    "0006E030": {
+      "id": "ItemTypeOneHandedSword",
+      "origin": "Skyrim.esm"
+    },
+    "000681D8": {
+      "id": "FreeformFrostRiverReset",
+      "origin": "Skyrim.esm"
+    },
+    "0006384F": {
+      "id": "FreeformKarthwastenADeadCount",
+      "origin": "Skyrim.esm"
+    },
+    "0003FAF9": {
+      "id": "MQ105TargetsTotal",
+      "origin": "Skyrim.esm"
+    },
+    "0003A828": {
+      "id": "CWMissionFailDay",
+      "origin": "Skyrim.esm"
+    },
+    "00024030": {
+      "id": "TGRHCValuablesStolen",
+      "origin": "Skyrim.esm"
+    },
+    "0002401E": {
+      "id": "FreeformKolskeggrADeadCount",
+      "origin": "Skyrim.esm"
+    },
+    "0005D2EB": {
+      "id": "FreeformCollegeAReset",
+      "origin": "Skyrim.esm"
+    },
+    "0005CCBD": {
+      "id": "MQ103DraugrTotal",
+      "origin": "Skyrim.esm"
+    },
+    "0005CCBC": {
+      "id": "MQ103DraugrDeadCount",
+      "origin": "Skyrim.esm"
+    },
+    "0005CA21": {
+      "id": "MGRejoinVar",
+      "origin": "Skyrim.esm"
+    },
+    "0005B58F": {
+      "id": "CWDebugSkipPurchase",
+      "origin": "Skyrim.esm"
+    },
+    "0005B43F": {
+      "id": "MQDebug",
+      "origin": "Skyrim.esm"
+    },
+    "00055214": {
+      "id": "CWReinforcementPoolDefender",
+      "origin": "Skyrim.esm"
+    },
+    "00055213": {
+      "id": "CWReinforcementPoolAttacker",
+      "origin": "Skyrim.esm"
+    },
+    "0005247C": {
+      "id": "TG02HiveCount",
+      "origin": "Skyrim.esm"
+    },
+    "0004DEBE": {
+      "id": "DA02SpectatorDistance",
+      "origin": "Skyrim.esm"
+    },
+    "0004D6C5": {
+      "id": "DB10LegionAttackerDeadCount",
+      "origin": "Skyrim.esm"
+    },
+    "0004BA02": {
+      "id": "MQ302StartingNegotiationDelta",
+      "origin": "Skyrim.esm"
+    },
+    "0004B56D": {
+      "id": "CWContestedHold",
+      "origin": "Skyrim.esm"
+    },
+    "00028D3F": {
+      "id": "CWCountHoldsSons",
+      "origin": "Skyrim.esm"
+    },
+    "00028D3E": {
+      "id": "CWCountHoldsImperial",
+      "origin": "Skyrim.esm"
+    },
+    "00023A43": {
+      "id": "CWPlayerAllegiance",
+      "origin": "Skyrim.esm"
+    },
+    "00020F20": {
+      "id": "TGFailures",
+      "origin": "Skyrim.esm"
+    },
+    "0004591C": {
+      "id": "MQ103DefenderDeadCount",
+      "origin": "Skyrim.esm"
+    },
+    "00043AC5": {
+      "id": "CWDefender",
+      "origin": "Skyrim.esm"
+    },
+    "00043AC4": {
+      "id": "CWAttacker",
+      "origin": "Skyrim.esm"
+    },
+    "00042851": {
+      "id": "DragonsReturned",
+      "origin": "Skyrim.esm"
+    },
+    "0003F7D2": {
+      "id": "CWDebugOn",
+      "origin": "Skyrim.esm"
+    },
+    "0003DF65": {
+      "id": "MQ105TargetsHit",
+      "origin": "Skyrim.esm"
+    },
+    "0003D4B1": {
+      "id": "TGDVexMood",
+      "origin": "Skyrim.esm"
+    },
+    "0003D4B0": {
+      "id": "TGDDelvinMood",
+      "origin": "Skyrim.esm"
+    },
+    "0001C0F2": {
+      "id": "DragonsAbsorbed",
+      "origin": "Skyrim.esm"
+    },
+    "0001C0F1": {
+      "id": "DragonsKilled",
+      "origin": "Skyrim.esm"
+    },
+    "00039FBB": {
+      "id": "WICourierItemCount",
+      "origin": "Skyrim.esm"
+    },
+    "00039F64": {
+      "id": "MusicWhiterun",
+      "origin": "Skyrim.esm"
+    },
+    "00039F63": {
+      "id": "MusicRiverwood",
+      "origin": "Skyrim.esm"
+    },
+    "00035D7D": {
+      "id": "WINextActivateActor",
+      "origin": "Skyrim.esm"
+    },
+    "00035D71": {
+      "id": "WINextTrespass",
+      "origin": "Skyrim.esm"
+    },
+    "00035D70": {
+      "id": "WINextRelationshipRankChange",
+      "origin": "Skyrim.esm"
+    },
+    "00035D6F": {
+      "id": "WINextCure",
+      "origin": "Skyrim.esm"
+    },
+    "00035D6E": {
+      "id": "WINextInfection",
+      "origin": "Skyrim.esm"
+    },
+    "00035D6D": {
+      "id": "WINextNewVoicePower",
+      "origin": "Skyrim.esm"
+    },
+    "00035D6C": {
+      "id": "WINextDeadBody",
+      "origin": "Skyrim.esm"
+    },
+    "00035D6B": {
+      "id": "WINextRemoveItem",
+      "origin": "Skyrim.esm"
+    },
+    "00035D6A": {
+      "id": "WINextAddItem",
+      "origin": "Skyrim.esm"
+    },
+    "00035D69": {
+      "id": "WINextKill",
+      "origin": "Skyrim.esm"
+    },
+    "00035D68": {
+      "id": "WINextChangeLoc",
+      "origin": "Skyrim.esm"
+    },
+    "00035D67": {
+      "id": "WINextAssault",
+      "origin": "Skyrim.esm"
+    },
+    "00035D66": {
+      "id": "WIEventsEnabled",
+      "origin": "Skyrim.esm"
+    },
+    "00035D5D": {
+      "id": "MQDragonAbsorbCount",
+      "origin": "Skyrim.esm"
+    },
+    "0002F586": {
+      "id": "CWCampaignPhase",
+      "origin": "Skyrim.esm"
+    },
+    "0002C7DC": {
+      "id": "RadiantVariantDebug",
+      "origin": "Skyrim.esm"
+    },
+    "0001FE9D": {
+      "id": "MGR11Amount",
+      "origin": "Skyrim.esm"
+    },
+    "0002749B": {
+      "id": "HelloFrequent",
+      "origin": "Skyrim.esm"
+    },
+    "00025D04": {
+      "id": "RelationshipHelloTimer",
+      "origin": "Skyrim.esm"
+    },
+    "000251D1": {
+      "id": "CRMiddleReward",
+      "origin": "Skyrim.esm"
+    },
+    "00025184": {
+      "id": "CRMinorReward",
+      "origin": "Skyrim.esm"
+    },
+    "00021512": {
+      "id": "RadiantTownDebug",
+      "origin": "Skyrim.esm"
+    },
+    "0001CEF3": {
+      "id": "CRRewardRank3",
+      "origin": "Skyrim.esm"
+    },
+    "0001CEF2": {
+      "id": "CRRewardRank2",
+      "origin": "Skyrim.esm"
+    },
+    "0001CEF1": {
+      "id": "CRRewardRank1",
+      "origin": "Skyrim.esm"
+    },
+    "0001CEF0": {
+      "id": "CRQuestsCompleted",
+      "origin": "Skyrim.esm"
+    },
+    "0000003A": {
+      "id": "TimeScale",
+      "origin": "Skyrim.esm"
+    },
+    "00000039": {
+      "id": "GameDaysPassed",
+      "origin": "Skyrim.esm"
+    },
+    "00000038": {
+      "id": "GameHour",
+      "origin": "Skyrim.esm"
+    },
+    "00000037": {
+      "id": "GameDay",
+      "origin": "Skyrim.esm"
+    },
+    "00000036": {
+      "id": "GameMonth",
+      "origin": "Skyrim.esm"
+    },
+    "00000035": {
+      "id": "GameYear",
+      "origin": "Skyrim.esm"
+    },
+    "0100314A": {
+      "id": "Survival_ModeEnabledShared",
+      "origin": "Update.esm"
+    },
+    "01002F29": {
+      "id": "PetFramework_AllowPetInventory",
+      "origin": "Update.esm"
+    },
+    "01002F28": {
+      "id": "PetFramework_AllowPetCombat",
+      "origin": "Update.esm"
+    },
+    "01002F27": {
+      "id": "PetFramework_MaxPets",
+      "origin": "Update.esm"
+    },
+    "01002EE0": {
+      "id": "Survival_ExhaustionAttributePenaltyPercent",
+      "origin": "Update.esm"
+    },
+    "01002EDF": {
+      "id": "Survival_HungerAttributePenaltyPercent",
+      "origin": "Update.esm"
+    },
+    "01002EDE": {
+      "id": "Survival_ColdAttributePenaltyPercent",
+      "origin": "Update.esm"
+    },
+    "01002EDD": {
+      "id": "Survival_TemperatureLevel",
+      "origin": "Update.esm"
+    },
+    "010009DE": {
+      "id": "OghmaInfiniumBookHasBeenRead",
+      "origin": "Update.esm"
+    },
+    "010009DB": {
+      "id": "RiftenUngrienGlobal",
+      "origin": "Update.esm"
+    },
+    "0100099C": {
+      "id": "WEDL06LetrushKilled",
+      "origin": "Update.esm"
+    },
+    "020154A7": {
+      "id": "ccVSVSSE004_TrollGlobal",
+      "origin": "Dawnguard.esm"
+    },
+    "02014CF2": {
+      "id": "DLC1ReflexesCount",
+      "origin": "Dawnguard.esm"
+    },
+    "02014CE8": {
+      "id": "DLC1RH07NextAllowed",
+      "origin": "Dawnguard.esm"
+    },
+    "02014CBC": {
+      "id": "DLC1VampireFeedStartTime",
+      "origin": "Dawnguard.esm"
+    },
+    "02014CB7": {
+      "id": "DLC1MistformCount",
+      "origin": "Dawnguard.esm"
+    },
+    "02014C9D": {
+      "id": "DLC1RV06DoOnce",
+      "origin": "Dawnguard.esm"
+    },
+    "02014C9C": {
+      "id": "DLC1RV10DoOnce",
+      "origin": "Dawnguard.esm"
+    },
+    "02014B7A": {
+      "id": "DLC1DetectAllActive",
+      "origin": "Dawnguard.esm"
+    },
+    "02014759": {
+      "id": "DLC1VQ04VampireSolution",
+      "origin": "Dawnguard.esm"
+    },
+    "02014640": {
+      "id": "DLC1RV09DoOnce",
+      "origin": "Dawnguard.esm"
+    },
+    "0201463F": {
+      "id": "DLC1RV08DoOnce",
+      "origin": "Dawnguard.esm"
+    },
+    "0201462B": {
+      "id": "DLC1nVampireNecklaceGargoyle",
+      "origin": "Dawnguard.esm"
+    },
+    "02014629": {
+      "id": "DLC1nVampireNecklaceBats",
+      "origin": "Dawnguard.esm"
+    },
+    "02014628": {
+      "id": "DLC1nVampireRingErudite",
+      "origin": "Dawnguard.esm"
+    },
+    "02014627": {
+      "id": "DLC1nVampireRingBeast",
+      "origin": "Dawnguard.esm"
+    },
+    "020145E9": {
+      "id": "DLC1EclipseAttackNextChanceNight",
+      "origin": "Dawnguard.esm"
+    },
+    "020145CB": {
+      "id": "DLC1DurnehviirDisallowFlying",
+      "origin": "Dawnguard.esm"
+    },
+    "0201459A": {
+      "id": "DLC1EclipseAttackGuardHellos",
+      "origin": "Dawnguard.esm"
+    },
+    "02014558": {
+      "id": "DLC1VQElderHandlerGlob",
+      "origin": "Dawnguard.esm"
+    },
+    "02012CD8": {
+      "id": "DLC1ArkgnthamzRumbleGlobal",
+      "origin": "Dawnguard.esm"
+    },
+    "02012490": {
+      "id": "DLC1ArrowsAvailable",
+      "origin": "Dawnguard.esm"
+    },
+    "020123A7": {
+      "id": "DLC1VQ05JumpPad",
+      "origin": "Dawnguard.esm"
+    },
+    "0201227B": {
+      "id": "DLC1VQ07BalconyTrigger",
+      "origin": "Dawnguard.esm"
+    },
+    "02011F85": {
+      "id": "DLC1HarkonChill",
+      "origin": "Dawnguard.esm"
+    },
+    "02010F8E": {
+      "id": "DLC1HarkonTutorialForcegreet2",
+      "origin": "Dawnguard.esm"
+    },
+    "02010F8D": {
+      "id": "DLC1HarkonTutorialForcegreet1",
+      "origin": "Dawnguard.esm"
+    },
+    "02010F6D": {
+      "id": "DLC1BatsCount",
+      "origin": "Dawnguard.esm"
+    },
+    "02010F64": {
+      "id": "DLC1VQ04LabArrival",
+      "origin": "Dawnguard.esm"
+    },
+    "0200EACF": {
+      "id": "DLC1VQSoulDamageTog",
+      "origin": "Dawnguard.esm"
+    },
+    "0200E9E4": {
+      "id": "DLC1VQ04SoulTrapped",
+      "origin": "Dawnguard.esm"
+    },
+    "0200E8F7": {
+      "id": "DLC1ReflectingShieldTimesHitGlobal",
+      "origin": "Dawnguard.esm"
+    },
+    "0200E8F6": {
+      "id": "DLC1ReflectingShieldCurrentStageGlobal",
+      "origin": "Dawnguard.esm"
+    },
+    "0200E8D9": {
+      "id": "DLC1VampireLordDisallow",
+      "origin": "Dawnguard.esm"
+    },
+    "0200E882": {
+      "id": "DLC1VQ04DLink05",
+      "origin": "Dawnguard.esm"
+    },
+    "0200D920": {
+      "id": "DLC1VQ01AgmaerTravelChatter",
+      "origin": "Dawnguard.esm"
+    },
+    "0200CD58": {
+      "id": "DLC1HarkonNoActivation",
+      "origin": "Dawnguard.esm"
+    },
+    "020059D1": {
+      "id": "VQ03FightOverrideVariable",
+      "origin": "Dawnguard.esm"
+    },
+    "0200557F": {
+      "id": "DLC1VQ02HarkonIntro",
+      "origin": "Dawnguard.esm"
+    },
+    "02004244": {
+      "id": "DLC1RNPCGeneralHelloTime",
+      "origin": "Dawnguard.esm"
+    },
+    "0200423C": {
+      "id": "DLC1VQ07PostSeranaArrowAvail",
+      "origin": "Dawnguard.esm"
+    },
+    "0200420F": {
+      "id": "DLC1RadiantDisguisedVampireLordChance",
+      "origin": "Dawnguard.esm"
+    },
+    "02004205": {
+      "id": "DLC1WENextSpecialAttackDay",
+      "origin": "Dawnguard.esm"
+    },
+    "020041DE": {
+      "id": "DLC1ScoutPatrolChance",
+      "origin": "Dawnguard.esm"
+    },
+    "0200398A": {
+      "id": "DLC1TechXbowSteelChanceNone",
+      "origin": "Dawnguard.esm"
+    },
+    "02003283": {
+      "id": "DLC1AurielLastArrowFiredByPlayer",
+      "origin": "Dawnguard.esm"
+    },
+    "02002F23": {
+      "id": "DLC1RH05FinishedAllQuests",
+      "origin": "Dawnguard.esm"
+    },
+    "02002B52": {
+      "id": "DLC1VQ07Trigger",
+      "origin": "Dawnguard.esm"
+    },
+    "02002867": {
+      "id": "DLC1RV03LetterIn",
+      "origin": "Dawnguard.esm"
+    },
+    "0201AA83": {
+      "id": "DLC1VQ05KeepersAllDeadFirst",
+      "origin": "Dawnguard.esm"
+    },
+    "0201A67A": {
+      "id": "DLC1HarkonTransforming",
+      "origin": "Dawnguard.esm"
+    },
+    "0201A3F1": {
+      "id": "DLC1FVBGotABook",
+      "origin": "Dawnguard.esm"
+    },
+    "0201A33F": {
+      "id": "DLC1SCMerch",
+      "origin": "Dawnguard.esm"
+    },
+    "0201A31B": {
+      "id": "DLC1VCPortcullis",
+      "origin": "Dawnguard.esm"
+    },
+    "02019FD1": {
+      "id": "DLC1VQ08FG00",
+      "origin": "Dawnguard.esm"
+    },
+    "02019FC8": {
+      "id": "DLC1VQ08DLink02",
+      "origin": "Dawnguard.esm"
+    },
+    "02019FB0": {
+      "id": "DLC1VQ08DLink01",
+      "origin": "Dawnguard.esm"
+    },
+    "02019AA7": {
+      "id": "DLC1VCSoulCairnOpen",
+      "origin": "Dawnguard.esm"
+    },
+    "02019944": {
+      "id": "DLC1VQ02HarkonGreet",
+      "origin": "Dawnguard.esm"
+    },
+    "020192F5": {
+      "id": "DLC1VQ05FG01",
+      "origin": "Dawnguard.esm"
+    },
+    "020191D5": {
+      "id": "DLC1VQ05FG00",
+      "origin": "Dawnguard.esm"
+    },
+    "02018C67": {
+      "id": "DLC1VQ04Crests",
+      "origin": "Dawnguard.esm"
+    },
+    "02018817": {
+      "id": "DLC1TolanHealed",
+      "origin": "Dawnguard.esm"
+    },
+    "02017E91": {
+      "id": "DLC1WerewolfTotalPerksEarned",
+      "origin": "Dawnguard.esm"
+    },
+    "02017E90": {
+      "id": "DLC1VampireTotalPerksEarned",
+      "origin": "Dawnguard.esm"
+    },
+    "0201767C": {
+      "id": "DLC1VQ04FoundVoidSalt",
+      "origin": "Dawnguard.esm"
+    },
+    "0201767B": {
+      "id": "DLC1VQ04FoundSoulShards",
+      "origin": "Dawnguard.esm"
+    },
+    "0201767A": {
+      "id": "DLC1VQ04FoundBoneMeal",
+      "origin": "Dawnguard.esm"
+    },
+    "0201764E": {
+      "id": "DLC1EclipseAttackNextGauranteed",
+      "origin": "Dawnguard.esm"
+    },
+    "0201764D": {
+      "id": "DLC1EclipseAttackNextChanceEclipse",
+      "origin": "Dawnguard.esm"
+    },
+    "020169DD": {
+      "id": "DLC1VQ04BecameVamp",
+      "origin": "Dawnguard.esm"
+    },
+    "02016691": {
+      "id": "DLC1UndeadKilled",
+      "origin": "Dawnguard.esm"
+    },
+    "0201667E": {
+      "id": "DLC1VQ04BookPre",
+      "origin": "Dawnguard.esm"
+    },
+    "020162A3": {
+      "id": "DLC1EclipseAttackNextAllowed",
+      "origin": "Dawnguard.esm"
+    },
+    "02015FC8": {
+      "id": "DLC1VampireLevitateStateGlobal",
+      "origin": "Dawnguard.esm"
+    },
+    "02015FB8": {
+      "id": "DLC1VQ06LocationToggle",
+      "origin": "Dawnguard.esm"
+    },
+    "02015FB6": {
+      "id": "DLC1VQ06DLink01",
+      "origin": "Dawnguard.esm"
+    },
+    "02015A6E": {
+      "id": "DLC1VQ07PostTLGo1",
+      "origin": "Dawnguard.esm"
+    },
+    "02015A22": {
+      "id": "DLC1VQ05PostMove",
+      "origin": "Dawnguard.esm"
+    },
+    "02015A20": {
+      "id": "DLC1HarkonDead",
+      "origin": "Dawnguard.esm"
+    },
+    "02015A1C": {
+      "id": "DLC1VQ05PostTLGo1",
+      "origin": "Dawnguard.esm"
+    },
+    "020153DA": {
+      "id": "DLC1WWDrainVitality",
+      "origin": "Dawnguard.esm"
+    },
+    "0201508A": {
+      "id": "DLC1VQ07TLGo01",
+      "origin": "Dawnguard.esm"
+    },
+    "02015018": {
+      "id": "DLC1RH08RunCount",
+      "origin": "Dawnguard.esm"
+    },
+    "02014F88": {
+      "id": "DLC1VQ05TLGo01",
+      "origin": "Dawnguard.esm"
+    },
+    "02014B00": {
+      "id": "DLC1dunRedwaterDenWithdrawalStopDay",
+      "origin": "Dawnguard.esm"
+    },
+    "020149A6": {
+      "id": "DLC1dunRedwaterDenPowerStopDay",
+      "origin": "Dawnguard.esm"
+    },
+    "020146E3": {
+      "id": "DLC1VQ05VLink01",
+      "origin": "Dawnguard.esm"
+    },
+    "020141A4": {
+      "id": "DLC1IntroCompletedHunter",
+      "origin": "Dawnguard.esm"
+    },
+    "020141A3": {
+      "id": "DLC1IntroCompletedVampire",
+      "origin": "Dawnguard.esm"
+    },
+    "02014199": {
+      "id": "DLC1VampireChaliceStopDay",
+      "origin": "Dawnguard.esm"
+    },
+    "02014198": {
+      "id": "DLC1VampireChaliceLevel",
+      "origin": "Dawnguard.esm"
+    },
+    "0201418D": {
+      "id": "DLC1VQSaintDLink03",
+      "origin": "Dawnguard.esm"
+    },
+    "02014185": {
+      "id": "DLC1VQSaintDLinkEnd",
+      "origin": "Dawnguard.esm"
+    },
+    "02014184": {
+      "id": "DLC1VQSaintDLink02",
+      "origin": "Dawnguard.esm"
+    },
+    "02014183": {
+      "id": "DLC1VQSaintDLink01",
+      "origin": "Dawnguard.esm"
+    },
+    "02014032": {
+      "id": "DLC1VQSaintLoopOff",
+      "origin": "Dawnguard.esm"
+    },
+    "0201400E": {
+      "id": "DLC1VQSaintCount",
+      "origin": "Dawnguard.esm"
+    },
+    "020126DD": {
+      "id": "DLC1ElderScrollCount",
+      "origin": "Dawnguard.esm"
+    },
+    "020126DB": {
+      "id": "DLC1VQElderScrollCoin",
+      "origin": "Dawnguard.esm"
+    },
+    "0201158A": {
+      "id": "DLC1VQDragonFG01",
+      "origin": "Dawnguard.esm"
+    },
+    "02011588": {
+      "id": "DLC1VQDragonDoneTalking",
+      "origin": "Dawnguard.esm"
+    },
+    "02011586": {
+      "id": "DLC1VQDragonDLink01",
+      "origin": "Dawnguard.esm"
+    },
+    "0200FAC3": {
+      "id": "DLC1VQ05TL01",
+      "origin": "Dawnguard.esm"
+    },
+    "0200F8A0": {
+      "id": "DLC1VQ05DLink01",
+      "origin": "Dawnguard.esm"
+    },
+    "0200F1C6": {
+      "id": "DLC1RH05RunCount",
+      "origin": "Dawnguard.esm"
+    },
+    "0200F1BE": {
+      "id": "DLC1TechXbowBoltsExplodingShockChanceNone",
+      "origin": "Dawnguard.esm"
+    },
+    "0200F1BD": {
+      "id": "DLC1TechXbowBoltsExplodingIceChanceNone",
+      "origin": "Dawnguard.esm"
+    },
+    "0200F19D": {
+      "id": "DLC1TechXbowDwarvenEnhancedChanceNone",
+      "origin": "Dawnguard.esm"
+    },
+    "0200F19C": {
+      "id": "DLC1TechXbowEnhancedChanceNone",
+      "origin": "Dawnguard.esm"
+    },
+    "0200F19B": {
+      "id": "DLC1TechXbowBoltsExplodingFireChanceNone",
+      "origin": "Dawnguard.esm"
+    },
+    "0200F19A": {
+      "id": "DLC1TechXbowDwarvenChanceNone",
+      "origin": "Dawnguard.esm"
+    },
+    "0200D898": {
+      "id": "DLC1VQ04TL01",
+      "origin": "Dawnguard.esm"
+    },
+    "0200D816": {
+      "id": "DLC1VQ04TripFG",
+      "origin": "Dawnguard.esm"
+    },
+    "0200D414": {
+      "id": "DLC1VQ04DLink04",
+      "origin": "Dawnguard.esm"
+    },
+    "0200D40D": {
+      "id": "DLC1VQ04SafeToEnter",
+      "origin": "Dawnguard.esm"
+    },
+    "0200D403": {
+      "id": "DLC1VQ04BookSearch",
+      "origin": "Dawnguard.esm"
+    },
+    "0200D3F6": {
+      "id": "DLC1VQ04DLink03",
+      "origin": "Dawnguard.esm"
+    },
+    "0200D3F4": {
+      "id": "DLC1VQ04DLink02",
+      "origin": "Dawnguard.esm"
+    },
+    "0200CCEF": {
+      "id": "DLC1VQ04Ingredient",
+      "origin": "Dawnguard.esm"
+    },
+    "0200CCEA": {
+      "id": "DLC1VQ04FG02",
+      "origin": "Dawnguard.esm"
+    },
+    "0200C61C": {
+      "id": "DLC1VQ04DLink01",
+      "origin": "Dawnguard.esm"
+    },
+    "0200739A": {
+      "id": "DLC1VQ07FG03",
+      "origin": "Dawnguard.esm"
+    },
+    "02007399": {
+      "id": "DLC1VQ07FG02",
+      "origin": "Dawnguard.esm"
+    },
+    "0200A8B4": {
+      "id": "DLC1VQ07ShrineDone04",
+      "origin": "Dawnguard.esm"
+    },
+    "0200A8B3": {
+      "id": "DLC1VQ07ShrineDone03",
+      "origin": "Dawnguard.esm"
+    },
+    "0200A8B2": {
+      "id": "DLC1VQ07ShrineDone02",
+      "origin": "Dawnguard.esm"
+    },
+    "0200A8B1": {
+      "id": "DLC1VQ07ShrineDone01",
+      "origin": "Dawnguard.esm"
+    },
+    "0200A89F": {
+      "id": "DLC1VQ07EwerFills",
+      "origin": "Dawnguard.esm"
+    },
+    "0200A892": {
+      "id": "DLC1VQ07FG01",
+      "origin": "Dawnguard.esm"
+    },
+    "0200A88F": {
+      "id": "DLC1VQ07GeleborSceneGate",
+      "origin": "Dawnguard.esm"
+    },
+    "0200A885": {
+      "id": "DLC1VQ07BowSaid",
+      "origin": "Dawnguard.esm"
+    },
+    "0200A884": {
+      "id": "DLC1VQ07Conv01",
+      "origin": "Dawnguard.esm"
+    },
+    "0200A26E": {
+      "id": "DLC1EclipseActive",
+      "origin": "Dawnguard.esm"
+    },
+    "02009403": {
+      "id": "DLC1NightPower",
+      "origin": "Dawnguard.esm"
+    },
+    "02009402": {
+      "id": "DLC1BloodMagic",
+      "origin": "Dawnguard.esm"
+    },
+    "020090FE": {
+      "id": "DLC1VQ06TreeDone05",
+      "origin": "Dawnguard.esm"
+    },
+    "020090FD": {
+      "id": "DLC1VQ06TreeDone04",
+      "origin": "Dawnguard.esm"
+    },
+    "020090FC": {
+      "id": "DLC1VQ06TreeDone03",
+      "origin": "Dawnguard.esm"
+    },
+    "020090FB": {
+      "id": "DLC1VQ06TreeDone02",
+      "origin": "Dawnguard.esm"
+    },
+    "020090FA": {
+      "id": "DLC1VQ06TreeDone01",
+      "origin": "Dawnguard.esm"
+    },
+    "02009056": {
+      "id": "DLC1VQ06HaveKnife",
+      "origin": "Dawnguard.esm"
+    },
+    "02008939": {
+      "id": "DLC1VQ05TravelModeOff",
+      "origin": "Dawnguard.esm"
+    },
+    "0200839A": {
+      "id": "DLC1VQ05DurnehviirDeath",
+      "origin": "Dawnguard.esm"
+    },
+    "02007A35": {
+      "id": "DLC1VQ05Keeper03Dead",
+      "origin": "Dawnguard.esm"
+    },
+    "02007A34": {
+      "id": "DLC1VQ05Keeper02Dead",
+      "origin": "Dawnguard.esm"
+    },
+    "02007A33": {
+      "id": "DLC1VQ05Keeper01Dead",
+      "origin": "Dawnguard.esm"
+    },
+    "020071D5": {
+      "id": "DLC1PlayerVampireShiftBackTime",
+      "origin": "Dawnguard.esm"
+    },
+    "02006FA2": {
+      "id": "DLC1VQ06MothsFound",
+      "origin": "Dawnguard.esm"
+    },
+    "0200693D": {
+      "id": "DLC1WerewolfFeedPoints",
+      "origin": "Dawnguard.esm"
+    },
+    "0200693C": {
+      "id": "DLC1WerewolfNextPerk",
+      "origin": "Dawnguard.esm"
+    },
+    "0200693B": {
+      "id": "DLC1VampireBloodPoints",
+      "origin": "Dawnguard.esm"
+    },
+    "0200693A": {
+      "id": "DLC1VampireNextPerk",
+      "origin": "Dawnguard.esm"
+    },
+    "02006939": {
+      "id": "DLC1WerewolfPerkPoints",
+      "origin": "Dawnguard.esm"
+    },
+    "02006938": {
+      "id": "DLC1VampirePerkPoints",
+      "origin": "Dawnguard.esm"
+    },
+    "02005DB1": {
+      "id": "DLC1VQ04FGStart",
+      "origin": "Dawnguard.esm"
+    },
+    "0200587A": {
+      "id": "DLC1PlayingVampireLine",
+      "origin": "Dawnguard.esm"
+    },
+    "02005758": {
+      "id": "DLC1LD_ShardsFound",
+      "origin": "Dawnguard.esm"
+    },
+    "02003B89": {
+      "id": "DLC1VQ05KeepersKilled",
+      "origin": "Dawnguard.esm"
+    },
+    "02003C65": {
+      "id": "DLC1VQ04FG01",
+      "origin": "Dawnguard.esm"
+    },
+    "02003C5E": {
+      "id": "DLC1VQ04Dead",
+      "origin": "Dawnguard.esm"
+    },
+    "03000C38": {
+      "id": "BYOHLastAttack",
+      "origin": "HearthFires.esm"
+    },
+    "03000C00": {
+      "id": "BYOHHouse3Room12Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BFF": {
+      "id": "BYOHHouse3Room11Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BFE": {
+      "id": "BYOHHouse3Room10Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BFD": {
+      "id": "BYOHHouse3Room09Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BFC": {
+      "id": "BYOHHouse3Room08Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BFB": {
+      "id": "BYOHHouse3Room07Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BFA": {
+      "id": "BYOHHouse3Room06Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BF9": {
+      "id": "BYOHHouse3Room05Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BF8": {
+      "id": "BYOHHouse3Room04Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BF7": {
+      "id": "BYOHHouse3Room03Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BF6": {
+      "id": "BYOHHouse3Room02Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BF5": {
+      "id": "BYOHHouse3Room01BStarted",
+      "origin": "HearthFires.esm"
+    },
+    "03000BF4": {
+      "id": "BYOHHouse3Room01Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BF3": {
+      "id": "BYOHHouse2Room12Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BF2": {
+      "id": "BYOHHouse2Room11Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BF1": {
+      "id": "BYOHHouse2Room10Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BF0": {
+      "id": "BYOHHouse2Room09Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BEF": {
+      "id": "BYOHHouse2Room08Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BEE": {
+      "id": "BYOHHouse2Room07Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BED": {
+      "id": "BYOHHouse2Room06Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BEC": {
+      "id": "BYOHHouse2Room05Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BEB": {
+      "id": "BYOHHouse2Room04Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BEA": {
+      "id": "BYOHHouse2Room03Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BE9": {
+      "id": "BYOHHouse2Room02Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BE8": {
+      "id": "BYOHHouse2Room01BStarted",
+      "origin": "HearthFires.esm"
+    },
+    "03000BE7": {
+      "id": "BYOHHouse2Room01Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BE6": {
+      "id": "BYOHHouse1Room12Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BE5": {
+      "id": "BYOHHouse1Room11Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BE4": {
+      "id": "BYOHHouse1Room10Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BE3": {
+      "id": "BYOHHouse1Room09Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BE2": {
+      "id": "BYOHHouse1Room08Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BE1": {
+      "id": "BYOHHouse1Room07Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BE0": {
+      "id": "BYOHHouse1Room06Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BDF": {
+      "id": "BYOHHouse1Room05Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BDE": {
+      "id": "BYOHHouse1Room04Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BDD": {
+      "id": "BYOHHouse1Room03Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BDC": {
+      "id": "BYOHHouse1Room02Started",
+      "origin": "HearthFires.esm"
+    },
+    "03000BDB": {
+      "id": "BYOHHouse1Room01BStarted",
+      "origin": "HearthFires.esm"
+    },
+    "03000BDA": {
+      "id": "BYOHHouse1Room01Started",
+      "origin": "HearthFires.esm"
+    },
+    "03010C04": {
+      "id": "BYOHHouse3Room12",
+      "origin": "HearthFires.esm"
+    },
+    "03010C03": {
+      "id": "BYOHHouse3Room11",
+      "origin": "HearthFires.esm"
+    },
+    "03010C02": {
+      "id": "BYOHHouse3Room10",
+      "origin": "HearthFires.esm"
+    },
+    "03010C01": {
+      "id": "BYOHHouse3Room09",
+      "origin": "HearthFires.esm"
+    },
+    "03010C00": {
+      "id": "BYOHHouse3Room08",
+      "origin": "HearthFires.esm"
+    },
+    "03010BFF": {
+      "id": "BYOHHouse3Room07",
+      "origin": "HearthFires.esm"
+    },
+    "03010BFE": {
+      "id": "BYOHHouse3Room06",
+      "origin": "HearthFires.esm"
+    },
+    "03010BFD": {
+      "id": "BYOHHouse3Room05",
+      "origin": "HearthFires.esm"
+    },
+    "03010BFC": {
+      "id": "BYOHHouse3Room04",
+      "origin": "HearthFires.esm"
+    },
+    "03010BFB": {
+      "id": "BYOHHouse3Room03",
+      "origin": "HearthFires.esm"
+    },
+    "03010BFA": {
+      "id": "BYOHHouse3Room02",
+      "origin": "HearthFires.esm"
+    },
+    "03010BF9": {
+      "id": "BYOHHouse3Room01B",
+      "origin": "HearthFires.esm"
+    },
+    "03010BF8": {
+      "id": "BYOHHouse3Room01",
+      "origin": "HearthFires.esm"
+    },
+    "0300F9AE": {
+      "id": "BYOHHouse2Room01B",
+      "origin": "HearthFires.esm"
+    },
+    "0300F9AD": {
+      "id": "BYOHHouse1Room01B",
+      "origin": "HearthFires.esm"
+    },
+    "0300ED25": {
+      "id": "BYOHHouseLogCount",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0FB": {
+      "id": "BYOHHouse2Room12",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0FA": {
+      "id": "BYOHHouse2Room11",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0F9": {
+      "id": "BYOHHouse2Room10",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0F8": {
+      "id": "BYOHHouse2Room09",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0F7": {
+      "id": "BYOHHouse2Room08",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0F6": {
+      "id": "BYOHHouse2Room07",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0F5": {
+      "id": "BYOHHouse2Room06",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0F4": {
+      "id": "BYOHHouse2Room05",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0F3": {
+      "id": "BYOHHouse2Room04",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0F2": {
+      "id": "BYOHHouse2Room03",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0F1": {
+      "id": "BYOHHouse2Room02",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0F0": {
+      "id": "BYOHHouse2Room01",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0D1": {
+      "id": "BYOHHouse1Room12",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0D0": {
+      "id": "BYOHHouse1Room11",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0CF": {
+      "id": "BYOHHouse1Room10",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0CE": {
+      "id": "BYOHHouse1Room09",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0CD": {
+      "id": "BYOHHouse1Room08",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0CC": {
+      "id": "BYOHHouse1Room07",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0CB": {
+      "id": "BYOHHouse1Room06",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0CA": {
+      "id": "BYOHHouse1Room05",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0C9": {
+      "id": "BYOHHouse1Room04",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0C8": {
+      "id": "BYOHHouse1Room03",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0C7": {
+      "id": "BYOHHouse1Room02",
+      "origin": "HearthFires.esm"
+    },
+    "0300B0C6": {
+      "id": "BYOHHouse1Room01",
+      "origin": "HearthFires.esm"
+    },
+    "03007029": {
+      "id": "BYOHHouse3LastVisit",
+      "origin": "HearthFires.esm"
+    },
+    "03007028": {
+      "id": "BYOHHouse2LastVisit",
+      "origin": "HearthFires.esm"
+    },
+    "03007027": {
+      "id": "BYOHHouse1LastVisit",
+      "origin": "HearthFires.esm"
+    },
+    "03004117": {
+      "id": "HDMarkarthChildRoom",
+      "origin": "HearthFires.esm"
+    },
+    "03004116": {
+      "id": "HDRiftenChildRoom",
+      "origin": "HearthFires.esm"
+    },
+    "03004115": {
+      "id": "HDSolitudeChildRoom",
+      "origin": "HearthFires.esm"
+    },
+    "03004114": {
+      "id": "HDWhiterunChildRoom",
+      "origin": "HearthFires.esm"
+    },
+    "03004113": {
+      "id": "HDWindhelmChildRoom",
+      "origin": "HearthFires.esm"
+    },
+    "0401E286": {
+      "id": "DLC2DragonAbsorbChance",
+      "origin": "Dragonborn.esm"
+    },
+    "0401E1A0": {
+      "id": "DLC2Book01TakenBookInPartA",
+      "origin": "Dragonborn.esm"
+    },
+    "0403D5D0": {
+      "id": "DLC2ThirskHalbarnLootChanceNone",
+      "origin": "Dragonborn.esm"
+    },
+    "0403D2B2": {
+      "id": "DLC2VaronaSaidHello",
+      "origin": "Dragonborn.esm"
+    },
+    "0403D243": {
+      "id": "DLC2HeartStoneAcquired",
+      "origin": "Dragonborn.esm"
+    },
+    "0403D12B": {
+      "id": "DLC2MQ06MaskLightChance",
+      "origin": "Dragonborn.esm"
+    },
+    "0403D129": {
+      "id": "DLC2MQ06MaskHeavyChance",
+      "origin": "Dragonborn.esm"
+    },
+    "0403D07E": {
+      "id": "DLC2DragonLandingRequested",
+      "origin": "Dragonborn.esm"
+    },
+    "0403D027": {
+      "id": "DLC2IsInApocryphaWater",
+      "origin": "Dragonborn.esm"
+    },
+    "0403CF52": {
+      "id": "DLC2ArrowSmithing",
+      "origin": "Dragonborn.esm"
+    },
+    "0403CF32": {
+      "id": "DLC2HeartStoneTopic",
+      "origin": "Dragonborn.esm"
+    },
+    "0403CB8A": {
+      "id": "DLC2ElmusAshfireChanceNone",
+      "origin": "Dragonborn.esm"
+    },
+    "0403CAB3": {
+      "id": "DLC2SV01CommentChance",
+      "origin": "Dragonborn.esm"
+    },
+    "0403CAB2": {
+      "id": "DLC2TharstanCommentNextAllowed",
+      "origin": "Dragonborn.esm"
+    },
+    "0403CA75": {
+      "id": "DLC2NelothIntroSaid",
+      "origin": "Dragonborn.esm"
+    },
+    "0403C0E3": {
+      "id": "DLC2Book01ResetHalls",
+      "origin": "Dragonborn.esm"
+    },
+    "0403BDA4": {
+      "id": "DLC2MHBlockPillarWork",
+      "origin": "Dragonborn.esm"
+    },
+    "0403ABDD": {
+      "id": "DLC2RR03AlreadyRead",
+      "origin": "Dragonborn.esm"
+    },
+    "0403AB27": {
+      "id": "DLC2ImprovedBonemold",
+      "origin": "Dragonborn.esm"
+    },
+    "0403A738": {
+      "id": "DLC2dunBardActive",
+      "origin": "Dragonborn.esm"
+    },
+    "0403A476": {
+      "id": "DLC2MetNelothAtTelMithryn",
+      "origin": "Dragonborn.esm"
+    },
+    "0403A133": {
+      "id": "DLC2WhereNelothAvailable",
+      "origin": "Dragonborn.esm"
+    },
+    "04039FD4": {
+      "id": "DLC2TT2OutToGetMeHello",
+      "origin": "Dragonborn.esm"
+    },
+    "040397C5": {
+      "id": "DLC2LlerilSays",
+      "origin": "Dragonborn.esm"
+    },
+    "04038FC2": {
+      "id": "DLC2ThirskHilundSpearCount",
+      "origin": "Dragonborn.esm"
+    },
+    "04038FC1": {
+      "id": "DLC2ThirskHalbarnEbonyCount",
+      "origin": "Dragonborn.esm"
+    },
+    "04038FC0": {
+      "id": "DLC2ThirskHalbarnStalhrimCount",
+      "origin": "Dragonborn.esm"
+    },
+    "04038FB2": {
+      "id": "DLC2WE05DoOnce",
+      "origin": "Dragonborn.esm"
+    },
+    "04038EC0": {
+      "id": "DLC2ThirskElmusFavorDone",
+      "origin": "Dragonborn.esm"
+    },
+    "04038C0F": {
+      "id": "DLC2RieklingNextAllowedDay",
+      "origin": "Dragonborn.esm"
+    },
+    "04038C08": {
+      "id": "DLC2RieklingRescueChance",
+      "origin": "Dragonborn.esm"
+    },
+    "0403888A": {
+      "id": "DLC2_DA04RejectHM",
+      "origin": "Dragonborn.esm"
+    },
+    "0403856B": {
+      "id": "DLC2HirelingRecognizeTeldryn",
+      "origin": "Dragonborn.esm"
+    },
+    "04038569": {
+      "id": "DLC2CanRehireTeldryn",
+      "origin": "Dragonborn.esm"
+    },
+    "0403843B": {
+      "id": "DLC2AshSpawnAttackChance",
+      "origin": "Dragonborn.esm"
+    },
+    "04037854": {
+      "id": "DLC2MQ01NelothGlobal",
+      "origin": "Dragonborn.esm"
+    },
+    "040365F2": {
+      "id": "DLC2MiraakDragonSouls",
+      "origin": "Dragonborn.esm"
+    },
+    "04035B15": {
+      "id": "DLC2dunFrostmoonCurrentRing",
+      "origin": "Dragonborn.esm"
+    },
+    "04035670": {
+      "id": "DLC2RRMQNote",
+      "origin": "Dragonborn.esm"
+    },
+    "04033C69": {
+      "id": "DLC2NelothSpellExpire",
+      "origin": "Dragonborn.esm"
+    },
+    "04033C24": {
+      "id": "DLC2WE09Chance",
+      "origin": "Dragonborn.esm"
+    },
+    "040324C2": {
+      "id": "DLC2OmenOfDanger",
+      "origin": "Dragonborn.esm"
+    },
+    "04032152": {
+      "id": "DLC2RRASForce",
+      "origin": "Dragonborn.esm"
+    },
+    "04031DEE": {
+      "id": "DLC2RR03IntroDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "04031DED": {
+      "id": "DLC2RR03Intro01",
+      "origin": "Dragonborn.esm"
+    },
+    "04031C95": {
+      "id": "DLC2RR02TilisuGo",
+      "origin": "Dragonborn.esm"
+    },
+    "04031C92": {
+      "id": "DLC2RR02AdrilDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "0403184B": {
+      "id": "DLC2EBRun",
+      "origin": "Dragonborn.esm"
+    },
+    "0403184A": {
+      "id": "DLC2TT4bRun",
+      "origin": "Dragonborn.esm"
+    },
+    "04031849": {
+      "id": "DLC2TT4aRun",
+      "origin": "Dragonborn.esm"
+    },
+    "04031848": {
+      "id": "DLC2TT3bRun",
+      "origin": "Dragonborn.esm"
+    },
+    "04031847": {
+      "id": "DLC2TT3aRun",
+      "origin": "Dragonborn.esm"
+    },
+    "040316A7": {
+      "id": "DLC2KagrumezGemPlacedCount",
+      "origin": "Dragonborn.esm"
+    },
+    "0402C0E3": {
+      "id": "DLC2MH02NordsKilled",
+      "origin": "Dragonborn.esm"
+    },
+    "0402C0E2": {
+      "id": "DLC2MH02NordsTotal",
+      "origin": "Dragonborn.esm"
+    },
+    "0402BAF9": {
+      "id": "DLC2FreaWillFollow",
+      "origin": "Dragonborn.esm"
+    },
+    "0402BACA": {
+      "id": "DLC2RRF07BookFound",
+      "origin": "Dragonborn.esm"
+    },
+    "0402AF46": {
+      "id": "DLC2dunKarstaagIceWraithCount",
+      "origin": "Dragonborn.esm"
+    },
+    "0402ADDE": {
+      "id": "DLC2RRASGo",
+      "origin": "Dragonborn.esm"
+    },
+    "0402ADD5": {
+      "id": "DLC2RRGjalundInit",
+      "origin": "Dragonborn.esm"
+    },
+    "0402AD29": {
+      "id": "DLC2TGGlobal01",
+      "origin": "Dragonborn.esm"
+    },
+    "0402A70C": {
+      "id": "DLC2RRCresciusDia02",
+      "origin": "Dragonborn.esm"
+    },
+    "04029DB7": {
+      "id": "DLC2RR03Dia02",
+      "origin": "Dragonborn.esm"
+    },
+    "040295E6": {
+      "id": "DLC2RR02VelethFG",
+      "origin": "Dragonborn.esm"
+    },
+    "04029289": {
+      "id": "DLC2RR02TilisuDone",
+      "origin": "Dragonborn.esm"
+    },
+    "04027E44": {
+      "id": "DLC2NiyyaGreeted",
+      "origin": "Dragonborn.esm"
+    },
+    "04027435": {
+      "id": "DLC2WWBattleFury",
+      "origin": "Dragonborn.esm"
+    },
+    "04027434": {
+      "id": "DLC2WWDragonAspect",
+      "origin": "Dragonborn.esm"
+    },
+    "04027433": {
+      "id": "DLC2WWCyclone",
+      "origin": "Dragonborn.esm"
+    },
+    "04027432": {
+      "id": "DLC2WWBendWill",
+      "origin": "Dragonborn.esm"
+    },
+    "0402710A": {
+      "id": "DLC2WaterStoneDismissalDone",
+      "origin": "Dragonborn.esm"
+    },
+    "0402609F": {
+      "id": "DLC2KagrumezGlobalFightCount",
+      "origin": "Dragonborn.esm"
+    },
+    "04025C91": {
+      "id": "DLC2SV01WallsTranslated",
+      "origin": "Dragonborn.esm"
+    },
+    "0402581C": {
+      "id": "DLC2RRESGo",
+      "origin": "Dragonborn.esm"
+    },
+    "040257C0": {
+      "id": "DLC2MH01KuvarLike",
+      "origin": "Dragonborn.esm"
+    },
+    "040250EC": {
+      "id": "DLC2AcolyteMaskTimerShock",
+      "origin": "Dragonborn.esm"
+    },
+    "040250EB": {
+      "id": "DLC2AcolyteMaskTimerFrost",
+      "origin": "Dragonborn.esm"
+    },
+    "040250EA": {
+      "id": "DLC2AcolyteMaskTimerFire",
+      "origin": "Dragonborn.esm"
+    },
+    "04024FDB": {
+      "id": "DLC2SV02ThalmorLeave",
+      "origin": "Dragonborn.esm"
+    },
+    "04024FAA": {
+      "id": "DLC2RRFethisDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "04024E0C": {
+      "id": "DLC2RRF04Ask",
+      "origin": "Dragonborn.esm"
+    },
+    "04024E05": {
+      "id": "DLC2RRF04DrinkCount",
+      "origin": "Dragonborn.esm"
+    },
+    "04024E01": {
+      "id": "DLC2RROthrelothDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "04024DE8": {
+      "id": "DLC2RRF02JellyCount",
+      "origin": "Dragonborn.esm"
+    },
+    "04024DE1": {
+      "id": "DLC2RRFavor01Global",
+      "origin": "Dragonborn.esm"
+    },
+    "040247C2": {
+      "id": "DLC2RRGjalundDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "040247BF": {
+      "id": "DLC2RRMiloreDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "040247B9": {
+      "id": "DLC2RRAphiaDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "040247B5": {
+      "id": "DLC2RRCresciusDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "040247B0": {
+      "id": "DLC2RRDreylaDia02",
+      "origin": "Dragonborn.esm"
+    },
+    "040247AC": {
+      "id": "DLC2RRDreylaDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "04024004": {
+      "id": "DLC2dunHaknirTreasureQSTMinLevel",
+      "origin": "Dragonborn.esm"
+    },
+    "04023FF1": {
+      "id": "DLC2RRCindiriDia02",
+      "origin": "Dragonborn.esm"
+    },
+    "04023FEE": {
+      "id": "DLC2RRCindiriDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "04023FEA": {
+      "id": "DLC2RRAdrilDia02",
+      "origin": "Dragonborn.esm"
+    },
+    "04023FE9": {
+      "id": "DLC2RRAdrilDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "04023F68": {
+      "id": "DLC2MQ06MiraakCombatStyle",
+      "origin": "Dragonborn.esm"
+    },
+    "04020E9C": {
+      "id": "DLC2BlackBookReward6",
+      "origin": "Dragonborn.esm"
+    },
+    "04020E9B": {
+      "id": "DLC2BlackBookReward5",
+      "origin": "Dragonborn.esm"
+    },
+    "04020E9A": {
+      "id": "DLC2BlackBookReward4",
+      "origin": "Dragonborn.esm"
+    },
+    "04020E99": {
+      "id": "DLC2BlackBookReward3",
+      "origin": "Dragonborn.esm"
+    },
+    "04020E98": {
+      "id": "DLC2BlackBookReward2",
+      "origin": "Dragonborn.esm"
+    },
+    "04020E97": {
+      "id": "DLC2BlackBookReward1",
+      "origin": "Dragonborn.esm"
+    },
+    "04020A35": {
+      "id": "DLC2RR03Dia01",
+      "origin": "Dragonborn.esm"
+    },
+    "0402067F": {
+      "id": "DLC2DremoraForceGreet",
+      "origin": "Dragonborn.esm"
+    },
+    "040200E0": {
+      "id": "DLC2SoulStealCount",
+      "origin": "Dragonborn.esm"
+    },
+    "040200B9": {
+      "id": "DLC2TT1bMogrulConv",
+      "origin": "Dragonborn.esm"
+    },
+    "0401FE17": {
+      "id": "DLC2MH02NordsAlive",
+      "origin": "Dragonborn.esm"
+    },
+    "0401F324": {
+      "id": "DLC2RR02DeathCount",
+      "origin": "Dragonborn.esm"
+    },
+    "0401F312": {
+      "id": "DLC2RR02TilisuMove",
+      "origin": "Dragonborn.esm"
+    },
+    "0401F2FE": {
+      "id": "DLC2RR02Dia03",
+      "origin": "Dragonborn.esm"
+    },
+    "0401F2F6": {
+      "id": "DLC2RR02Dia02",
+      "origin": "Dragonborn.esm"
+    },
+    "0401F2F5": {
+      "id": "DLC2RR02Dia01",
+      "origin": "Dragonborn.esm"
+    },
+    "0401F13E": {
+      "id": "DLC2TTR8Ingredient",
+      "origin": "Dragonborn.esm"
+    },
+    "0401E9A0": {
+      "id": "DLC2BooksActive",
+      "origin": "Dragonborn.esm"
+    },
+    "0401DEBC": {
+      "id": "DLC2PillarChantNum",
+      "origin": "Dragonborn.esm"
+    },
+    "0401CDFC": {
+      "id": "DLC2WhirlwindCloakForSale",
+      "origin": "Dragonborn.esm"
+    },
+    "0401CDFB": {
+      "id": "DLC2EntombForSale",
+      "origin": "Dragonborn.esm"
+    },
+    "0401CDFA": {
+      "id": "DLC2ConjureAshSpawnForSale",
+      "origin": "Dragonborn.esm"
+    },
+    "0401CDE0": {
+      "id": "DLC2TTF1Tattled",
+      "origin": "Dragonborn.esm"
+    },
+    "0401CDDF": {
+      "id": "DLC2TTR7DoneOnce",
+      "origin": "Dragonborn.esm"
+    },
+    "0401CDDE": {
+      "id": "DLC2TTR2DoneOnce",
+      "origin": "Dragonborn.esm"
+    },
+    "0401CDDD": {
+      "id": "DLC2TTR1DoneOnce",
+      "origin": "Dragonborn.esm"
+    },
+    "0401BFF1": {
+      "id": "dlc2DBDragonWeapons",
+      "origin": "Dragonborn.esm"
+    },
+    "0401BFEB": {
+      "id": "dlc2MerchAnimalsKilled",
+      "origin": "Dragonborn.esm"
+    },
+    "0401BFDD": {
+      "id": "DLC2RR01Dia01",
+      "origin": "Dragonborn.esm"
+    },
+    "0401BD0C": {
+      "id": "DLC2TTR4aWet",
+      "origin": "Dragonborn.esm"
+    },
+    "0401B913": {
+      "id": "DLC2RR01InvToggled",
+      "origin": "Dragonborn.esm"
+    },
+    "0401B667": {
+      "id": "DLC2PreventNelothRadiant",
+      "origin": "Dragonborn.esm"
+    },
+    "0401AAE4": {
+      "id": "DLC2TTF2PotionsAvailable",
+      "origin": "Dragonborn.esm"
+    },
+    "0401AAD5": {
+      "id": "DLC2TTF2TaprootsSoaked",
+      "origin": "Dragonborn.esm"
+    },
+    "0401AAD4": {
+      "id": "DLC2TTF2TaprootsAcquired",
+      "origin": "Dragonborn.esm"
+    },
+    "0401AAC6": {
+      "id": "DLC2AshGuardianForSale",
+      "origin": "Dragonborn.esm"
+    },
+    "0401A529": {
+      "id": "DLC2MH01RieklingsKilled",
+      "origin": "Dragonborn.esm"
+    },
+    "0401A525": {
+      "id": "DLC2MH01RieklingsTotal",
+      "origin": "Dragonborn.esm"
+    },
+    "0401A524": {
+      "id": "DLC2MH01RieklingsAlive",
+      "origin": "Dragonborn.esm"
+    },
+    "0401A51E": {
+      "id": "DLC2ThirskRieklingOwned",
+      "origin": "Dragonborn.esm"
+    },
+    "04019ACF": {
+      "id": "DLC2BlackBookCount",
+      "origin": "Dragonborn.esm"
+    },
+    "04018B12": {
+      "id": "DLC2RRQuestChain",
+      "origin": "Dragonborn.esm"
+    },
+    "04018B11": {
+      "id": "DLC2RRLlerilDia01",
+      "origin": "Dragonborn.esm"
+    },
+    "04018B10": {
+      "id": "DLC2RRMine",
+      "origin": "Dragonborn.esm"
+    },
+    "040184E1": {
+      "id": "DLC2GjalundStatus",
+      "origin": "Dragonborn.esm"
+    },
+    "040173C8": {
+      "id": "DLC2dunNchardakCubeCount",
+      "origin": "Dragonborn.esm"
+    }
+  }
+}

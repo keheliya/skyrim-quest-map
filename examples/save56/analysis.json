@@ -1,0 +1,3835 @@
+{
+  "meta": {
+    "player": "bamba",
+    "level": 20,
+    "location": "Skyrim",
+    "playtime": "024.11.14",
+    "race": "OrcRaceVampire",
+    "sex": 0,
+    "saveNumber": 56,
+    "saveVersion": 12,
+    "formVersion": 78,
+    "sourceName": "Save56_03D405C7_0_62616D6261_Tamriel_010011_20261028173910_20_1.ess",
+    "sha256": "1cff3cecefe1b6d75dfd746c31e1a11977b8f9916880bbf962886b938eafdb00",
+    "bytes": 4685415,
+    "savedAt": "2026-10-28T13:39:10.615961-04:00",
+    "plugins": [
+      "Skyrim.esm",
+      "Update.esm",
+      "Dawnguard.esm",
+      "HearthFires.esm",
+      "Dragonborn.esm",
+      "ccBGSSSE001-Fish.esm",
+      "ccBGSSSE025-AdvDSGS.esm",
+      "ccQDRSSE001-SurvivalMode.esl",
+      "ccBGSSSE037-Curios.esl",
+      "_ResourcePack.esl"
+    ],
+    "fullPlugins": [
+      "Skyrim.esm",
+      "Update.esm",
+      "Dawnguard.esm",
+      "HearthFires.esm",
+      "Dragonborn.esm",
+      "ccBGSSSE001-Fish.esm",
+      "ccBGSSSE025-AdvDSGS.esm"
+    ],
+    "lightPlugins": [
+      "ccQDRSSE001-SurvivalMode.esl",
+      "ccBGSSSE037-Curios.esl",
+      "_ResourcePack.esl"
+    ],
+    "analyzedAt": "2026-12-10T20:17:56.938570-05:00",
+    "warnings": [
+      "Latest available save is 2026-10-28, not a save from today."
+    ]
+  },
+  "stats": [
+    {
+      "name": "Winterhold Bounty",
+      "category": 5,
+      "value": 0
+    },
+    {
+      "name": "Whiterun Bounty",
+      "category": 5,
+      "value": 0
+    },
+    {
+      "name": "Tribal Orcs Bounty",
+      "category": 5,
+      "value": 0
+    },
+    {
+      "name": "The Rift Bounty",
+      "category": 5,
+      "value": 0
+    },
+    {
+      "name": "The Reach Bounty",
+      "category": 5,
+      "value": 5
+    },
+    {
+      "name": "The Pale Bounty",
+      "category": 5,
+      "value": 0
+    },
+    {
+      "name": "Hjaalmarch Bounty",
+      "category": 5,
+      "value": 0
+    },
+    {
+      "name": "Haafingar Bounty",
+      "category": 5,
+      "value": 0
+    },
+    {
+      "name": "Falkreath Bounty",
+      "category": 5,
+      "value": 0
+    },
+    {
+      "name": "Eastmarch Bounty",
+      "category": 5,
+      "value": 4000
+    },
+    {
+      "name": "Dragonborn Quests Completed",
+      "category": 1,
+      "value": 0
+    },
+    {
+      "name": "Dawnguard Quests Completed",
+      "category": 1,
+      "value": 0
+    },
+    {
+      "name": "Mauls",
+      "category": 0,
+      "value": 0
+    },
+    {
+      "name": "Werewolf Transformations",
+      "category": 0,
+      "value": 0
+    },
+    {
+      "name": "Vampirism Cures",
+      "category": 0,
+      "value": 0
+    },
+    {
+      "name": "Necks Bitten",
+      "category": 0,
+      "value": 0
+    },
+    {
+      "name": "Days as a Werewolf",
+      "category": 0,
+      "value": 0
+    },
+    {
+      "name": "Days as a Vampire",
+      "category": 0,
+      "value": 51
+    },
+    {
+      "name": "Locations Discovered",
+      "category": 0,
+      "value": 114
+    },
+    {
+      "name": "Dungeons Cleared",
+      "category": 0,
+      "value": 25
+    },
+    {
+      "name": "Days Passed",
+      "category": 0,
+      "value": 64
+    },
+    {
+      "name": "Hours Slept",
+      "category": 0,
+      "value": 24
+    },
+    {
+      "name": "Hours Waiting",
+      "category": 0,
+      "value": 458
+    },
+    {
+      "name": "Standing Stones Found",
+      "category": 0,
+      "value": 6
+    },
+    {
+      "name": "Gold Found",
+      "category": 0,
+      "value": 26750
+    },
+    {
+      "name": "Most Gold Carried",
+      "category": 0,
+      "value": 6893
+    },
+    {
+      "name": "Chests Looted",
+      "category": 0,
+      "value": 197
+    },
+    {
+      "name": "Skill Increases",
+      "category": 0,
+      "value": 205
+    },
+    {
+      "name": "Skill Books Read",
+      "category": 0,
+      "value": 23
+    },
+    {
+      "name": "Food Eaten",
+      "category": 0,
+      "value": 202
+    },
+    {
+      "name": "Training Sessions",
+      "category": 0,
+      "value": 28
+    },
+    {
+      "name": "Books Read",
+      "category": 0,
+      "value": 68
+    },
+    {
+      "name": "Horses Owned",
+      "category": 0,
+      "value": 0
+    },
+    {
+      "name": "Houses Owned",
+      "category": 0,
+      "value": 0
+    },
+    {
+      "name": "Stores Invested In",
+      "category": 0,
+      "value": 0
+    },
+    {
+      "name": "Barters",
+      "category": 0,
+      "value": 62
+    },
+    {
+      "name": "Persuasions",
+      "category": 0,
+      "value": 0
+    },
+    {
+      "name": "Bribes",
+      "category": 0,
+      "value": 2
+    },
+    {
+      "name": "Intimidations",
+      "category": 0,
+      "value": 0
+    },
+    {
+      "name": "Diseases Contracted",
+      "category": 0,
+      "value": 1
+    },
+    {
+      "name": "Quests Completed",
+      "category": 1,
+      "value": 17
+    },
+    {
+      "name": "Misc Objectives Completed",
+      "category": 1,
+      "value": 22
+    },
+    {
+      "name": "Main Quests Completed",
+      "category": 1,
+      "value": 4
+    },
+    {
+      "name": "Side Quests Completed",
+      "category": 1,
+      "value": 5
+    },
+    {
+      "name": "The Companions Quests Completed",
+      "category": 1,
+      "value": 0
+    },
+    {
+      "name": "College of Winterhold Quests Completed",
+      "category": 1,
+      "value": 0
+    },
+    {
+      "name": "Thieves' Guild Quests Completed",
+      "category": 1,
+      "value": 0
+    },
+    {
+      "name": "The Dark Brotherhood Quests Completed",
+      "category": 1,
+      "value": 0
+    },
+    {
+      "name": "Civil War Quests Completed",
+      "category": 1,
+      "value": 4
+    },
+    {
+      "name": "Daedric Quests Completed",
+      "category": 1,
+      "value": 3
+    },
+    {
+      "name": "Questlines Completed",
+      "category": 1,
+      "value": 0
+    },
+    {
+      "name": "People Killed",
+      "category": 2,
+      "value": 296
+    },
+    {
+      "name": "Animals Killed",
+      "category": 2,
+      "value": 183
+    },
+    {
+      "name": "Creatures Killed",
+      "category": 2,
+      "value": 25
+    },
+    {
+      "name": "Undead Killed",
+      "category": 2,
+      "value": 121
+    },
+    {
+      "name": "Daedra Killed",
+      "category": 2,
+      "value": 4
+    },
+    {
+      "name": "Automatons Killed",
+      "category": 2,
+      "value": 0
+    },
+    {
+      "name": "Favorite Weapon",
+      "category": 2,
+      "value": 0
+    },
+    {
+      "name": "Critical Strikes",
+      "category": 2,
+      "value": 19
+    },
+    {
+      "name": "Sneak Attacks",
+      "category": 2,
+      "value": 0
+    },
+    {
+      "name": "Backstabs",
+      "category": 2,
+      "value": 0
+    },
+    {
+      "name": "Weapons Disarmed",
+      "category": 2,
+      "value": 0
+    },
+    {
+      "name": "Brawls Won",
+      "category": 2,
+      "value": 2
+    },
+    {
+      "name": "Bunnies Slaughtered",
+      "category": 2,
+      "value": 0
+    },
+    {
+      "name": "Spells Learned",
+      "category": 3,
+      "value": 10
+    },
+    {
+      "name": "Favorite Spell",
+      "category": 3,
+      "value": 0
+    },
+    {
+      "name": "Favorite School",
+      "category": 3,
+      "value": 0
+    },
+    {
+      "name": "Dragon Souls Collected",
+      "category": 3,
+      "value": 6
+    },
+    {
+      "name": "Words Of Power Learned",
+      "category": 3,
+      "value": 5
+    },
+    {
+      "name": "Words Of Power Unlocked",
+      "category": 3,
+      "value": 1
+    },
+    {
+      "name": "Shouts Learned",
+      "category": 3,
+      "value": 5
+    },
+    {
+      "name": "Shouts Unlocked",
+      "category": 3,
+      "value": 1
+    },
+    {
+      "name": "Shouts Mastered",
+      "category": 3,
+      "value": 0
+    },
+    {
+      "name": "Times Shouted",
+      "category": 3,
+      "value": 24
+    },
+    {
+      "name": "Favorite Shout",
+      "category": 3,
+      "value": 0
+    },
+    {
+      "name": "Soul Gems Used",
+      "category": 4,
+      "value": 4
+    },
+    {
+      "name": "Souls Trapped",
+      "category": 4,
+      "value": 0
+    },
+    {
+      "name": "Magic Items Made",
+      "category": 4,
+      "value": 14
+    },
+    {
+      "name": "Weapons Improved",
+      "category": 4,
+      "value": 6
+    },
+    {
+      "name": "Weapons Made",
+      "category": 4,
+      "value": 2
+    },
+    {
+      "name": "Armor Improved",
+      "category": 4,
+      "value": 3
+    },
+    {
+      "name": "Armor Made",
+      "category": 4,
+      "value": 7
+    },
+    {
+      "name": "Potions Mixed",
+      "category": 4,
+      "value": 44
+    },
+    {
+      "name": "Potions Used",
+      "category": 4,
+      "value": 80
+    },
+    {
+      "name": "Poisons Mixed",
+      "category": 4,
+      "value": 34
+    },
+    {
+      "name": "Poisons Used",
+      "category": 4,
+      "value": 13
+    },
+    {
+      "name": "Ingredients Harvested",
+      "category": 4,
+      "value": 153
+    },
+    {
+      "name": "Ingredients Eaten",
+      "category": 4,
+      "value": 71
+    },
+    {
+      "name": "Nirnroots Found",
+      "category": 4,
+      "value": 7
+    },
+    {
+      "name": "Wings Plucked",
+      "category": 4,
+      "value": 12
+    },
+    {
+      "name": "Total Lifetime Bounty",
+      "category": 5,
+      "value": 17416
+    },
+    {
+      "name": "Largest Bounty",
+      "category": 5,
+      "value": 13100
+    },
+    {
+      "name": "Locks Picked",
+      "category": 5,
+      "value": 20
+    },
+    {
+      "name": "Pockets Picked",
+      "category": 5,
+      "value": 0
+    },
+    {
+      "name": "Items Pickpocketed",
+      "category": 5,
+      "value": 0
+    },
+    {
+      "name": "Times Jailed",
+      "category": 5,
+      "value": 2
+    },
+    {
+      "name": "Days Jailed",
+      "category": 5,
+      "value": 7
+    },
+    {
+      "name": "Fines Paid",
+      "category": 5,
+      "value": 311
+    },
+    {
+      "name": "Jail Escapes",
+      "category": 5,
+      "value": 1
+    },
+    {
+      "name": "Items Stolen",
+      "category": 5,
+      "value": 3
+    },
+    {
+      "name": "Assaults",
+      "category": 5,
+      "value": 9
+    },
+    {
+      "name": "Murders",
+      "category": 5,
+      "value": 19
+    },
+    {
+      "name": "Horses Stolen",
+      "category": 5,
+      "value": 0
+    },
+    {
+      "name": "Trespasses",
+      "category": 5,
+      "value": 4
+    },
+    {
+      "name": "NumVampirePerks",
+      "category": 6,
+      "value": 0
+    },
+    {
+      "name": "NumWerewolfPerks",
+      "category": 6,
+      "value": 0
+    },
+    {
+      "name": "Solstheim Locations Discovered",
+      "category": 6,
+      "value": 0
+    },
+    {
+      "name": "StalhrimItemsCrafted",
+      "category": 6,
+      "value": 0
+    }
+  ],
+  "summary": {
+    "tracked": 110,
+    "completed": 11,
+    "active": 3,
+    "blocked": 0,
+    "risks": 3,
+    "verdict": "No tested irreversible quest-choice lockout found. No restart is justified by the decoded evidence."
+  },
+  "tracks": [
+    {
+      "id": "main",
+      "title": "The Dragonborn",
+      "description": "Main quest milestones. Side choices are not all achievement requirements.",
+      "nodes": [
+        {
+          "id": "MQ101",
+          "title": "Unbound",
+          "status": "completed",
+          "parents": [],
+          "achievement": "Unbound",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ101",
+            "formId": "0003372B",
+            "questFlags": 290,
+            "reachedStages": [
+              0,
+              10,
+              12,
+              14,
+              15,
+              20,
+              22,
+              25,
+              26,
+              27,
+              28,
+              30,
+              32,
+              35,
+              37,
+              39,
+              40,
+              41,
+              42,
+              43,
+              45,
+              46,
+              50,
+              52,
+              54,
+              60,
+              64,
+              65,
+              67,
+              70,
+              75,
+              80,
+              82,
+              84,
+              85,
+              90,
+              95,
+              97,
+              98,
+              99,
+              100,
+              120,
+              130,
+              140,
+              145,
+              150,
+              160,
+              180,
+              200,
+              210,
+              240,
+              250,
+              252,
+              255,
+              256,
+              257,
+              258,
+              260,
+              265,
+              267,
+              268,
+              270,
+              280,
+              292,
+              300,
+              305,
+              310,
+              315,
+              317,
+              318,
+              320,
+              340,
+              350,
+              360,
+              365,
+              368,
+              370,
+              380,
+              390,
+              395,
+              400,
+              450,
+              460,
+              470,
+              480,
+              485,
+              490,
+              500,
+              550,
+              560,
+              600,
+              630,
+              650,
+              700,
+              705,
+              710,
+              720,
+              725,
+              760,
+              800,
+              900,
+              1000
+            ],
+            "objectives": [
+              {
+                "id": 30,
+                "state": 3,
+                "text": "Make your way to the Keep"
+              },
+              {
+                "id": 50,
+                "state": 3,
+                "text": "Enter the Keep with Hadvar or Ralof"
+              },
+              {
+                "id": 60,
+                "state": 3,
+                "text": "Find some equipment"
+              },
+              {
+                "id": 100,
+                "state": 3,
+                "text": "Escape Helgen"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "MQ102",
+          "title": "Before the Storm",
+          "status": "completed",
+          "parents": [
+            "MQ101"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ102",
+            "formId": "0004E50D",
+            "questFlags": 290,
+            "reachedStages": [
+              5,
+              10,
+              14,
+              15,
+              17,
+              22,
+              30,
+              50,
+              75,
+              80,
+              85,
+              90,
+              100,
+              110,
+              150,
+              160,
+              200
+            ],
+            "objectives": [
+              {
+                "id": 10,
+                "state": 3,
+                "text": "Talk to <Alias=RiverwoodFriend> in Riverwood"
+              },
+              {
+                "id": 30,
+                "state": 3,
+                "text": "Talk to the Jarl of Whiterun"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "MQ103",
+          "title": "Bleak Falls Barrow",
+          "status": "completed",
+          "parents": [
+            "MQ102"
+          ],
+          "achievement": "Bleak Falls Barrow",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ103",
+            "formId": "000D0800",
+            "questFlags": 306,
+            "reachedStages": [
+              5,
+              8,
+              10,
+              15,
+              20,
+              50,
+              55,
+              60,
+              80,
+              90,
+              100,
+              180,
+              182,
+              185,
+              190,
+              200
+            ],
+            "objectives": [
+              {
+                "id": 10,
+                "state": 3,
+                "text": "Talk to Farengar"
+              },
+              {
+                "id": 50,
+                "state": 3,
+                "text": "Retrieve the Dragonstone"
+              },
+              {
+                "id": 80,
+                "state": 3,
+                "text": "Deliver the Dragonstone to Farengar"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "MQ104",
+          "title": "Dragon Rising",
+          "status": "completed",
+          "parents": [
+            "MQ103"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ104",
+            "formId": "0002610C",
+            "questFlags": 290,
+            "reachedStages": [
+              10,
+              12,
+              13,
+              15,
+              30,
+              40,
+              45,
+              46,
+              48,
+              50,
+              52,
+              55,
+              60,
+              65,
+              80,
+              85,
+              90,
+              92,
+              100,
+              105,
+              108,
+              110,
+              120,
+              150,
+              160,
+              170,
+              200
+            ],
+            "objectives": [
+              {
+                "id": 5,
+                "state": 3,
+                "text": "Talk to Jarl Balgruuf"
+              },
+              {
+                "id": 15,
+                "state": 3,
+                "text": "Meet Irileth near the Western Watchtower"
+              },
+              {
+                "id": 20,
+                "state": 3,
+                "text": "Kill the dragon"
+              },
+              {
+                "id": 30,
+                "state": 3,
+                "text": "Investigate the dragon"
+              },
+              {
+                "id": 40,
+                "state": 3,
+                "text": "Report back to Jarl Balgruuf"
+              },
+              {
+                "id": 50,
+                "state": 3,
+                "text": "(Optional) Use your new Shout power"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "MQ105",
+          "title": "The Way of the Voice",
+          "status": "active",
+          "parents": [
+            "MQ104"
+          ],
+          "achievement": "The Way of the Voice",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ105",
+            "formId": "000242BA",
+            "questFlags": 8481,
+            "reachedStages": [
+              5,
+              10
+            ],
+            "objectives": [
+              {
+                "id": 10,
+                "state": 1,
+                "text": "Speak to the Greybeards"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "MQ105Ustengrav",
+          "title": "The Horn of Jurgen Windcaller",
+          "status": "unseen",
+          "parents": [
+            "MQ105"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ105Ustengrav",
+            "formId": "000713DC",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ106",
+          "title": "A Blade in the Dark",
+          "status": "unseen",
+          "parents": [
+            "MQ105Ustengrav"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ106",
+            "formId": "00032926",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ201",
+          "title": "Diplomatic Immunity",
+          "status": "unseen",
+          "parents": [
+            "MQ106"
+          ],
+          "achievement": "Diplomatic Immunity",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ201",
+            "formId": "00035D5F",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ202",
+          "title": "A Cornered Rat",
+          "status": "unseen",
+          "parents": [
+            "MQ201"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ202",
+            "formId": "00036191",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ203",
+          "title": "Alduin's Wall",
+          "status": "unseen",
+          "parents": [
+            "MQ202"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ203",
+            "formId": "00036192",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ204",
+          "title": "The Throat of the World",
+          "status": "unseen",
+          "parents": [
+            "MQ203"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ204",
+            "formId": "0002D515",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ205",
+          "title": "Elder Knowledge",
+          "status": "unseen",
+          "parents": [
+            "MQ204"
+          ],
+          "achievement": "Elder Knowledge",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ205",
+            "formId": "0002D516",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ206",
+          "title": "Alduin's Bane",
+          "status": "unseen",
+          "parents": [
+            "MQ205"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ206",
+            "formId": "00036193",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ301",
+          "title": "The Fallen",
+          "status": "unseen",
+          "parents": [
+            "MQ206"
+          ],
+          "achievement": "The Fallen",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ301",
+            "formId": "00044C56",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ302",
+          "title": "Season Unending · conditional council",
+          "status": "unseen",
+          "parents": [
+            "MQ301"
+          ],
+          "achievement": null,
+          "note": "Optional depending on Civil War progress. Hold transfers can bypass the fort battle needed for War Hero.",
+          "sources": [
+            {
+              "title": "Civil War / War Hero walkthrough",
+              "url": "https://www.trueachievements.com/game/the-elder-scrolls-v-skyrim-special-edition/walkthrough/4"
+            }
+          ],
+          "evidence": {
+            "editorId": "MQ302",
+            "formId": "00045923",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ303",
+          "title": "The World-Eater's Eyrie",
+          "status": "unseen",
+          "parents": [
+            "MQ301"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ303",
+            "formId": "00046EF0",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ304",
+          "title": "Sovngarde",
+          "status": "unseen",
+          "parents": [
+            "MQ303"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ304",
+            "formId": "00046EF1",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQ305",
+          "title": "Dragonslayer",
+          "status": "unseen",
+          "parents": [
+            "MQ304"
+          ],
+          "achievement": "Dragonslayer",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQ305",
+            "formId": "00046EF2",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MQPaarthurnax",
+          "title": "Paarthurnax",
+          "status": "unseen",
+          "parents": [
+            "MQ206"
+          ],
+          "achievement": null,
+          "note": "An optional Blades/Greybeards choice; killing Paarthurnax is not required for the named main-quest achievements.",
+          "sources": [],
+          "evidence": {
+            "editorId": "MQPaarthurnax",
+            "formId": "0003FA16",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        }
+      ]
+    },
+    {
+      "id": "civil",
+      "title": "Civil War",
+      "description": "Imperial and Stormcloak stories diverge; the three Civil War achievements are shared.",
+      "nodes": [
+        {
+          "id": "CW01A",
+          "title": "Joining the Legion",
+          "status": "completed",
+          "parents": [],
+          "achievement": "Taking Sides",
+          "note": "",
+          "sources": [
+            {
+              "title": "Civil War / War Hero walkthrough",
+              "url": "https://www.trueachievements.com/game/the-elder-scrolls-v-skyrim-special-edition/walkthrough/4"
+            }
+          ],
+          "evidence": {
+            "editorId": "CW01A",
+            "formId": "000D517A",
+            "questFlags": 290,
+            "reachedStages": [
+              1,
+              100,
+              150,
+              160,
+              200
+            ],
+            "objectives": [
+              {
+                "id": 1,
+                "state": 3,
+                "text": "Clear out Fort Hraggstad"
+              },
+              {
+                "id": 100,
+                "state": 3,
+                "text": "Report to Legate Rikke"
+              },
+              {
+                "id": 160,
+                "state": 3,
+                "text": "Take the oath"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "CW01B",
+          "title": "Joining the Stormcloaks",
+          "status": "excluded",
+          "parents": [],
+          "achievement": "Taking Sides",
+          "note": "Legion route chosen. Saved failure is an alternate-story exclusion, not a lost Taking Sides achievement.",
+          "sources": [
+            {
+              "title": "Civil War / War Hero walkthrough",
+              "url": "https://www.trueachievements.com/game/the-elder-scrolls-v-skyrim-special-edition/walkthrough/4"
+            }
+          ],
+          "evidence": {
+            "editorId": "CW01B",
+            "formId": "000E2D29",
+            "questFlags": 322,
+            "reachedStages": [
+              999
+            ],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "CW02A",
+          "title": "The Jagged Crown · Imperial",
+          "status": "completed",
+          "parents": [
+            "CW01A"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "CW02A",
+            "formId": "0002D75C",
+            "questFlags": 290,
+            "reachedStages": [
+              10,
+              20,
+              30,
+              40,
+              42,
+              43,
+              45,
+              50,
+              54,
+              60,
+              61,
+              62,
+              63,
+              65,
+              70,
+              78,
+              81,
+              100,
+              102,
+              103,
+              105,
+              110,
+              130,
+              135,
+              150,
+              160,
+              162,
+              170,
+              171,
+              172,
+              176,
+              178,
+              180,
+              190,
+              200
+            ],
+            "objectives": [
+              {
+                "id": 10,
+                "state": 3,
+                "text": "Talk to Legate Rikke"
+              },
+              {
+                "id": 20,
+                "state": 3,
+                "text": "Meet Legate Rikke outside Korvanjund"
+              },
+              {
+                "id": 40,
+                "state": 3,
+                "text": "Retrieve the Jagged Crown"
+              },
+              {
+                "id": 45,
+                "state": 2,
+                "text": "Follow Legate Rikke"
+              },
+              {
+                "id": 50,
+                "state": 2,
+                "text": "Find a way past the ambush"
+              },
+              {
+                "id": 55,
+                "state": 2,
+                "text": "Follow Legate Rikke"
+              },
+              {
+                "id": 60,
+                "state": 2,
+                "text": "Open the Hall of Stories door"
+              },
+              {
+                "id": 65,
+                "state": 2,
+                "text": "Follow Legate Rikke"
+              },
+              {
+                "id": 70,
+                "state": 2,
+                "text": "Find a way to open the gate"
+              },
+              {
+                "id": 72,
+                "state": 2,
+                "text": "Defeat the Draugr (<Global=MQ103DraugrDeadCount>/<Global=MQ103DraugrTotal>)"
+              },
+              {
+                "id": 80,
+                "state": 3,
+                "text": "Deliver the crown to General Tullius"
+              },
+              {
+                "id": 90,
+                "state": 2,
+                "text": "Get new orders"
+              },
+              {
+                "id": 99,
+                "state": 2,
+                "text": "Defeat the enemy soldiers. (<Global=MQ103DefenderDeadCount>/<Global=MQ103DefenderTotal>)"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "CW02B",
+          "title": "The Jagged Crown · Stormcloak",
+          "status": "excluded",
+          "parents": [
+            "CW01B"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "CW02B",
+            "formId": "0002610B",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "CW03",
+          "title": "Message to Whiterun",
+          "status": "completed",
+          "parents": [
+            "CW02A",
+            "CW02B"
+          ],
+          "achievement": null,
+          "note": "Either branch feeds this campaign step; both parents are not required.",
+          "sources": [],
+          "evidence": {
+            "editorId": "CW03",
+            "formId": "000D661C",
+            "questFlags": 290,
+            "reachedStages": [
+              10,
+              15,
+              20,
+              30,
+              50,
+              100,
+              150,
+              210,
+              255
+            ],
+            "objectives": [
+              {
+                "id": 10,
+                "state": 3,
+                "text": "Deliver message to the Jarl of Whiterun"
+              },
+              {
+                "id": 11,
+                "state": 2,
+                "text": "Deliver axe to the Jarl of Whiterun"
+              },
+              {
+                "id": 16,
+                "state": 2,
+                "text": "Assist Jarl Balgruuf with the dragon threat"
+              },
+              {
+                "id": 20,
+                "state": 3,
+                "text": "Wait for the Jarl's response"
+              },
+              {
+                "id": 50,
+                "state": 3,
+                "text": "Deliver axe to Jarl Ulfric"
+              },
+              {
+                "id": 100,
+                "state": 3,
+                "text": "Return to Whiterun and warn the Jarl"
+              },
+              {
+                "id": 150,
+                "state": 3,
+                "text": "Report to <Alias=ImperialFieldCO>"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "CWSiegeObj",
+          "title": "Battle for Whiterun / siege record",
+          "status": "completed",
+          "parents": [
+            "CW03"
+          ],
+          "achievement": null,
+          "note": "The engine reuses this siege quest. Its completed flag alone is not proof of winning the entire war.",
+          "sources": [],
+          "evidence": {
+            "editorId": "CWSiegeObj",
+            "formId": "00096E71",
+            "questFlags": 42,
+            "reachedStages": [
+              1,
+              9000,
+              9999
+            ],
+            "objectives": [
+              {
+                "id": 0,
+                "state": 2,
+                "text": ""
+              },
+              {
+                "id": 1000,
+                "state": 2,
+                "text": "Get your Orders from <Alias=General>"
+              },
+              {
+                "id": 1005,
+                "state": 2,
+                "text": "Break through the Enemy Barricade"
+              },
+              {
+                "id": 1015,
+                "state": 2,
+                "text": "Follow <Alias=General>"
+              },
+              {
+                "id": 1020,
+                "state": 2,
+                "text": "Open the Exterior Gate"
+              },
+              {
+                "id": 1030,
+                "state": 2,
+                "text": "Open the Drawbridge"
+              },
+              {
+                "id": 1050,
+                "state": 2,
+                "text": "Enter <Alias=City>"
+              },
+              {
+                "id": 1060,
+                "state": 2,
+                "text": "Break through the First Barricade"
+              },
+              {
+                "id": 1070,
+                "state": 2,
+                "text": "Break through the Second Barricade"
+              },
+              {
+                "id": 1080,
+                "state": 2,
+                "text": "Break through the Final Barricade"
+              },
+              {
+                "id": 1200,
+                "state": 2,
+                "text": "Force Jarl <Alias=Jarl> to surrender"
+              },
+              {
+                "id": 1210,
+                "state": 2,
+                "text": "Accept Jarl <Alias=Jarl>'s surrender"
+              },
+              {
+                "id": 2000,
+                "state": 3,
+                "text": "Meet with <Alias=General>"
+              },
+              {
+                "id": 2030,
+                "state": 3,
+                "text": "Defend the Barricades"
+              },
+              {
+                "id": 2040,
+                "state": 3,
+                "text": "Defend the Drawbridge"
+              },
+              {
+                "id": 2060,
+                "state": 2,
+                "text": "Defend the Exterior Gate."
+              },
+              {
+                "id": 2065,
+                "state": 2,
+                "text": "Defend the First Barricade"
+              },
+              {
+                "id": 2070,
+                "state": 2,
+                "text": "Defend the Second Barricade"
+              },
+              {
+                "id": 2080,
+                "state": 2,
+                "text": "Defend the Final Barricade"
+              },
+              {
+                "id": 2999,
+                "state": 3,
+                "text": "Destroy Attackers (<Global=CWPercentPoolRemainingAttacker>% Remaining)"
+              },
+              {
+                "id": 3010,
+                "state": 2,
+                "text": "Break through the Enemy Barricades"
+              },
+              {
+                "id": 3020,
+                "state": 2,
+                "text": "Open the First Exterior Gate"
+              },
+              {
+                "id": 3030,
+                "state": 2,
+                "text": "Open the Last Exterior Gate"
+              },
+              {
+                "id": 4001,
+                "state": 2,
+                "text": "Force Ulfric Stormcloak to surrender"
+              },
+              {
+                "id": 4002,
+                "state": 2,
+                "text": "Force General Tullius to surrender"
+              },
+              {
+                "id": 4101,
+                "state": 2,
+                "text": "Execute Ulfric Stormcloak"
+              },
+              {
+                "id": 4102,
+                "state": 2,
+                "text": "Execute General Tullius"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "CWMission03",
+          "title": "A False Front · campaign mission",
+          "status": "active",
+          "parents": [
+            "CWSiegeObj"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "CWMission03",
+            "formId": "0003BCC4",
+            "questFlags": 10273,
+            "reachedStages": [
+              0,
+              10,
+              15,
+              20,
+              21,
+              30,
+              31,
+              39,
+              40
+            ],
+            "objectives": [
+              {
+                "id": 10,
+                "state": 3,
+                "text": "Find the <Alias=Courier>"
+              },
+              {
+                "id": 20,
+                "state": 3,
+                "text": "Retrieve the <Alias=Courier>'s package"
+              },
+              {
+                "id": 30,
+                "state": 3,
+                "text": "Bring the documents to <Alias=FieldCO>"
+              },
+              {
+                "id": 40,
+                "state": 1,
+                "text": "Bring the forged documents to <Alias=EnemyFieldCO>"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "CWMission07",
+          "title": "Compelling Tribute · campaign mission",
+          "status": "unseen",
+          "parents": [
+            "CWMission03"
+          ],
+          "achievement": null,
+          "note": "Campaign ordering varies with side and hold ownership; this is a route overview, not a complete sequence of every fort.",
+          "sources": [],
+          "evidence": {
+            "editorId": "CWMission07",
+            "formId": "000504F0",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "CWFortSiegeFort",
+          "title": "Fort campaign · War Hero checkpoint",
+          "status": "unseen",
+          "parents": [
+            "CWMission07"
+          ],
+          "achievement": "War Hero",
+          "note": "A reused fort quest cannot prove which fort was captured. Verify Fort Greenwall or Sungard; other forts do not establish this achievement.",
+          "sources": [
+            {
+              "title": "Civil War / War Hero walkthrough",
+              "url": "https://www.trueachievements.com/game/the-elder-scrolls-v-skyrim-special-edition/walkthrough/4"
+            }
+          ],
+          "evidence": {
+            "editorId": "CWFortSiegeFort",
+            "formId": "00083042",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "CWObj",
+          "title": "Resolve the Civil War",
+          "status": "active",
+          "parents": [
+            "CWFortSiegeFort"
+          ],
+          "achievement": "Hero of Skyrim",
+          "note": "The campaign wrapper is distinct from individual reused siege quests.",
+          "sources": [],
+          "evidence": {
+            "editorId": "CWObj",
+            "formId": "00029940",
+            "questFlags": 8241,
+            "reachedStages": [
+              1
+            ],
+            "objectives": [
+              {
+                "id": 10,
+                "state": 2,
+                "text": "Report to <Alias=WhiterunCapitalImperialFieldCO>"
+              },
+              {
+                "id": 11,
+                "state": 2,
+                "text": "Report to <Alias=CWFieldCOSonsWhiterunCamp>"
+              },
+              {
+                "id": 601,
+                "state": 1,
+                "text": "Regain the Pale "
+              },
+              {
+                "id": 1001,
+                "state": 3,
+                "text": "Report to General Tullius"
+              },
+              {
+                "id": 1002,
+                "state": 2,
+                "text": "Report to Ulfric Stormcloak"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        }
+      ]
+    },
+    {
+      "id": "companions",
+      "title": "The Companions",
+      "description": "Guild milestones and the route to lycanthropy.",
+      "nodes": [
+        {
+          "id": "C00",
+          "title": "Take Up Arms",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Take Up Arms",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "C00",
+            "formId": "0004B2D9",
+            "questFlags": 17,
+            "reachedStages": [
+              0,
+              1
+            ],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "C01",
+          "title": "Proving Honor",
+          "status": "unseen",
+          "parents": [
+            "C00"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "C01",
+            "formId": "0006E803",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "C03",
+          "title": "The Silver Hand",
+          "status": "unseen",
+          "parents": [
+            "C01"
+          ],
+          "achievement": "Blood Oath",
+          "note": "Werewolf Mastered requires all 11 werewolf perks, not just receiving the transformation.",
+          "sources": [],
+          "evidence": {
+            "editorId": "C03",
+            "formId": "0001CEF4",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "C04",
+          "title": "Blood's Honor",
+          "status": "unseen",
+          "parents": [
+            "C03"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "C04",
+            "formId": "0001CEF5",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "C05",
+          "title": "Purity of Revenge",
+          "status": "unseen",
+          "parents": [
+            "C04"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "C05",
+            "formId": "0006E805",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "C06",
+          "title": "Glory of the Dead",
+          "status": "unseen",
+          "parents": [
+            "C05"
+          ],
+          "achievement": "Glory of the Dead",
+          "note": "You can remain a werewolf after this quest. Finish mastery before giving up your last available transformation.",
+          "sources": [],
+          "evidence": {
+            "editorId": "C06",
+            "formId": "0001CEF6",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        }
+      ]
+    },
+    {
+      "id": "college",
+      "title": "College of Winterhold",
+      "description": "College story and achievement milestones.",
+      "nodes": [
+        {
+          "id": "MG01",
+          "title": "First Lessons",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Gatekeeper",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MG01",
+            "formId": "0001F251",
+            "questFlags": 273,
+            "reachedStages": [
+              0
+            ],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "MG02",
+          "title": "Under Saarthal",
+          "status": "unseen",
+          "parents": [
+            "MG01"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MG02",
+            "formId": "0001F252",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MG03",
+          "title": "Hitting the Books",
+          "status": "unseen",
+          "parents": [
+            "MG02"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MG03",
+            "formId": "0001F253",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MG04",
+          "title": "Good Intentions",
+          "status": "unseen",
+          "parents": [
+            "MG03"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MG04",
+            "formId": "0001F254",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "mg06",
+          "title": "Revealing the Unseen",
+          "status": "unseen",
+          "parents": [
+            "MG04"
+          ],
+          "achievement": "Revealing the Unseen",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "mg06",
+            "formId": "0001F256",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MG05",
+          "title": "Containment",
+          "status": "unseen",
+          "parents": [
+            "mg06"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MG05",
+            "formId": "0001F255",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MG07",
+          "title": "The Staff of Magnus",
+          "status": "unseen",
+          "parents": [
+            "MG05"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MG07",
+            "formId": "0001F257",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "MG08",
+          "title": "The Eye of Magnus",
+          "status": "unseen",
+          "parents": [
+            "MG07"
+          ],
+          "achievement": "The Eye of Magnus",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "MG08",
+            "formId": "0001F258",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        }
+      ]
+    },
+    {
+      "id": "thieves",
+      "title": "Thieves Guild",
+      "description": "Main story and four city-restoration branches converge on guild leadership.",
+      "nodes": [
+        {
+          "id": "TG00",
+          "title": "A Chance Arrangement",
+          "status": "unseen",
+          "parents": [],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "TG00",
+            "formId": "00021556",
+            "questFlags": 17,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "TG01",
+          "title": "Taking Care of Business",
+          "status": "unseen",
+          "parents": [
+            "TG00"
+          ],
+          "achievement": "Taking Care of Business",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "TG01",
+            "formId": "0001F326",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TG02",
+          "title": "Loud and Clear",
+          "status": "unseen",
+          "parents": [
+            "TG01"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "TG02",
+            "formId": "0002154E",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TG03",
+          "title": "Dampened Spirits",
+          "status": "unseen",
+          "parents": [
+            "TG02"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "TG03",
+            "formId": "0002154F",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TG04",
+          "title": "Scoundrel's Folly",
+          "status": "unseen",
+          "parents": [
+            "TG03"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "TG04",
+            "formId": "00021550",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TG05",
+          "title": "Speaking With Silence",
+          "status": "unseen",
+          "parents": [
+            "TG04"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "TG05",
+            "formId": "00021551",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TG06",
+          "title": "Hard Answers",
+          "status": "unseen",
+          "parents": [
+            "TG05"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "TG06",
+            "formId": "00021552",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TG07",
+          "title": "The Pursuit",
+          "status": "unseen",
+          "parents": [
+            "TG06"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "TG07",
+            "formId": "00021553",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TG08A",
+          "title": "Trinity Restored",
+          "status": "unseen",
+          "parents": [
+            "TG07"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "TG08A",
+            "formId": "00057F99",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TG08B",
+          "title": "Blindsighted",
+          "status": "unseen",
+          "parents": [
+            "TG08A"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "TG08B",
+            "formId": "00021554",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TG09",
+          "title": "Darkness Returns",
+          "status": "unseen",
+          "parents": [
+            "TG08B"
+          ],
+          "achievement": "Darkness Returns",
+          "note": "Keeping the Skeleton Key delays this quest; returning it is a normal recovery path. The key does not count toward Oblivion Walker.",
+          "sources": [],
+          "evidence": {
+            "editorId": "TG09",
+            "formId": "00021555",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TGTQ01",
+          "title": "Silver Lining",
+          "status": "unseen",
+          "parents": [
+            "TG01"
+          ],
+          "achievement": null,
+          "note": "Unlocked after five relevant small jobs in Markarth. Riften jobs do not fill these four city requirements.",
+          "sources": [],
+          "evidence": {
+            "editorId": "TGTQ01",
+            "formId": "000799DF",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TGTQ02",
+          "title": "The Dainty Sload",
+          "status": "unseen",
+          "parents": [
+            "TG01"
+          ],
+          "achievement": null,
+          "note": "Unlocked after five relevant small jobs in Solitude. Riften jobs do not fill these four city requirements.",
+          "sources": [],
+          "evidence": {
+            "editorId": "TGTQ02",
+            "formId": "000799E0",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TGTQ03",
+          "title": "Imitation Amnesty",
+          "status": "unseen",
+          "parents": [
+            "TG01"
+          ],
+          "achievement": null,
+          "note": "Unlocked after five relevant small jobs in Whiterun. Riften jobs do not fill these four city requirements.",
+          "sources": [],
+          "evidence": {
+            "editorId": "TGTQ03",
+            "formId": "000799E1",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TGTQ04",
+          "title": "Summerset Shadows",
+          "status": "unseen",
+          "parents": [
+            "TG01"
+          ],
+          "achievement": null,
+          "note": "Unlocked after five relevant small jobs in Windhelm. Riften jobs do not fill these four city requirements.",
+          "sources": [],
+          "evidence": {
+            "editorId": "TGTQ04",
+            "formId": "000799E2",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "TGLeadership",
+          "title": "Under New Management",
+          "status": "unseen",
+          "parents": [
+            "TG09",
+            "TGTQ01",
+            "TGTQ02",
+            "TGTQ03",
+            "TGTQ04"
+          ],
+          "achievement": "One with the Shadows",
+          "note": "Requires main-story completion and all four city special jobs.",
+          "sources": [],
+          "evidence": {
+            "editorId": "TGLeadership",
+            "formId": "000D7D69",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        }
+      ]
+    },
+    {
+      "id": "brotherhood",
+      "title": "Dark Brotherhood",
+      "description": "The assassination route has achievements that the destruction route cannot replace.",
+      "nodes": [
+        {
+          "id": "DB01",
+          "title": "Innocence Lost",
+          "status": "unseen",
+          "parents": [],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB01",
+            "formId": "0001EA50",
+            "questFlags": 273,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "DB02",
+          "title": "With Friends Like These...",
+          "status": "unseen",
+          "parents": [
+            "DB01"
+          ],
+          "achievement": "With Friends Like These…",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB02",
+            "formId": "0001EA51",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DB02a",
+          "title": "Sanctuary",
+          "status": "unseen",
+          "parents": [
+            "DB02"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB02a",
+            "formId": "00022F47",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DB03",
+          "title": "Mourning Never Comes",
+          "status": "unseen",
+          "parents": [
+            "DB02a"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB03",
+            "formId": "0001EA52",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DB04",
+          "title": "Whispers in the Dark",
+          "status": "unseen",
+          "parents": [
+            "DB03"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB04",
+            "formId": "0001EA53",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DB04a",
+          "title": "The Silence Has Been Broken",
+          "status": "unseen",
+          "parents": [
+            "DB04"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB04a",
+            "formId": "0002AD16",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DB05",
+          "title": "Bound Until Death",
+          "status": "unseen",
+          "parents": [
+            "DB04a"
+          ],
+          "achievement": "Bound Until Death",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB05",
+            "formId": "0001EA54",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DB06",
+          "title": "Breaching Security",
+          "status": "unseen",
+          "parents": [
+            "DB05"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB06",
+            "formId": "0001EA55",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DB07",
+          "title": "The Cure for Madness",
+          "status": "unseen",
+          "parents": [
+            "DB06"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB07",
+            "formId": "0001EA56",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DB08",
+          "title": "Recipe for Disaster",
+          "status": "unseen",
+          "parents": [
+            "DB07"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB08",
+            "formId": "0001EA57",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DB09",
+          "title": "To Kill an Empire",
+          "status": "unseen",
+          "parents": [
+            "DB08"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB09",
+            "formId": "0001EA58",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DB10",
+          "title": "Death Incarnate",
+          "status": "unseen",
+          "parents": [
+            "DB09"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB10",
+            "formId": "0003CEDA",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DB11",
+          "title": "Hail Sithis!",
+          "status": "unseen",
+          "parents": [
+            "DB10"
+          ],
+          "achievement": "Hail Sithis!",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DB11",
+            "formId": "0001EA59",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DBDestroy",
+          "title": "Destroy the Dark Brotherhood!",
+          "status": "unseen",
+          "parents": [
+            "DB01"
+          ],
+          "achievement": null,
+          "note": "Killing Astrid in the shack starts this alternative. It closes the Brotherhood achievement storyline on this save branch.",
+          "sources": [
+            {
+              "title": "Destroy the Dark Brotherhood! quest",
+              "url": "https://elderscrolls.fandom.com/wiki/Destroy_the_Dark_Brotherhood!"
+            }
+          ],
+          "evidence": {
+            "editorId": "DBDestroy",
+            "formId": "000934FB",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dawnguard",
+      "title": "Dawnguard / Volkihar",
+      "nodes": [
+        {
+          "id": "DLC1VQ01",
+          "title": "Awakening",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Awakening",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC1VQ01",
+            "formId": "0200352A",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC1VQ02",
+          "title": "Bloodline",
+          "status": "unseen",
+          "parents": [
+            "DLC1VQ01"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC1VQ02",
+            "formId": "02002F65",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC1HunterBaseIntro",
+          "title": "A New Order · Dawnguard",
+          "status": "unseen",
+          "parents": [
+            "DLC1VQ02"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC1HunterBaseIntro",
+            "formId": "02004E24",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC1VampireBaseIntro",
+          "title": "The Bloodstone Chalice · Volkihar",
+          "status": "unseen",
+          "parents": [
+            "DLC1VQ02"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC1VampireBaseIntro",
+            "formId": "0200594C",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC1VQ03Hunter",
+          "title": "Prophet · Dawnguard",
+          "status": "unseen",
+          "parents": [
+            "DLC1HunterBaseIntro"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC1VQ03Hunter",
+            "formId": "020098CB",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC1VQ03Vampire",
+          "title": "Prophet · Volkihar",
+          "status": "unseen",
+          "parents": [
+            "DLC1VampireBaseIntro"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC1VQ03Vampire",
+            "formId": "02004C3D",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC1VQ04",
+          "title": "Chasing Echoes",
+          "status": "unseen",
+          "parents": [
+            "DLC1VQ03Hunter",
+            "DLC1VQ03Vampire"
+          ],
+          "achievement": null,
+          "note": "Either faction branch can continue here.",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC1VQ04",
+            "formId": "0200284F",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC1VQ05",
+          "title": "Beyond Death",
+          "status": "unseen",
+          "parents": [
+            "DLC1VQ04"
+          ],
+          "achievement": "Beyond Death",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC1VQ05",
+            "formId": "02002850",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC1VQElder",
+          "title": "Seeking Disclosure",
+          "status": "unseen",
+          "parents": [
+            "DLC1VQ05"
+          ],
+          "achievement": null,
+          "note": "Also requires the other Elder Scroll; this links to main-quest exploration.",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC1VQElder",
+            "formId": "02005DA9",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC1VQ06",
+          "title": "Unseen Visions",
+          "status": "unseen",
+          "parents": [
+            "DLC1VQElder"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC1VQ06",
+            "formId": "02002852",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC1VQ07",
+          "title": "Touching the Sky",
+          "status": "unseen",
+          "parents": [
+            "DLC1VQ06"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC1VQ07",
+            "formId": "02002853",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC1VQ08",
+          "title": "Kindred Judgment",
+          "status": "unseen",
+          "parents": [
+            "DLC1VQ07"
+          ],
+          "achievement": "Kindred Judgment",
+          "note": "Keep Serana a vampire until Vampire Mastered is secured if you may need another Vampire Lord transformation.",
+          "sources": [
+            {
+              "title": "Dawnguard achievement walkthrough",
+              "url": "https://www.trueachievements.com/game/the-elder-scrolls-v-skyrim-special-edition/walkthrough/12"
+            }
+          ],
+          "evidence": {
+            "editorId": "DLC1VQ08",
+            "formId": "02007C25",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        }
+      ],
+      "description": "Both faction routes can earn the story achievements. Vampire Lord is not ordinary vampirism."
+    },
+    {
+      "id": "dragonborn",
+      "title": "Solstheim / Dragonborn",
+      "description": "Story progression plus the vulnerable Stalhrim crafting route.",
+      "nodes": [
+        {
+          "id": "DLC2MQ01",
+          "title": "Dragonborn",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Outlander",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC2MQ01",
+            "formId": "04017F8E",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC2MQ02",
+          "title": "The Temple of Miraak",
+          "status": "unseen",
+          "parents": [
+            "DLC2MQ01"
+          ],
+          "achievement": "The Temple of Miraak",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC2MQ02",
+            "formId": "04017F8F",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC2MQ03",
+          "title": "The Fate of the Skaal",
+          "status": "unseen",
+          "parents": [
+            "DLC2MQ02"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC2MQ03",
+            "formId": "04017F90",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC2MQ04",
+          "title": "The Path of Knowledge",
+          "status": "unseen",
+          "parents": [
+            "DLC2MQ03"
+          ],
+          "achievement": "The Path of Knowledge",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC2MQ04",
+            "formId": "04016E1F",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC2MQ05",
+          "title": "The Gardener of Men",
+          "status": "unseen",
+          "parents": [
+            "DLC2MQ04"
+          ],
+          "achievement": null,
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC2MQ05",
+            "formId": "040179DE",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC2MQ06",
+          "title": "At the Summit of Apocrypha",
+          "status": "unseen",
+          "parents": [
+            "DLC2MQ05"
+          ],
+          "achievement": "At the Summit of Apocrypha",
+          "note": "",
+          "sources": [],
+          "evidence": {
+            "editorId": "DLC2MQ06",
+            "formId": "040179D7",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DLC2SV02",
+          "title": "A New Source of Stalhrim",
+          "status": "unseen",
+          "parents": [
+            "DLC2MQ03"
+          ],
+          "achievement": "Stalhrim Crafter",
+          "note": "Protect Deor, Fanari, and Baldor until the crafting unlock is secured. Ebony Smithing is a separate, trainable prerequisite.",
+          "sources": [
+            {
+              "title": "A New Source of Stalhrim",
+              "url": "https://elderscrolls.fandom.com/wiki/A_New_Source_of_Stalhrim"
+            }
+          ],
+          "evidence": {
+            "editorId": "DLC2SV02",
+            "formId": "0401CAF1",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        }
+      ]
+    },
+    {
+      "id": "daedra",
+      "title": "The Daedric artifacts",
+      "nodes": [
+        {
+          "id": "DA01",
+          "title": "The Black Star",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Azura's Star / The Black Star — Either star counts; this choice does not require another character.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA01",
+            "formId": "00028AD6",
+            "questFlags": 17,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "DA02",
+          "title": "Boethiah's Calling",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Ebony Mail — Complete Boethiah’s ritual and claim the reward; protect the quest route.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA02",
+            "formId": "0004D8D6",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DA03",
+          "title": "A Daedra's Best Friend",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Masque of Clavicus Vile — Keep Barbas alive. The Rueful Axe does not count.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA03",
+            "formId": "0001BFC4",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DA04",
+          "title": "Discerning the Transmundane",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Oghma Infinium — Finish Discerning the Transmundane and take the book. Reading/consuming it does not undo an award.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA04",
+            "formId": "0002D512",
+            "questFlags": 273,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "DA05",
+          "title": "Ill Met By Moonlight",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Ring of Hircine / Savior’s Hide — Either normal reward counts. A two-reward exploit is conditional, not the baseline plan.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA05",
+            "formId": "0002A49A",
+            "questFlags": 281,
+            "reachedStages": [
+              0
+            ],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "DA06",
+          "title": "The Cursed Tribe",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Volendrung — Finish The Cursed Tribe and claim Malacath’s reward.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA06",
+            "formId": "0003B681",
+            "questFlags": 257,
+            "reachedStages": [
+              0
+            ],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "DA07",
+          "title": "Pieces of the Past",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Mehrunes’ Razor — Sparing Silus forfeits the Razor; make a hard save before the choice.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA07",
+            "formId": "000240B8",
+            "questFlags": 17,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "DA08",
+          "title": "The Whispering Door",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Ebony Blade — Acquiring it is the relevant goal; upgrading it by killing friends is not required for Oblivion Walker.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA08",
+            "formId": "0004A37B",
+            "questFlags": 273,
+            "reachedStages": [
+              0
+            ],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "DA09",
+          "title": "The Break of Dawn",
+          "status": "completed",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Dawnbreaker — Complete Meridia’s quest and claim the sword.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA09",
+            "formId": "0004E4E1",
+            "questFlags": 290,
+            "reachedStages": [
+              0,
+              100,
+              150,
+              200,
+              300,
+              350,
+              400,
+              410,
+              450,
+              500
+            ],
+            "objectives": [
+              {
+                "id": 5,
+                "state": 2,
+                "text": "Find Meridia's beacon"
+              },
+              {
+                "id": 10,
+                "state": 3,
+                "text": "Bring Meridia's beacon to Mount Kilkreath"
+              },
+              {
+                "id": 15,
+                "state": 3,
+                "text": "Replace the beacon"
+              },
+              {
+                "id": 20,
+                "state": 3,
+                "text": "Guide Meridia's Light through the temple"
+              },
+              {
+                "id": 30,
+                "state": 3,
+                "text": "Destroy Malkoran"
+              },
+              {
+                "id": 40,
+                "state": 3,
+                "text": "Retrieve Dawnbreaker"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "DA10",
+          "title": "The House of Horrors",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Mace of Molag Bal — Keep Logrolf available until the required ritual; killing him prematurely can fail the quest.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA10",
+            "formId": "00022F08",
+            "questFlags": null,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "No saved QUST changeform for this quest."
+          }
+        },
+        {
+          "id": "DA11",
+          "title": "The Taste of Death",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Ring of Namira — Protect Eola and Verulus until the ritual and reward; rejecting the ritual can close the route.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA11",
+            "formId": "0002C358",
+            "questFlags": 17,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "DA13",
+          "title": "The Only Cure",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Spellbreaker — Finish The Only Cure and receive the shield.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA13",
+            "formId": "0008998D",
+            "questFlags": 1,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "DA14",
+          "title": "A Night To Remember",
+          "status": "completed",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Sanguine Rose — Complete A Night to Remember and receive the staff.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA14",
+            "formId": "0001BB9B",
+            "questFlags": 290,
+            "reachedStages": [
+              5,
+              10,
+              20,
+              30,
+              40,
+              50,
+              84,
+              85,
+              100,
+              110,
+              115,
+              125,
+              135,
+              150,
+              175,
+              185,
+              200
+            ],
+            "objectives": [
+              {
+                "id": 10,
+                "state": 3,
+                "text": "Find Sam Guevenne"
+              },
+              {
+                "id": 12,
+                "state": 3,
+                "text": "Find the Staff"
+              },
+              {
+                "id": 20,
+                "state": 3,
+                "text": "Help clean up the Temple of Dibella"
+              },
+              {
+                "id": 30,
+                "state": 3,
+                "text": "Apologize to the priestesses of Dibella"
+              },
+              {
+                "id": 40,
+                "state": 3,
+                "text": "Ask about Sam and the staff in Rorikstead"
+              },
+              {
+                "id": 50,
+                "state": 2,
+                "text": "Find Gleda the Goat"
+              },
+              {
+                "id": 75,
+                "state": 2,
+                "text": "Bring Gleda the Goat back to Ennis in Rorikstead"
+              },
+              {
+                "id": 85,
+                "state": 3,
+                "text": "Talk to Ysolda in Whiterun about the staff"
+              },
+              {
+                "id": 100,
+                "state": 3,
+                "text": "Find the wedding ring in Witchmist Grove"
+              },
+              {
+                "id": 115,
+                "state": 3,
+                "text": "Take the wedding ring"
+              },
+              {
+                "id": 125,
+                "state": 3,
+                "text": "Return the wedding ring to Ysolda in Whiterun"
+              },
+              {
+                "id": 135,
+                "state": 3,
+                "text": "Head to Morvunskar"
+              },
+              {
+                "id": 150,
+                "state": 3,
+                "text": "Search Morvunskar for Sam and the Staff"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "DA15",
+          "title": "The Mind of Madness",
+          "status": "completed",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Wabbajack — Complete The Mind of Madness and receive the staff.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA15",
+            "formId": "0002AC68",
+            "questFlags": 306,
+            "reachedStages": [
+              10,
+              45,
+              50,
+              55,
+              90,
+              95,
+              100,
+              150,
+              190,
+              200
+            ],
+            "objectives": [
+              {
+                "id": 10,
+                "state": 3,
+                "text": "Gain access to the Pelagius Wing of the Blue Palace"
+              },
+              {
+                "id": 45,
+                "state": 3,
+                "text": "Use the key to gain access to the Pelagius Wing"
+              },
+              {
+                "id": 50,
+                "state": 3,
+                "text": "Search for Dervenin's master in the Pelagius Wing"
+              },
+              {
+                "id": 100,
+                "state": 3,
+                "text": "Use the Wabbajack to escape from Pelagius's Mind"
+              }
+            ],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted."
+          }
+        },
+        {
+          "id": "DA16",
+          "title": "Waking Nightmare",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Oblivion Walker",
+          "note": "Skull of Corruption — Allowing Erandur to destroy the skull forfeits it. Final stage 200 alone does not identify the outcome.",
+          "sources": [
+            {
+              "title": "Oblivion Walker requirements",
+              "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+            }
+          ],
+          "evidence": {
+            "editorId": "DA16",
+            "formId": "000242AF",
+            "questFlags": 4369,
+            "reachedStages": [],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        }
+      ],
+      "description": "Fifteen independent reward routes; quest completion and artifact awards are not interchangeable."
+    },
+    {
+      "id": "hearthfire",
+      "title": "Hearthfire estates",
+      "description": "Three independent land routes. House construction and family achievements require more than these quest flags.",
+      "nodes": [
+        {
+          "id": "BYOHHouseFalkreath",
+          "title": "Lakeview Manor · Falkreath",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Land Baron / Master Architect",
+          "note": "Land purchase and completed three-wing construction are distinct; this utility quest alone is not enough evidence.",
+          "sources": [
+            {
+              "title": "Land Baron caveats",
+              "url": "https://www.playstationtrophies.org/game/the-elder-scrolls-v-skyrim/trophy/60510-land-baron.html"
+            }
+          ],
+          "evidence": {
+            "editorId": "BYOHHouseFalkreath",
+            "formId": "0300305E",
+            "questFlags": 17,
+            "reachedStages": [
+              10,
+              12
+            ],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "BYOHHouseHjaalmarch",
+          "title": "Windstad Manor · Hjaalmarch",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Land Baron / Master Architect",
+          "note": "Land purchase and completed three-wing construction are distinct; this utility quest alone is not enough evidence.",
+          "sources": [
+            {
+              "title": "Land Baron caveats",
+              "url": "https://www.playstationtrophies.org/game/the-elder-scrolls-v-skyrim/trophy/60510-land-baron.html"
+            }
+          ],
+          "evidence": {
+            "editorId": "BYOHHouseHjaalmarch",
+            "formId": "0300BE09",
+            "questFlags": 17,
+            "reachedStages": [
+              10
+            ],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        },
+        {
+          "id": "BYOHHousePale",
+          "title": "Heljarchen Hall · The Pale",
+          "status": "unseen",
+          "parents": [],
+          "achievement": "Land Baron / Master Architect",
+          "note": "Land purchase and completed three-wing construction are distinct; this utility quest alone is not enough evidence.",
+          "sources": [
+            {
+              "title": "Land Baron caveats",
+              "url": "https://www.playstationtrophies.org/game/the-elder-scrolls-v-skyrim/trophy/60510-land-baron.html"
+            }
+          ],
+          "evidence": {
+            "editorId": "BYOHHousePale",
+            "formId": "03010BEE",
+            "questFlags": 4113,
+            "reachedStages": [
+              10
+            ],
+            "objectives": [],
+            "reason": "Saved quest flags, executed-stage bits, and objective states. Runtime tails are not interpreted. Initialization/enabled state alone is not treated as player-started progress."
+          }
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "id": "brotherhood",
+      "title": "Dark Brotherhood choice",
+      "status": "clear",
+      "achievement": "With Friends Like These… · Bound Until Death · Hail Sithis!",
+      "reason": "No destruction-route choice is recorded in this save. The Brotherhood achievement path has not been shown to be closed.",
+      "action": "For the achievement route, join the Brotherhood when Astrid gives you the shack choice; do not choose to destroy it.",
+      "evidence": [
+        "DBDestroy reached stages: none",
+        "DB02 completed flag: False"
+      ],
+      "sources": [
+        {
+          "title": "Destroy the Dark Brotherhood! quest",
+          "url": "https://elderscrolls.fandom.com/wiki/Destroy_the_Dark_Brotherhood!"
+        }
+      ]
+    },
+    {
+      "id": "oblivion",
+      "title": "Protect the 15-artifact route",
+      "status": "risk",
+      "achievement": "Oblivion Walker",
+      "reason": "No tested forfeiture choice is recorded. Most reward decisions are still ahead; quest counts alone do not prove 15 qualifying artifact awards.",
+      "action": "Keep hard saves before Daedric decisions. Keep Barbas alive, obtain the Razor, protect the Namira ritual route, and take the Skull of Corruption if pursuing this achievement. Either Star and either normal Hircine reward qualify.",
+      "evidence": [
+        "Saved Daedric Quests Completed: 3",
+        "Successful completed reward routes supported: Dawnbreaker, Sanguine Rose, Wabbajack",
+        "Skeleton Key is excluded. Sold/stored/consumed artifacts are not automatically lost achievement credit."
+      ],
+      "sources": [
+        {
+          "title": "Oblivion Walker requirements",
+          "url": "https://www.trueachievements.com/a225165/oblivion-walker-achievement"
+        }
+      ]
+    },
+    {
+      "id": "warhero",
+      "title": "Take the qualifying fort before negotiating",
+      "status": "risk",
+      "achievement": "War Hero",
+      "reason": "No Season Unending council stages are recorded. This is a prevention warning, not evidence that War Hero is already missed.",
+      "action": "On the Imperial route, prioritize the qualifying Fort Greenwall battle before the peace council. The other qualifying fort is Sungard. Confirm the Steam achievement before relying on a later campaign save.",
+      "evidence": [
+        "Legion joining completed: True",
+        "Stormcloak joining completed successfully: False",
+        "MQ302 council stages: none",
+        "Reused siege/fort completion flags do not identify which hold was captured."
+      ],
+      "sources": [
+        {
+          "title": "Civil War / War Hero walkthrough",
+          "url": "https://www.trueachievements.com/game/the-elder-scrolls-v-skyrim-special-edition/walkthrough/4"
+        }
+      ]
+    },
+    {
+      "id": "factionchoice",
+      "title": "Opposing faction content is not a lost achievement",
+      "status": "clear",
+      "achievement": "Taking Sides · Hero of Skyrim · Dawnguard story achievements",
+      "reason": "The Civil War and Dawnguard factions have exclusive story content, but choosing one side does not by itself require a second character for their shared achievement milestones.",
+      "action": "Continue your chosen faction. Treat the fort-battle warning separately; do not restart merely because the Stormcloak joining quest failed.",
+      "evidence": [
+        "CW01B failed flag: True",
+        "CWPlayerAllegiance global: 1.0"
+      ],
+      "sources": [
+        {
+          "title": "Civil War / War Hero walkthrough",
+          "url": "https://www.trueachievements.com/game/the-elder-scrolls-v-skyrim-special-edition/walkthrough/4"
+        },
+        {
+          "title": "Dawnguard achievement walkthrough",
+          "url": "https://www.trueachievements.com/game/the-elder-scrolls-v-skyrim-special-edition/walkthrough/12"
+        }
+      ]
+    },
+    {
+      "id": "transformations",
+      "title": "Plan both supernatural mastery achievements",
+      "status": "risk",
+      "achievement": "Werewolf Mastered · Vampire Mastered",
+      "reason": "Both can be earned on one character. Ordinary vampire race status does not prove Vampire Lord access. No mastery perks are recorded in this sample.",
+      "action": "Earn all 11 werewolf perks before surrendering your final lycanthropy grant. Aela has only one restoration after the initial grant. Keep Serana a vampire until all 11 Vampire Lord perks are secured if you may need her transformation offer.",
+      "evidence": [
+        "Race: OrcRaceVampire",
+        "Saved vampire perks: 0 / 11",
+        "Saved werewolf perks: 0 / 11",
+        "Days as a Werewolf: 0",
+        "Serana cure state, Aela restoration history, and learned transformation spells are not decoded by this reader."
+      ],
+      "sources": [
+        {
+          "title": "Werewolf achievement walkthrough",
+          "url": "https://www.trueachievements.com/game/the-elder-scrolls-v-skyrim-special-edition/walkthrough/14"
+        },
+        {
+          "title": "Dawnguard achievement walkthrough",
+          "url": "https://www.trueachievements.com/game/the-elder-scrolls-v-skyrim-special-edition/walkthrough/12"
+        }
+      ]
+    },
+    {
+      "id": "stalhrim",
+      "title": "Protect the Skaal crafting unlock",
+      "status": "unknown",
+      "achievement": "Stalhrim Crafter",
+      "reason": "An unfinished or absent Stalhrim quest is not a lockout. NPC survival and the crafting-unlock flag have not been decoded.",
+      "action": "Before progressing in Solstheim, keep Deor Woodcutter, Fanari Strong-Voice, and Baldor Iron-Shaper alive until A New Source of Stalhrim unlocks crafting. Train Ebony Smithing when needed.",
+      "evidence": [
+        "DLC2SV02 completed: False",
+        "StalhrimItemsCrafted: 0",
+        "Solstheim Locations Discovered: 0"
+      ],
+      "sources": [
+        {
+          "title": "A New Source of Stalhrim",
+          "url": "https://elderscrolls.fandom.com/wiki/A_New_Source_of_Stalhrim"
+        }
+      ]
+    },
+    {
+      "id": "estates",
+      "title": "Falkreath land access needs an in-game check",
+      "status": "unknown",
+      "achievement": "Land Baron · Master Architect",
+      "reason": "Helvard’s death before purchasing Lakeview can affect land access. The save reader does not resolve his survival, Falkreath disposition, or political recovery conditions.",
+      "action": "Secure the Falkreath plot before killing Helvard if pursuing all three estates. Do not restart based on this warning: verify the steward’s sale dialogue and possible recovery first.",
+      "evidence": [
+        "Houses Owned statistic: 0 (not a complete Hearthfire plot/build audit)",
+        "Actor survival, disposition, land ownership, and wing construction require additional verification."
+      ],
+      "sources": [
+        {
+          "title": "Land Baron caveats",
+          "url": "https://www.playstationtrophies.org/game/the-elder-scrolls-v-skyrim/trophy/60510-land-baron.html"
+        }
+      ]
+    },
+    {
+      "id": "thieves",
+      "title": "Guild restoration remains a normal progression task",
+      "status": "clear",
+      "achievement": "Darkness Returns · One with the Shadows",
+      "reason": "Keeping the Skeleton Key delays completion; it is not an irreversible failure. Four city special jobs and the main story converge on leadership.",
+      "action": "Return the Skeleton Key when ready, do five jobs in each of Markarth/Solitude/Whiterun/Windhelm, finish their special jobs, then Under New Management. Do not apply obsolete pre-patch armor-loss warnings to SE.",
+      "evidence": [
+        "TG09 completed: False",
+        "TGLeadership completed: False",
+        "The tree tracks special jobs, not the five-per-city hidden job counters."
+      ],
+      "sources": [
+        {
+          "title": "Under New Management prerequisites",
+          "url": "https://skyrim.fandom.com/wiki/Under_New_Management"
+        }
+      ]
+    },
+    {
+      "id": "eligibility",
+      "title": "Steam unlocks and achievement eligibility are separate",
+      "status": "unknown",
+      "achievement": "All achievements",
+      "reason": "This dashboard reads game-save evidence, not Steam account achievements. The loaded list contains official base/DLC/Creation content, but save flags do not prove historical achievement eligibility.",
+      "action": "Check Steam’s achievement list for already-earned awards. Official Creation Club content alone does not disable achievements; other mods may under the standard rules.",
+      "evidence": [
+        "No Steam API/account achievement query was performed.",
+        "Plugin names: Skyrim.esm, Update.esm, Dawnguard.esm, HearthFires.esm, Dragonborn.esm, ccBGSSSE001-Fish.esm, ccBGSSSE025-AdvDSGS.esm, ccQDRSSE001-SurvivalMode.esl, ccBGSSSE037-Curios.esl, _ResourcePack.esl"
+      ],
+      "sources": [
+        {
+          "title": "Bethesda achievement eligibility guidance",
+          "url": "https://help.bethesda.net/app/answers/detail/a_id/39862/"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "changeforms": 40749,
+    "questRecords": 744,
+    "formIds": 13532,
+    "statistics": 108,
+    "changeformBoundaryMatched": true,
+    "decodedBytes": 13288926
+  },
+  "limitations": [
+    "This is a bounded quest-choice audit, not certification that every achievement remains obtainable. NPC survival, script variables, and some world-state conditions remain unresolved.",
+    "Completed means the quest completed flag is saved without its failed flag. It does not mean the matching Steam achievement unlocked.",
+    "Active means a displayed, unfinished objective was saved. Initialization stages and enabled flags alone are not classified as active.",
+    "Unseen means no player-facing saved progress was established; it does not prove a quest is available or an NPC is alive.",
+    "Tree links summarize major story routes and achievement dependencies. Civil War radiant ordering varies; they are not an exhaustive graph of every prerequisite.",
+    "Only base game, Dawnguard, Hearthfire, and Dragonborn achievement routes are modeled. Creation Club side quests and arbitrary mod quests are not achievement-audited.",
+    "Earlier saves can often recover a missed achievement. Steam achievements already unlocked remain earned across characters; a restart is not the only recovery method.",
+    "No save is edited. The parser reads QUST prefixes, miscellaneous statistics, and global variables; it does not interpret Papyrus runtime state or actor death records."
+  ]
+}

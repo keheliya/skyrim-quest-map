@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Dragonborn's Atlas · Skyrim quest progress</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#quest-map">Skip to quest map</a>
+  <div class="app-shell">
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">◇</span><span>DRAGONBORN'S ATLAS</span><span class="local-badge">LOCAL SAVE ANALYSIS</span></div>
+      <nav aria-label="Page sections"><a href="#achievement-audit">Achievement audit</a><a href="#quest-map">Quest map</a><a href="#save-details">Save evidence</a></nav>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div><p class="eyebrow">YOUR PLAYTHROUGH, MAPPED</p><h1 id="page-title">Every path. Every turning point.</h1><p class="lede">Follow your questlines and check the choices that matter for a completionist run.</p></div>
+        <div class="character-card" id="character-card"><span>Loading save evidence…</span></div>
+      </section>
+      <div id="load-error" class="notice error" hidden></div>
+      <div id="warnings" class="warnings"></div>
+      <section id="metrics" class="metrics" aria-label="Save overview"></section>
+      <section id="achievement-audit" class="audit section-block" aria-labelledby="audit-title">
+        <div class="section-heading"><div><p class="eyebrow">BEFORE YOU COMMIT TO A CHOICE</p><h2 id="audit-title">Can this character still get there?</h2></div><span class="scope-label">Save evidence ≠ Steam unlocks</span></div>
+        <div id="verdict" class="verdict"></div>
+        <p class="section-description">Confirmed lockouts, choices to protect, and unresolved checks are separated below. An unstarted quest is not a missed achievement.</p>
+        <div class="audit-tools"><label for="risk-filter">Show checks</label><select id="risk-filter"><option value="all">All achievement checks</option><option value="attention">Needs attention</option><option value="blocked">Confirmed lockouts</option><option value="risk">Choices to protect</option><option value="unknown">Needs verification</option><option value="clear">No detected issue</option></select><span id="risk-count" class="muted" aria-live="polite"></span></div>
+        <div id="risks" class="risk-grid"></div>
+      </section>
+      <section id="quest-map" class="section-block" aria-labelledby="map-title">
+        <div class="section-heading"><div><p class="eyebrow">MAIN STORY · FACTIONS · DAEDRIC PATHS</p><h2 id="map-title">The paths through Skyrim</h2></div><button id="expand-all" class="quiet-button" type="button">Expand all paths</button></div>
+        <p class="section-description">Select a quest to inspect its saved stages and objectives. Lines show the curated route through a questline, not every hidden game prerequisite.</p>
+        <form id="filters" class="filters" role="search">
+          <label class="search-field"><span>Find a quest or achievement</span><input id="search" type="search" placeholder="Try Oblivion Walker, Dark Brotherhood…" autocomplete="off"></label>
+          <label><span>Questline</span><select id="track-filter"><option value="all">All paths</option></select></label>
+          <label><span>Progress</span><select id="status-filter"><option value="all">All states</option><option value="completed">Completed</option><option value="active">In progress</option><option value="unseen">No saved progress</option><option value="available">Next on this route</option><option value="excluded">Other branch</option><option value="failed">Failed</option><option value="unknown">Unresolved</option></select></label>
+          <button id="reset-filters" class="quiet-button" type="button">Reset</button>
+        </form>
+        <div class="map-key"><span class="key-item completed">Completed</span><span class="key-item active">In progress</span><span class="key-item unseen">No saved progress</span><span class="key-item excluded">Other branch</span><span class="key-item failed">Failed</span><span id="match-count" aria-live="polite"></span></div>
+        <div class="workspace">
+          <div id="forest" class="forest"></div>
+          <aside id="evidence-panel" class="evidence-panel" aria-labelledby="evidence-title" tabindex="-1"><p class="eyebrow">QUEST EVIDENCE</p><h2 id="evidence-title">Choose a turning point</h2><p>Select any quest in the map to see what the save actually records, its achievement connection, and the next step.</p><p class="evidence-hint">Completed means the quest's saved completion state. It does not confirm that Steam awarded an achievement.</p></aside>
+        </div>
+      </section>
+      <section id="save-details" class="section-block provenance" aria-labelledby="save-title">
+        <div class="section-heading"><div><p class="eyebrow">TRACEABLE, READ-ONLY ANALYSIS</p><h2 id="save-title">What this snapshot can tell us</h2></div></div>
+        <div class="provenance-grid"><div><h3>Source snapshot</h3><dl id="source-meta" class="meta-list"></dl><details class="plugins"><summary>Loaded plugins</summary><ul id="plugins"></ul></details></div><div><h3>Scope & limitations</h3><ul id="limitations" class="limitations"></ul></div></div>
+      </section>
+      <footer><span>Dragonborn's Atlas · An unofficial Skyrim companion</span><span>Local snapshot · No save editing · No account connection</span></footer>
+    </main>
+  </div>
+</body>
+</html>
